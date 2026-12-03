@@ -1,0 +1,7 @@
+ranks 86 20
+Picard invariant rank 1
+Picard H1 orders [6, 2, 2]
+T coinvariants by inertia and conjugation [2]
+T coinvariants incl denominator-cleared Frobenius []
+inertia characteristic polynomial [x + 1, 2; x^2 - x + 1, 6; x^2 + x + 1, 3]
+complete

@@ -1,0 +1,2 @@
+p=7: 216 diagonal twists, all unnormalized count traces agree.
+p=19: 216 diagonal twists, all unnormalized count traces agree.

@@ -2,6 +2,10 @@
 
 Research notes by 7MianK with Codex on the [Left to Solve problem](https://lefttosolve.com/p/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture). The existence of positive integers satisfying the original equation remains open.
 
+## The complete Brauer group of 437 diagonal sextic surfaces
+
+For the 437 locally soluble residuals in the two-linear search, the entire projective Brauer group modulo constants has order 24. A single local place per residual can cancel the four generators simultaneously. Two independent integral lattice calculations verify the upper bound, with all 216 twists counted over each of two finite fields as a Frobenius cross-check. The positive rational point question on these surfaces remains open. [Proof and references](r9-source-descent/README.md) · [Independent verification](r9-source-audit/independent-review.md)
+
 ## A Lean-verified necessary condition
 
 At least three different bases must occur among the five summands. In the case of four equal bases, primitive normalization of $x^6+4y^6=f^6$ gives coprime positive factors $(f^3+x^3)/2$ and $(f^3-x^3)/2$ whose product is a sixth power. Each factor must be a sixth power. Their sum would then contradict Fermat's last theorem for exponent three. The three-plus-two case follows modulo eight. The Lean theorem covers all orders and equalities.

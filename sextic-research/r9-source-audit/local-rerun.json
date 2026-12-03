@@ -1,0 +1,29 @@
+{
+  "seeds": 437,
+  "certified_points": 10488,
+  "proven_primes": 388,
+  "split_type": {
+    "inert": 225,
+    "split": 212
+  },
+  "changed_prior_places": 104,
+  "first": {
+    "n": 131944506981915861938433,
+    "p": 13033379,
+    "valuation": 1,
+    "quadratic_zero_cubic_0_1_2": [
+      [
+        19,
+        2708437
+      ],
+      [
+        5,
+        10443721
+      ],
+      [
+        89,
+        9064103
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Actual Pic and T lattice forms are integral, with signed discriminants -2^40*3^30 and 2^40*3^30.

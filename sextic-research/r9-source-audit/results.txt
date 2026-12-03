@@ -1,0 +1,14 @@
+p = 7 
+intersection determinants [-1, -226379693794030958489370624, 226379693794030958489370624]
+Picard index factors and invariants [0, 6, 2, 2]
+rotation/conjugation factors [2]
+with point-count Frobenius []
+OK
+
+p = 19 
+intersection determinants [-1, -226379693794030958489370624, 226379693794030958489370624]
+Picard index factors and invariants [0, 6, 2, 2]
+rotation/conjugation factors [2]
+with point-count Frobenius []
+OK
+
