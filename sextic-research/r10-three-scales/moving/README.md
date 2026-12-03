@@ -4,7 +4,7 @@ Let C=c⁶+d⁶, D=a⁶+b⁶ and T=f³−σe³ be the coefficients of the [19,69
 
     C U⁶ + D V⁶ + W⁶ = Z⁶,        Z³−W³ = T L³.
 
-For **18,368 of the 19,692 choices**, these equations admit no simultaneous nonzero rational solution. This permits every rational point of the cubic-gap elliptic curve and places no bound on any denominator. The remaining **1,324** choices have simultaneous solutions with all coordinates nonzero over the reals and over every p-adic field. This gives the exact local-solubility classification of all 19,692 choices. Independently, for every one of the 19,692 choices, the points ±2P, ±3P and ±4P of its signed-seed cubic, where P is the seed, yield no completion at any rational pair scales U,V.
+For **18,368 of the 19,692 choices**, these equations admit no simultaneous nonzero rational solution. This permits every rational point of the cubic-gap elliptic curve and places no bound on any denominator. The remaining **1,324** choices have simultaneous solutions with all coordinates nonzero over the reals and over every p-adic field. This gives the exact local-solubility classification of all 19,692 choices. Among the 1,324 choices, 208 fail the Hasse principle on the open locus with all five coordinates nonzero. [Mordell–Weil and 2-Selmer proof](global.md) Independently, for every one of the 19,692 choices, the points ±2P, ±3P and ±4P of its signed-seed cubic, where P is the seed, yield no completion at any rational pair scales U,V.
 
 ## Small primes, including the limiting cube branches
 

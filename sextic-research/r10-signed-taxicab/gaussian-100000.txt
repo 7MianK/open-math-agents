@@ -1,0 +1,1 @@
+denominator bound 100000 admissible denominators 9623 Gaussian allocations [63678, 254712, 127356] cube tests [5464, 6836, 852]

@@ -1,0 +1,1 @@
+12539604 primitive triples, 12539505 nonadditive, 7427 exact stored rows verified

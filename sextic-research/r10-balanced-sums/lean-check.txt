@@ -1,0 +1,2 @@
+'BalancedSixthPowers.norm_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedSixthPowers.rectangular_model' depends on axioms: [propext, Classical.choice, Quot.sound]

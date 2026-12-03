@@ -1,0 +1,2 @@
+everywhere locally soluble rows [3, 8, 71, 92, 182, 293, 411, 425]
+local obstructions {'anisotropic conic': 399, 'simultaneous ternary residues': 16, 'dyadic unit': 13, 'anisotropic conic and cubic valuation': 1}

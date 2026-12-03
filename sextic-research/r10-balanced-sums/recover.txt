@@ -1,0 +1,2 @@
+constructed 28 bounds 40796762378735567880 69905749110217816689499860028 classes 35208 vectors 126743 square hits 0 sixth hits 0
+planted 4 bounds 76 280316 classes 66 vectors 168 square hits 4 sixth hits 4

@@ -1,0 +1,3 @@
+pair pool 7892 survivors tested up to cap 18
+ELS 1361 3331842268608
+everywhere-locally-soluble constructed seeds 1

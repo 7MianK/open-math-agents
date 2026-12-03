@@ -1,0 +1,4 @@
+everywhere locally soluble oriented inputs 1324
+whole seeded cyclic subgroup excluded 322
+all global points excluded: rank-one 118 additional Selmer 90 total 208
+symmetric orientation pairs 104 without global exclusion 1116

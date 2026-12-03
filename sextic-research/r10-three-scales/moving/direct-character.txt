@@ -1,0 +1,2 @@
+rational elliptic multiple character checks 60
+explicit p-adic root comparisons on Selmer basis quartics 344

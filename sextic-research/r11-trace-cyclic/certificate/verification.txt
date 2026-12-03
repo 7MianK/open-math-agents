@@ -1,0 +1,4 @@
+Irreducible cubic by reduction at 7 discriminant square root 77222536 N 27050914802
+Small good or unit primes with smooth witnesses 75 ramified witness t=3 (19), t=59 (6121)
+E(F19) has 24 points and full rational two-torsion, so no point of order 8.
+Orders of P 4 1014 requiring mutually inconsistent parity for a rational point.

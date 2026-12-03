@@ -1,0 +1,4 @@
+unramified dyadic trace form on primitive pairs equals 1 modulo 4
+candidate fields incl trivial (trivial?,status) {(True, 'obstructed'): 437, (False, 'obstructed'): 458}
+survivors 0
+first exclusions {'split 2': 328, 'Frobenius mismatch': 252, 'inert 2': 275, 'split 3': 40}

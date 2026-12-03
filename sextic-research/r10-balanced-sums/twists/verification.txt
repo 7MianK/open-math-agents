@@ -1,0 +1,4 @@
+base factorization squarefree; primitive seed and local tests passed
+PARI exact rank bounds 1,1; torsion order 1; cubic class and unit certificate passed
+CRT modulus has 199 decimal digits; checked prime example indices [235, 548]
+example digit lengths [201, 202]

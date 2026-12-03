@@ -1,0 +1,6 @@
+nonzero F8 trace-zero elements and traces of their sixth powers [(2, 1), (4, 1), (6, 1)]
+seeds with v2(N)=1 modulo 6 by number of tame candidates {0: 112, 1: 2}
+row, N, tame prime, conductor forced by splitting of 2, v3(N)
+31 1668996372561014560786541570 37 333 0
+173 249416111140518681410149688410 19 171 0
+every cyclic cubic excluded in all 114 rows

@@ -1,0 +1,1 @@
+shapes 21886129 indexedResiduals 7427 signatureCandidates 19849 true 0 controls 2

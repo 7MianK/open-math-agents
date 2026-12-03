@@ -7,3 +7,4 @@ p, roots of f, roots of Q, v_p(P)=1 classes 17 0 2 17408
 p, roots of f, roots of Q, v_p(P)=1 classes 19 6 0 12312
 p, roots of f, roots of Q, v_p(P)=1 classes 23 0 0 22264
 p, roots of f, roots of Q, v_p(P)=1 classes 29 0 2 90944
+minimal [0, 0, 0, -60500, -4159375], rank [0, 0, 0, []], torsion [2, [2], [[0, 0]]], conductor 12100

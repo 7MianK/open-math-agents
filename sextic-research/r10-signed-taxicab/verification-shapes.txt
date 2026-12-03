@@ -1,0 +1,4 @@
+557,378: positive rational A,B,C,F reconstructed; cube identity and normalized sixth-power gap exact
+419,462: positive rational A,B,C,F reconstructed; cube identity and normalized sixth-power gap exact
+865,168: positive rational A,B,C,F reconstructed; cube identity and normalized sixth-power gap exact
+Control 730=1^6+3^6 retains both expected conjugate/unit allocations.

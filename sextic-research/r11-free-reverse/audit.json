@@ -1,0 +1,654 @@
+{
+  "coverage": {
+    "wheel": 7427,
+    "S3_excluded": 7087,
+    "distinct_prime_power_certificates": 5255,
+    "split": 340,
+    "certified_element_primes": 439,
+    "elements_excluded": 331,
+    "remaining": [
+      [
+        [
+          209467,
+          67035,
+          57106
+        ],
+        15365708515138611344402,
+        "finite Kummer"
+      ],
+      [
+        [
+          210907,
+          184536,
+          84581
+        ],
+        8773267103297606318978,
+        "finite Kummer"
+      ],
+      [
+        [
+          249079,
+          131430,
+          76055
+        ],
+        42529502997779988726434,
+        "finite Kummer"
+      ],
+      [
+        [
+          349729,
+          232080,
+          287903
+        ],
+        201130477661351778679218,
+        "finite Kummer"
+      ],
+      [
+        [
+          354253,
+          254388,
+          158963
+        ],
+        307756870185084664882394,
+        "three-point Kummer"
+      ],
+      [
+        [
+          354289,
+          14895,
+          88690
+        ],
+        360199724009745525457394,
+        "finite Kummer"
+      ],
+      [
+        [
+          356801,
+          231444,
+          279041
+        ],
+        261885719382513404633066,
+        "finite Kummer"
+      ],
+      [
+        [
+          366283,
+          90261,
+          171962
+        ],
+        435142166062991939049746,
+        "finite Kummer"
+      ],
+      [
+        [
+          380089,
+          144622,
+          142233
+        ],
+        546132908360919710905202,
+        "finite Kummer"
+      ]
+    ]
+  },
+  "positive_controls": [
+    {
+      "shape": [
+        1,
+        1
+      ],
+      "N": 66,
+      "sixth_content": 1,
+      "representatives": 1,
+      "indices": [
+        0
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "N": 794,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        1,
+        3
+      ],
+      "N": 4826,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "shape": [
+        1,
+        4
+      ],
+      "N": 19722,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        1,
+        5
+      ],
+      "N": 62282,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "shape": [
+        1,
+        6
+      ],
+      "N": 164306,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        1,
+        7
+      ],
+      "N": 379794,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        1,
+        8
+      ],
+      "N": 793586,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        2
+      ]
+    },
+    {
+      "shape": [
+        1,
+        9
+      ],
+      "N": 1531442,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "shape": [
+        1,
+        10
+      ],
+      "N": 2771562,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        1,
+        11
+      ],
+      "N": 4757546,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "N": 16418,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        2,
+        5
+      ],
+      "N": 133338,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "shape": [
+        2,
+        7
+      ],
+      "N": 649154,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        2,
+        9
+      ],
+      "N": 2303066,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        2
+      ]
+    },
+    {
+      "shape": [
+        2,
+        11
+      ],
+      "N": 6598434,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        3,
+        4
+      ],
+      "N": 122474,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "shape": [
+        3,
+        5
+      ],
+      "N": 278498,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        3,
+        7
+      ],
+      "N": 1118378,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        3,
+        8
+      ],
+      "N": 2034434,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        3,
+        10
+      ],
+      "N": 5827538,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        2
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11
+      ],
+      "N": 9301826,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        2
+      ]
+    },
+    {
+      "shape": [
+        4,
+        5
+      ],
+      "N": 551162,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        4,
+        7
+      ],
+      "N": 1893306,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "N": 5362346,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11
+      ],
+      "N": 13166282,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        5,
+        6
+      ],
+      "N": 1833842,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        2
+      ]
+    },
+    {
+      "shape": [
+        5,
+        7
+      ],
+      "N": 3119258,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        5,
+        8
+      ],
+      "N": 5104578,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        5,
+        9
+      ],
+      "N": 8076602,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        5,
+        11
+      ],
+      "N": 18564402,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        6,
+        7
+      ],
+      "N": 4991114,
+      "sixth_content": 1,
+      "representatives": 2,
+      "indices": [
+        0,
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "shape": [
+        6,
+        11
+      ],
+      "N": 25955786,
+      "sixth_content": 1,
+      "representatives": 4,
+      "indices": [
+        0,
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "shape": [
+        1,
+        132
+      ],
+      "N": 10824753654794,
+      "sixth_content": 1,
+      "representatives": 8,
+      "indices": [
+        0,
+        7
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "shape": [
+        44615,
+        1407194
+      ],
+      "N": 4082246642448304586906898,
+      "sixth_content": 127,
+      "representatives": 8,
+      "indices": [
+        3,
+        4
+      ],
+      "actual": [
+        4
+      ]
+    }
+  ]
+}

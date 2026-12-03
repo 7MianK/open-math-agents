@@ -4,12 +4,23 @@ independent virtual unit classes witnessed by split components through 13
 root at 19 7 source and candidate symbols 1 11
 root at 19 1 source and candidate symbols 7 11
 root at 19 17 source and candidate symbols 7 1
+certified field and 5 principal-ideal vectors for seed 3
+control 3 (M,B,C')=[7, 1, 8794720] recovered by exact cubing
+control 3 (M,B,C')=[1, 1, 8543008] recovered by exact cubing
+control 3 (M,B,C')=[17, 1, 9335840] recovered by exact cubing
+control 3 (M,B,C')=[53, 2, 79963343] recovered by exact cubing
 local 241 [2, 3, 11, 19, 59, 89, 139, 1319, 58889, 21902493573793375625713187] all other primes have smooth genus-one reduction
 all 2 ideal allocations covered
 independent virtual unit classes witnessed by split components through 37
 quadratic at 11 source symbol (9, 2) candidates 18 to 0
+certified field and 4 principal-ideal vectors for seed 241
+control 241 (M,B,C')=[1, 1, 8108749] recovered by exact cubing
+control 241 (M,B,C')=[13, 2, 91196941] recovered by exact cubing
 local 102 [2, 3, 11, 839, 1667, 7219, 1018418508971, 2050897621761153232271] all other primes have smooth genus-one reduction
 all 9 ideal allocations covered
 independent virtual unit classes witnessed by split components through 19
 quadratic at 11 source symbol (9, 7) candidates 81 to 27
 quadratic at 839 source symbol (531, 731) candidates 27 to 0
+certified field and 6 principal-ideal vectors for seed 102
+control 102 (M,B,C')=[5, 1, 100648768] recovered by exact cubing
+control 102 (M,B,C')=[21, 2, 938067295] recovered by exact cubing

@@ -1,0 +1,3 @@
+28 positive primitive input pairs; factors and 90 distinct PARI prime proofs verified
+all finite conditions verified through 397 and at all other nonunit primes
+each has v2(N)=1 mod 6 and no possible tame totally ramified cyclic cubic prime
