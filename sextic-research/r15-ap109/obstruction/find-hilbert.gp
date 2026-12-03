@@ -1,0 +1,1 @@
+read("obstruction/setup.gp");

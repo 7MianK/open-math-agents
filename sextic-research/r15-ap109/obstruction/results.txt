@@ -1,0 +1,7 @@
+required 23 functional 22471 value 1
+required 103 functional 19591 value 1
+required 5 functional 7424 value 1
+required 3391 functional 64 value 0
+required 740945129 functional 1536 value 0
+Contradiction for all 65536 S-unit square classes.
+Planted progression (1, 4, 7) passes every one of 62 local tests.

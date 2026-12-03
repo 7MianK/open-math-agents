@@ -1,0 +1,1 @@
+read("curve.gp");bn=bnfinit(f,1);z=varhigher("z",x);pol=z^2-2*th;nv=rnfisnorminit(bn,pol,1);sol=rnfisnorm(nv,2*elt);if(sol[2]!=1,error("norm equation unresolved"));w=lift(sol[1]);u=Mod(polcoef(w,0,z),f);t=Mod(polcoef(w,1,z),f);if(u^2-2*th*t^2!=2*elt,error("bad conic"));print(["tangent",Vec(lift(u)),Vec(lift(t))]);

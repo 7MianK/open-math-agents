@@ -1,0 +1,11 @@
+f=x^3+30*x^2+60*x+12;bn=bnfinit(f,1);y=Mod(x,f);S=[2,3,5,19,103,197,397,3391];P=concat(apply(p->idealprimedec(bn,p),S));cl=apply(q->bnfisprincipal(bn,q,0)[1],P);J=P[3];
+g=18-16*y;u=(6+28*y)/(1-2*y);v=(16+8*y)/(1-2*y);j=8*y*g/(1-2*y);
+if(1^6+4^6+7^6!=121746||nfeltnorm(bn,g)!=4*121746||6^2-2*g!=2*y*4^2||u^2-2*g!=2*y*v^2||j!=6*u-2*g-8*y*v,error("planted identity"));
+if(bn.no!=2||cl[3]!=1||bnfcertify(bn)!=1,error("class group"));
+generator(I)={my(a=bnfisprincipal(bn,I,3));if(a[1]!=0*a[1],error("nonprincipal"));nfbasistoalg(bn,a[2])};
+G=vector(#P,k,if(k==3,generator(idealpow(bn,J,2)),generator(if(cl[k],idealmul(bn,J,P[k]),P[k]))));
+vv=vector(#P,k,idealval(bn,j,P[k]));ee=vv;ee[3]=(vv[3]-sum(k=1,#P,if(k==3,0,cl[k]*ee[k])))/2;if(denominator(ee[3])!=1,error("odd valuation"));
+rem=j/prod(k=1,#P,G[k]^ee[k]);units=bnfisunit(bn,rem);ex=concat([units[3],units[1],units[2]],ee);allG=concat([-1,bn.fu[1],bn.fu[2]],G);
+if(prod(k=1,#allG,allG[k]^ex[k])!=j,error("global decomposition"));
+code(g)={my(w=lift(g),a=vector(3,i,polcoef(w,i-1)),h=denominator(a));concat(h*a,[h,numerator(nfeltnorm(bn,g)),denominator(nfeltnorm(bn,g))])};
+print([apply(code,allG),Vec(ex),code(g),code(u),code(v),code(j)]);
