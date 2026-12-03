@@ -44,11 +44,15 @@ Write $L_1$ for the splitting field of the original six points at infinity. Thes
 
 Suppose $K$ is unramified at such a prime with $6\nmid v_p(N)$. In the unramified local extension containing all coordinates, multiply the three conjugates by a common rational power of $p$ so they are integral and primitive. Their power sum is now integral with valuation still not divisible by six, hence vanishes modulo $p$. They specialize to one of the six points at infinity. Frobenius of the residue field acts there by the permutation of the three conjugate coordinates coming from $K$. This rotation has order one for a split prime and three for an inert prime. The rotation acts freely on the six points, and it commutes with the arithmetic action because the coordinate cycle is defined over $\mathbf F_p$. Thus on this point its iterates agree with those of arithmetic Frobenius. Its orbit length must simultaneously equal the order of Frobenius in $L_1$, by regularity, and the order of Frobenius in $K$, by freeness of the rotation. Unequal orders obstruct the point.
 
+There is also a direct residue calculation. Write $s_i$ for the three specialized coordinates and $e_2=\sum_{i<j}s_is_j$. None is zero and no two have the same square, since these possibilities make the power sum 2 or 66 times a nonzero sixth power. Also $e_2\ne0$, since otherwise all three cubes would be the same, again contradicting their vanishing power sum in the good residue characteristic. The three distinct quantities $u_i=((s_j-s_k)/s_i)^2=-3-4e_2/s_i^2$ are the roots of $G_1$: the identity $s_i^6G_1(u_i)=32\sum s_j^6$ follows by expansion from trace zero. The map between triples is equivariant for residue Frobenius. Thus their full permutation types agree.
+
 ## Computation on the 437 twists
 
 There are 430 rows with $R$ empty and seven rows with just one candidate tame prime. The eligible primes are 13, 19 and 37. Before the local tests there are 437 split characters and 458 nontrivial character lines, since an empty $R$ gives one nontrivial line and a singleton gives four.
 
 The [enumerator](cyclic_all.py) uses the primitive-root cubic characters at the tame primes and the generator 2 modulo 9. It enumerates every exponent vector over $\mathbf F_3$, identifying each vector with its negative. For each character the program checks the necessary dyadic congruences, the split mod-9 condition when applicable, and the good-divisor test using PARI finite-field polynomial roots. The Frobenius parity at every good prime is also compared with the Legendre symbol of $-33$. The chosen order of tests records 328 split dyadic exclusions, 275 inert dyadic exclusions, 40 split 3-adic exclusions and 252 Frobenius mismatches. No candidate survives. There is one [exclusion record](cyclic-exclusions.jsonl) for each character and twist. [Run output](checked-cyclic-all.txt)
+
+In fact each eliminated character gives a twist of the étale $A_3$-cover with an empty completion. The conductor restriction itself only uses local points at each ramified prime, so it bounds all globally indexed twists that could have adelic points. A local point of a smooth twist at infinity would give nearby affine points by the implicit function theorem, since the boundary is finite. Hence every twist in the descent is obstructed. In particular, for the eight everywhere locally soluble quotient curves below, this single étale $C_3$-cover already gives an empty finite-descent set.
 
 Among the 114 twists with $v_2(N)\equiv1\bmod6$, 112 have $R$ empty. On the other two, split 2 permits just conductors 333 and 171, respectively. An optional independent wild-prime test also excludes these two, since both twists have $v_3(N)=0$. [Independent subset check](checked-cyclic-lifts.txt)
 
@@ -73,3 +77,24 @@ The 429 obstructed rows admit the following checks.
 Run the [independent local classifier](cyclic_local.py) with Python 3 and SymPy. Its [output](checked-cyclic-local.txt) uses all the prime factorizations in the same order as the global census.
 
     python cyclic_local.py
+
+## One explicit algebraic Brauer class for each of the eight examples
+
+Let $C$ denote the genus-four quotient, and $\tau\in H^1(C,\mathbf Z/3)$ its degree-three étale cover. For rational $\alpha\ne0$ take the cup product with its Kummer class in $H^1(\mathbf Q,\mu_3)$ and pass to the Brauer group, obtaining $\mathcal A_\alpha\in\operatorname{Br}_1(C)[3]$. Equivalently this is the cyclic algebra of the covering function-field extension with parameter $\alpha$. Its extension over the whole curve follows directly from the étale cup product. It becomes trivial geometrically because $\alpha$ becomes a cube. Local evaluation is the character of $\tau(P_v)$ applied through local reciprocity to $\alpha$, up to a common convention of sign.
+
+| Row | Obstructing prime $q$ | $\alpha$ |
+|---:|---:|---:|
+| 3 | 75265061888692065153457 | 75265061888692065153457 |
+| 8 | 37 | 37 |
+| 71 | 27480908937316392263699137 | 27480908937316392263699137 |
+| 92 | 1493 | 1493 |
+| 182 | 577 | 577 |
+| 293 | 191 | 764 |
+| 411 | 17 | 17 |
+| 425 | 101 | 404 |
+
+For all eight rows $R$ is empty. The valuation argument at tame primes thus makes $\tau(P_p)$ unramified at every finite $p\ne3$. The same holds at local points at infinity by continuity of the local evaluation and the density of affine points in a smooth local neighborhood. At 3 every listed $\alpha$ is congruent to $1$ or $-1$ modulo 9, hence is a local cube. All primes away from $2,3,q$ give zero invariant because an unramified character vanishes on units. At two, $\alpha$ is a unit in six rows; in the other two $v_2(N)\equiv1\bmod6$ forces the local torsor to split. Real places have no 3-torsion.
+
+At $q$ in each row $v_q(N)=1$ and $G_1$ has no residue root, so its Frobenius is a 3-cycle. By the good-divisor test every local torsor here has nontrivial unramified character. As $v_q(\alpha)=1$, the local invariant is always $1/3$ or $2/3$. Consequently each adelic point has nonzero invariant sum for its single listed algebra, proving a Brauer–Manin obstruction from an algebraic class of exact order three modulo constant classes. The check uses no finiteness hypothesis on a Tate–Shafarevich group. [Explicit verification](checked-cyclic-brauer.txt)
+
+    python cyclic_brauer.py gp
