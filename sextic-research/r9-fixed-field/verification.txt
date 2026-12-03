@@ -1,0 +1,6 @@
+(1, 7, 6, 8) verified 537 finite local places; quotient prime/order/coset/sextic count: 19 24 6 4
+(2, 330, 7, 207) verified 538 finite local places; quotient prime/order/coset/sextic count: 17 16 4 6
+(2, 420, 137, 207) verified 538 finite local places; quotient prime/order/coset/sextic count: 11 8 2 4
+(2, 420, 137, 266) verified 539 finite local places; quotient prime/order/coset/sextic count: 11 8 2 4
+(2, 132, 103, 71) verified 538 finite local places; separate rank-zero quotient in alt-cert.gp
+(2, 132, 103, 193) verified 538 finite local places; separate rank-zero quotient in alt-cert.gp

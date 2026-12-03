@@ -1,0 +1,39 @@
+{
+  "cases": 99,
+  "stages": [
+    "global classes",
+    "good reductions",
+    "primes of N",
+    "ramified primes of H",
+    "3-adic"
+  ],
+  "cohorts": {
+    "first": {
+      "total": 6,
+      "excluded": [
+        0,
+        2,
+        6,
+        6,
+        6
+      ]
+    },
+    "all": {
+      "total": 92,
+      "excluded": [
+        3,
+        25,
+        45,
+        45,
+        59
+      ]
+    }
+  },
+  "extra_field_certificates": [
+    48817442,
+    3518759386,
+    14085427826
+  ],
+  "planted_element_checks": 50,
+  "exact_planted_class": 0
+}

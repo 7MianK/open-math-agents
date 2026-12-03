@@ -1,0 +1,3 @@
+seed 71 finite c=0 and infinity fail at 11 of valuation 1
+seed 193 finite c=0 and infinity fail at 59 of valuation 1
+Three planted triples passed both projections, including c=-1/2.

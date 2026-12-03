@@ -1,0 +1,4 @@
+r=4853, t=1 on r^6=S-D*t^6; same field and support, same 384 classes.
+Valuations isolate one orientation; character at 61 selects class 170 with vector [1, 0, 0, 2, 0, 2, 0, 1, 1, 0, 1, 0, 1, 0, 2]
+The selected class passes all nine comparison primes.
+Exact integer multiplication verifies the cube root of the quotient, bit length 16557

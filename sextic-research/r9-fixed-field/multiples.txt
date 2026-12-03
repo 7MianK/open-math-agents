@@ -1,0 +1,4 @@
+(1, 7, 6, 8) survivors [] of 0 stages [(37, 15, 133333), (13, 7, 76189), (19, 3, 'excludes every odd multiple', [])]
+(2, 330, 7, 207) survivors [] of 0 stages [(401, 70, 'excludes every odd multiple', [])]
+(2, 420, 137, 207) survivors [] of 0 stages [(401, 96, 'excludes every odd multiple', [8, 88])]
+(2, 420, 137, 266) survivors [] of 0 stages [(1571, 10, 'excludes every odd multiple', [])]

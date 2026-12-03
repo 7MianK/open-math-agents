@@ -1,0 +1,11 @@
+7 patterns [(0, 0)] survivors 128
+19 patterns [(2, 2)] survivors 64
+31 patterns [(2, 2)] survivors 20
+271 patterns [(0, 2), (2, 0)] survivors 14
+13 patterns [(1, 1)] survivors 4
+61 patterns [(1, 1)] survivors 0
+smallest obstructing prime sets
+[(7, 19, 31, 271, 13, 61)]
+three-prime proof 31 remaining 128
+three-prime proof 277 remaining 48
+three-prime proof 6060928669 remaining 0

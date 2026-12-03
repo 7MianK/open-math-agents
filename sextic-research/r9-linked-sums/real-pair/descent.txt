@@ -1,0 +1,16 @@
+principal fourth powers 13
+principal fourth powers 17
+principal fourth powers 29
+principal fourth powers 61
+principal fourth powers 277
+principal fourth powers 7537
+principal fourth powers 6060928669
+unit certified noncube, character mod 7 = 2
+distinct compact factors checked 279
+initial cube classes 384
+after both places above 7 remaining 128
+after both places above 19 remaining 64
+after both places above 31 remaining 20
+after both places above 271 remaining 14
+after both places above 13 remaining 4
+after both places above 61 remaining 0

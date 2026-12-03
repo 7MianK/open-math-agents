@@ -1,0 +1,9 @@
+ordinary regulator control d=2 signed return -1 steps 1
+ordinary regulator control d=3 signed return 1 steps 2
+baby 450000 [1575738188, 1576188188] seed 180000 [631080047, 631260047]
+giants 100000 lower 21348549973
+giants 200000 lower 42697100099
+giants 300000 lower 64045650225
+giants 400000 lower 85394200351
+giants 500000 lower 106742750477
+no recurrence, giant steps 564910 regulator > 120600094364

@@ -1,0 +1,12 @@
+{
+  "stored_cases": 99,
+  "small_signed_reconstruction_checks": 18225,
+  "cohort": 92,
+  "excluded": 62,
+  "remaining_covers": 106,
+  "finite_directions": 450349,
+  "min_parameter_bound": 5682,
+  "max_parameter_bound": 14623222,
+  "legitimate_hits": 0,
+  "control_recovered": true
+}

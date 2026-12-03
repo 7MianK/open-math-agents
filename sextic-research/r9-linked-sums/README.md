@@ -10,7 +10,7 @@ with all bases positive. This construction chooses two independent positive rati
 \]
 would immediately give five positive bases \((cU,dU,eU,aV,bV)\) with right-hand base \(Z\). Homogeneity allows primitive positive integers \((U,V,Z)\) without restricting either rational scale.
 
-Of 3,282 orientations of the 547 source identities, **3,281 admit no such completion at any rational scale**. The remaining curve is soluble over every completion of \(\mathbf Q\). It has no positive solution with primitive right-hand base \(Z\le10^{19}\). Its original sum is
+**None of the 3,282 orientations of the 547 source identities admits a completion at any positive rational scales.** Two resulting sextics have points over every completion of \(\mathbf Q\) and no projective rational point. The last one comes from
 \[
  4853^6+7929^6+11396^6=1505^6+10285^6+10404^6.
 \]
@@ -20,10 +20,10 @@ The Power Sums catalogue supplies 546 distinct primitive identities, with three 
 
 ## All-height certificates
 
-| Source | Orientations | Small prime obstruction | Binary valuation obstruction | Rank-zero obstruction | Remaining |
-|---|---:|---:|---:|---:|---:|
-| Power Sums catalogue | 3,276 | 3,271 | 4 | 0 | 1 |
-| Additional MathWorld identity | 6 | 5 | 0 | 1 | 0 |
+| Source | Orientations | Small prime obstruction | Binary valuation obstruction | Rank-zero obstruction | Real quadratic descent | Remaining |
+|---|---:|---:|---:|---:|---:|---:|
+| Power Sums catalogue | 3,276 | 3,271 | 4 | 0 | 1 | 0 |
+| Additional MathWorld identity | 6 | 5 | 0 | 1 | 0 | 0 |
 
 For a diagonal equation \(\sum_i a_iX_i^6=0\), write \(a_i=p^{e_i}u_i\) with \(u_i\) a unit. Select an index \(j\) of minimum term valuation. After dividing by this valuation and rescaling variables by powers of \(p\), the coefficients become \(p^{(e_i-e_j)\bmod6}u_i\) with the \(j\)-th variable a unit. Try each \(j\) and reduce modulo 8 at 2, modulo 9 at 3, or modulo \(p\) otherwise. Trying all unit sixth powers in the chosen coordinate and all sixth powers in the other two is necessary. It is sufficient locally as well: with unit \(j\), Hensel lifts at \(p\ge5\); at 2 and 3 the sixth-power units are exactly 1 modulo 8 and 9, respectively. Any coordinate vanishing in a residue test can be represented by a sufficiently small nonzero p-adic integer before solving in the unit coordinate. The independent verifier replays every reported local obstruction without fixing a unit coordinate to one. [Generator](linked.py) · [Per-orientation certificates](local-certificates.json) · [Independent verifier](verify.py)
 
@@ -41,7 +41,9 @@ For the supplemental orientation, \(S=10824753654794\), \(D=S-1\). A solution gi
 \]
 PARI/GP 2.17.2 computes rank bounds \([0,0]\) and trivial rational torsion, eliminating this branch at every height. At the good primes 7, 61 and 79, independent point counts give 3, 76 and 97, respectively. Any two of these orders are coprime, independently bounding every primary component of rational torsion. A planted nonintegral point on a different curve checks the projection formula. [PARI verifier](supplemental-rank.gp) · [Output](supplemental-rank.txt) · [PARI rank documentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank)
 
-## Exact search of the remaining curve
+For the last catalogue orientation, the norm of (Z/U)³+√S in the real quadratic field ℚ(√S) is D(V/U)⁶. Its ordinary class number is prime to three by the unconditional bounds on its regulator and quadratic L-value. Fourteen certified principal ideal powers and a verified noncube unit give 384 possible global cube classes. The primes 7, 19, 31, 271, 13 and 61 eliminate all of them. Thus the known three-term identities in this input catalogue admit no linked five-term completion at any rational scales. [Full descent and verification](real-pair/README.md) · [Class-number estimate](../r9-linked-class/README.md) · [Independent analytic audit](../r9-class-audit/README.md)
+
+## Earlier exact height check of the last catalogue curve
 
 Here \(S=2451910157011021615957946\), \(D=2438846590886845507798417\), and \(f=4853\). The prime factors of \(S\) are 2, 37, 1409, 1663681 and 14134868843801, each with exponent 1. At any \(p\mid S\), if \(p\mid V\) then \(p\mid Z\), \(U\) is a unit by primitivity, and the right-hand valuation of \(Z^6=S U^6+D V^6\) is precisely 1, a contradiction. Therefore \(V,Z\) are units modulo \(S\). At primes away from \(S\), a divisor of both \(V,Z\) would also divide \(U\), so \(\gcd(V,Z)=1\).
 

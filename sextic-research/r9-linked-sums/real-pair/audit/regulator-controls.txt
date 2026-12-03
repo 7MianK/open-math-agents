@@ -1,0 +1,2 @@
+fundamental-unit norms +1/-1: [823, 192]; complete ordinary cycle steps 20128; largest period 152
+raw products / nonzero signed reduction corrections / nontrivial composition gcd: [4060, 3115, 894]

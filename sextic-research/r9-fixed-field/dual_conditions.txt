@@ -1,0 +1,5 @@
+Global dual classes [1, -2, 103, -206]
+seed 71 global class 1 prime 73 #dual 76 #coset 19 allowed 0
+seed 71 global class 103 still survives
+seed 193 global class 1 still survives
+seed 193 global class 103 prime 59 #dual 48 #coset 12 allowed 0
