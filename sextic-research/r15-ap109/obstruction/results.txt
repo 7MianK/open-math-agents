@@ -1,3 +1,4 @@
+Explicit Hilbert-symbol product -1.
 required 23 functional 22471 value 1
 required 103 functional 19591 value 1
 required 5 functional 7424 value 1

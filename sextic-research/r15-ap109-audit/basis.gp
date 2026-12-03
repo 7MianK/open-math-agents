@@ -3,6 +3,9 @@ f=x^3+30*x^2+60*x+12; bn=bnfinit(f,1);th=Mod(x,f);gg=11551489899071508*th^2+3439
 read("tangent-data.gp");
 if(U^2-2*th*V^2!=2*gg||#Vec(lift(U/V))<=1,error("invalid basepoint"));
 S=[2,3,5,19,3391,740945129,22713910537];P=concat(apply(p->idealprimedec(bn,p),S));cl=apply(q->bnfisprincipal(bn,q,0)[1],P);
+if(!polisirreducible(f)||bn.disc!=366228||nfeltnorm(bn,gg)!=4*740945129*22713910537||nfeltnorm(bn,th)!=-12,error("field data"));
+if(vecmin(apply(q->isprime(q),S))!=1,error("support primality"));
+den=lcm(denominator(nfalgtobasis(bn,U)),denominator(nfalgtobasis(bn,V)));if(!vecprod(apply(q->setsearch(S,q)>0,Vec(factor(den)[,1]))),error("tangent denominator"));
 J=P[3];if(bn.no!=2||cl[3]!=1||bnfcertify(bn)!=1,error("class group"));
 generator(I)={my(a=bnfisprincipal(bn,I,3));if(a[1]!=0*a[1],error("not principal"));nfbasistoalg(bn,a[2])};
 G=List([-1,bn.fu[1],bn.fu[2]]);for(j=1,#P,if(j==3,listput(G,generator(idealpow(bn,J,2))),listput(G,generator(if(cl[j],idealmul(bn,J,P[j]),P[j])))));G=Vec(G);

@@ -4,7 +4,7 @@ Put $N=16829761372931924273=740945129\cdot22713910537$. The projective curve
 $$
  (z-d)^6+z^6+(z+d)^6=Nw^6
 $$
-has no rational point. This closes row 45 in the earlier list of 3,821 prescribed targets. The obstruction proved here applies to this individual curve after the previously checked sixth-power descent. The original unrestricted question asks for five positive sixth powers adding to a sixth power. An exhaustive result for a prescribed list of arithmetic-progression targets leaves that question open.
+has no rational point. An explicit quaternion algebra gives a Brauer–Manin obstruction on its genus-109 covering. Its local Hilbert symbols are $-1$ at exactly 5, 23, and 103. This closes row 45 in the earlier list of 3,821 prescribed targets. The obstruction proved here applies to this individual curve after the previously checked sixth-power descent. The original unrestricted question asks for five positive sixth powers adding to a sixth power. An exhaustive result for a prescribed list of arithmetic-progression targets leaves that question open.
 
 **Consequence for the five-term equation.** Suppose three left bases form a nonconstant arithmetic progression, and call the other two $A,B$. Any positive integer solution then has
 $$
@@ -62,7 +62,7 @@ Let $S$ consist of all primes of $K$ above
 $$
  2,3,5,19,3391,740945129,22713910537 .
 $$
-Outside $S$, $2,\theta,\gamma$ are units: the norms of $\theta$ and $\gamma$ are $-12$ and $4N$. Both $u$ and $T$ are integral there, so $m_v=0$. Hence $j$ has even valuation outside $S$. The computation certifies the cubic field by PARI's unconditional `bnfcertify` and computes the trivial class group of $\mathcal O_{K,S}$. Therefore the ideal of $j$ over $\mathcal O_{K,S}$ is the square of a principal ideal. Its global square class has an $S$-unit representative. The 13 finite primes in $S$, the two fundamental units, and torsion yield dimension 16 modulo squares. [Field, class group and full $S$-unit basis](setup.gp)
+Outside $S$, $2,\theta,\gamma$ are units: the norms of $\theta$ and $\gamma$ are $-12$ and $4N$. Both $u$ and $T$ are integral there, so $m_v=0$. Hence $j$ has even valuation outside $S$. For the auxiliary $S$-unit verification the computation certifies the cubic field by PARI's unconditional `bnfcertify` and computes the trivial class group of $\mathcal O_{K,S}$. Therefore the ideal of $j$ over $\mathcal O_{K,S}$ is the square of a principal ideal. Its global square class has an $S$-unit representative. The 13 finite primes in $S$, the two fundamental units, and torsion yield dimension 16 modulo squares. [Field, class group and full $S$-unit basis](setup.gp)
 
 ## Five necessary conditions on the same class
 
@@ -78,6 +78,31 @@ At 23 the two surviving $r$ are 9 and 14. The quadratic factor always gives a no
 
 At each of 5, 3391 and 740945129 use only primes with $v(\gamma)=0$, applying the valuation lemma there. A rational projective rescaling can shift the parity vector by the ramification-index vector. The proof permits this extra shift. At 5 the two parities must differ. At 3391 the first prime in the list is ramified, and its parity must be zero. At 740945129 the two primes where $\gamma$ is a unit must give equal parities. No restriction at its third prime is used. No local restriction is taken at 2, 3, 19 or 22713910537; all their prime ideals are included in $S$. [Exact local valuations and ramification indices](valuation.gp)
 
+## An explicit reciprocity obstruction
+
+Take the totally positive algebraic integer
+$$
+ a=-121\theta^2-3438\theta-767,\qquad \operatorname{Nm}_{K/\mathbf Q}a=(23\cdot103)^2.
+$$
+Its only prime ideal divisors are the degree-two place over 23 and two of the three degree-one places over 103, of valuation one in each case. At every place of $K$ consider the quadratic Hilbert symbol $(a,j)_v$. The following computation uses only the cubic field, the stated tangent, and arithmetic over its completions.
+
+* At a real place $a>0$. At the unique place over 2, let $b=-3\theta^2-87\theta-93$. This is a unit, and $v(a-b^2)=9>2v(2)=6$. Hensel's lemma makes $a$ a square there. At the places over 3, 19, and 22713910537, the residue of $a$ is a nonzero square.
+* At 5, both residues of $a$ are nonsquares. The minima $m_v$ over the degree-one and degree-two places are $-3,0$. For odd residue characteristic a nonsquare unit has symbol $(-1)^{v(j)}$. Their product is $-1$.
+* At 3391 the residue of $a$ is a nonsquare only at the ramified place, where $m_v=0$. At 740945129 it is a nonsquare only at the two places with $v(\gamma)=0$, at both of which $m_v=0$. Both rational primes give product $+1$. This avoids any use of a smooth-conic argument at a place with $v(\gamma)>0$.
+* At 23 and 103, $j$ has even valuation everywhere by smoothness and integrality of the tangent base. Consequently at each prime dividing $a$, the symbol is precisely the quadratic character of the unit part of $j$. The finite-field directions above give $-1$ at each rational prime after taking the product over the relevant factors. At every other finite place both $v(a)=0$ and $v(j)$ is even, so its symbol is $+1$.
+
+Thus $\prod_v(a,j)_v=-1$, contrary to quadratic Hilbert reciprocity for two nonzero elements of a number field. Directly checking this contradiction requires no class-number or $S$-unit computation. [Hilbert-symbol verifier](reciprocity.gp) · [Complete list of local outputs](reciprocity.txt)
+
+The calculation also identifies a genuine Brauer–Manin obstruction on the smooth projective genus-109 curve $C$. On its function field take
+$$
+ \mathcal B=\operatorname{Cor}_{K/\mathbf Q}(a,j/z).
+$$
+Here $(a,b)$ denotes a quaternion algebra and $h/z=(w/z)\beta^3/\operatorname{Nm}\beta$ is a rational function on $C_K$. On the chart $z\ne0$, use the formula for $j$ with $z=1$. The conic and its tangent base have smooth reduction along every closed geometric divisor on this chart, as the residue characteristic there is zero, all nonzero constants are units, and the conic point has integral coordinates. The same Gram-determinant argument gives even divisor order of its tangent function, so the symbol is unramified. At $z=0$ the chart $d\ne0$ applies. Replacing $j/z$ by $j/d$ changes the corestriction by $(\operatorname{Nm}a,d/z)=0$ because the norm is a square. The first coordinate $2$ of the conic point on the $d=1$ chart ensures integral primitiveness there as well. Purity for a smooth curve now puts $\mathcal B$ in $\operatorname{Br}(C)[2]$.
+
+For a local point away from zeros and poles, corestriction sums precisely the local invariants in the preceding calculation. Rescaling $(d,z)$ by a common local scalar contributes its symbol with the square $\operatorname{Nm}a$, hence changes no rational-place product. This permits locally primitive integral coordinates. Points on the exceptional divisors have the same evaluation by continuity on the smooth local curve: their complement is dense locally. All places together give invariant $1/2$ for every adelic point, while the previously checked covering has an adelic point. This proves $C(\mathbf A_{\mathbf Q})^{\mathcal B}=\varnothing$. The class is constructed on this covering. The implication for its genus-ten base uses the lifting theorem above.
+
+## Independent global square-class check
+
 Each condition is a linear functional on $S$-unit exponents modulo 2, with a required bit. Pack the functional's 16 evaluations on the basis, in the order emitted by `bnfunits`, into an integer with the first evaluation in its least significant bit. The following five rows give a contradiction.
 
 | Place | Functional on the 16-dimensional space | Required bit |
@@ -92,7 +117,11 @@ The bitwise XOR of the middle column is zero, so the sum of the five evaluations
 
 ## Reproducibility and positive control
 
-From this directory run Python 3.10 or newer with PARI/GP 2.17 on the command path.
+For the reciprocity proof alone, run the following from this directory with PARI/GP 2.17. This path performs no class-group computation.
+
+    gp -fq reciprocity.gp
+
+For both proofs and the positive control run Python 3.10 or newer with PARI/GP on the command path.
 
     python check.py --gp gp
 
@@ -100,4 +129,4 @@ For an executable elsewhere, pass its path as the argument to `--gp`. The verifi
 
 The positive control uses the genuine progression $(1,4,7)$ with $(d,z,w)=(3,4,1)$, $N=121746$, $\gamma=18-16\theta$ and $\beta=h=1$. A different tangent point is $u=(6+28\theta)/(1-2\theta)$, $T=(16+8\theta)/(1-2\theta)$, giving the explicit nonzero $j=8\theta\gamma/(1-2\theta)$. The same code constructs its $S$-unit representation and accepts it at all 62 good-prime and valuation checks used for the control.
 
-[Independent field basis, local arithmetic and controls](../../r15-ap109-audit/formal-review.md) · [Earlier complete enumeration of normalized complementary triples](../../r12-ap-reverse/README.md)
+[Independent field basis, local arithmetic and controls](../../r15-ap109-audit/formal-review.md) · [Independent Hilbert-symbol replay](../../r15-ap109-audit/reciprocity.py)

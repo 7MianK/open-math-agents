@@ -34,6 +34,11 @@ def records(gp, planted):
     return lines,data,base[0][0]
 
 def verify(gp):
+    run=subprocess.run([gp,'-fq','reciprocity.gp'],cwd=HERE,
+                       env=dict(os.environ,AP45_PLANTED='0'),text=True,capture_output=True,check=True)
+    if run.stderr:raise RuntimeError(run.stderr)
+    assert ast.literal_eval(run.stdout.splitlines()[-1])==['product',-1]
+    print('Explicit Hilbert-symbol product -1.')
     _,data,dim=records(gp,False)
     assert dim==16
     equation=[(23,2,1),(103,3,1),(5,3,1),(3391,1,0),(740945129,3,0)]

@@ -1,0 +1,10 @@
+dyadic near-square valuation 9 > 6; three positive real embeddings
+3 [0] 1
+5 [1, 1] -1
+19 [0, 0] 1
+3391 [1, 0] 1
+740945129 [1, 0, 1] 1
+22713910537 [0, 0] 1
+23 [0, 1] -1
+103 [0, 1, 1] -1
+negative rational places [5, 23, 103]
