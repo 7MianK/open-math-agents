@@ -1,0 +1,4 @@
+unit and dyadic generator characters [[11, 11, 11], [7, 7, 7]]
+selected root 7 other roots 1 17 source ratio and symbol 7 1 candidate ratio and symbol 10 11
+selected root 1 other roots 7 17 source ratio and symbol 17 7 candidate ratio and symbol 10 11
+selected root 17 other roots 7 1 source ratio and symbol 3 7 candidate ratio and symbol 7 1

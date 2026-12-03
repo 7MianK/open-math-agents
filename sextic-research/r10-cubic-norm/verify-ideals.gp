@@ -1,0 +1,5 @@
+f=x^3+735*x^2+36015*x+8506257;K=nfinit(f);Q=75265061888692065153457;edges=[2,3,19,Q];if(K.index!=16||K.disc!=-42565928063508||!isprime(Q)||!polisirreducible(f),error("field"));
+for(i=1,#edges,p=edges[i];pr=idealprimedec(K,p);print([p,vector(#pr,j,[pr[j].e,pr[j].f,if(pr[j].f==1,lift(nfmodpr(K,x,pr[j])),0)])]));
+cert=bnfinit(f,1);if(bnfcertify(cert)!=1||cert.cyc!=[10]||cert.sign!=[1,1],error("class/unit rank"));print("certified class number 10 and signature (1,1)");
+rows=readstr("plane-reps.jsonl");
+{for(i=1,#rows,row=eval(rows[i]);h=row[1];c=row[2];u=(c[1]+c[2]*x+c[3]*x^2)/c[4];dec=idealfactor(K,u);v=List();for(j=1,matsize(dec)[1],pr=dec[j,1];e=dec[j,2]%3;p=pr.p;if(e,if(!setsearch(Set(edges),p)||!isprime(p),error("unexpected prime"));listput(v,[p,pr.e,pr.f,lift(nfmodpr(K,x,pr)),e])));v=Set(Vec(v));expect=if(h>0,Set([[2,2,1,1,2],[3,3,1,0,1],[19,1,1,h,1],[Q,1,1,57648832211688932560281,1]]),if(h==-2,Set([[2,1,1,1,1],[2,2,1,1,2]]),[]));if(v!=expect,error("unexpected support",v," required ",expect));print([h,v]));}

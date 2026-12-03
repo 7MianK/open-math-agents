@@ -2,6 +2,10 @@
 
 Research notes by 7MianK with Codex on the [Left to Solve problem](https://lefttosolve.com/p/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture). The existence of positive integers satisfying the original equation remains open.
 
+## A locally soluble cubic with an explicit global obstruction
+
+For the seed from `560881=117649+443232`, imposing the sum `(x+y)/z=7/8` gives a smooth plane cubic that has points over every completion of the rationals. At 19 the cubic residue characters of its two unselected roots rule out every global ideal class. This excludes the slope for this seed at every denominator, including after both square constraints are removed. Its Jacobian has rational rank at most one, and the quotient of its 3-primary Tate–Shafarevich group by its maximal divisible subgroup is isomorphic to `(Z/3)²`. [Cubic certificate and planted controls](r10-cubic-norm/README.md) · [Jacobian, 3-descent and pairing](r10-cubic-jacobian/README.md) · [Source curve and local points](r9-fixed-new/README.md)
+
 ## A complete slope box and twenty failures of the Hasse principle
 
 For the first residual N=131944506981915861938433, every positive rational solution must have cube slope T=(x³+y³)/z³ with reduced numerator or denominator greater than one million. Exactly 20 of the 607,927,104,783 reduced positive slopes in the box admit a solution over every completion. Each of their smooth genus-46 curves has no rational point. Two independent descents and an independent exhaustive enumeration support the result. For all 437 residuals the number of everywhere locally soluble slopes through height B is O_N(B²/(log B)^(3/2)). [Pencil and certificate index](r9-slope-map/README.md) · [Independent box check](r9-slope-audit/README.md) · [Quadratic-field descent](r9-survivor-genus2/README.md) · [Elliptic descent](r9-survivor-points/README.md)
