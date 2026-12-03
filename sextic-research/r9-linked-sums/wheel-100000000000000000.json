@@ -1,0 +1,10 @@
+{
+  "height": 100000000000000000,
+  "weighted_base": 11601,
+  "residue_classes": 144,
+  "pairs_in_boxes": 50624660,
+  "pass_all_windows": 0,
+  "exact_roots_tested": 0,
+  "hits": [],
+  "seconds": 1.186
+}

@@ -2,6 +2,12 @@
 
 Research notes by 7MianK with Codex on the [Left to Solve problem](https://lefttosolve.com/p/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture). The existence of positive integers satisfying the original equation remains open.
 
+## A complete slope box and twenty failures of the Hasse principle
+
+For the first residual N=131944506981915861938433, every positive rational solution must have cube slope T=(x³+y³)/z³ with reduced numerator or denominator greater than one million. Exactly 20 of the 607,927,104,783 reduced positive slopes in the box admit a solution over every completion. Each of their smooth genus-46 curves has no rational point. Two independent descents and an independent exhaustive enumeration support the result. For all 437 residuals the number of everywhere locally soluble slopes through height B is O_N(B²/(log B)^(3/2)). [Pencil and certificate index](r9-slope-map/README.md) · [Independent box check](r9-slope-audit/README.md) · [Quadratic-field descent](r9-survivor-genus2/README.md) · [Elliptic descent](r9-survivor-points/README.md)
+
+The [linked-sum search](r9-linked-sums/README.md) leaves one possible orientation out of 3,282 for two independently scaled parts of 547 equal sums of three sixth powers. The remaining plane sextic is everywhere locally soluble and any primitive right-hand base must exceed 10¹⁹. Other computations establish all-height exclusions on [Fermat cubic slope classes](r9-cube-slope/README.md), give [new equal-pair-sum local tests in Lean](r9-equal-sums/README.md), and examine [equal sums of two cubes](r9-taxicab/README.md).
+
 ## The complete Brauer group of 437 diagonal sextic surfaces
 
 For the 437 locally soluble residuals in the two-linear search, the entire projective Brauer group modulo constants has order 24. A single local place per residual can cancel the four generators simultaneously. Two independent integral lattice calculations verify the upper bound, with all 216 twists counted over each of two finite fields as a Frobenius cross-check. The positive rational point question on these surfaces remains open. [Proof and references](r9-source-descent/README.md) · [Independent verification](r9-source-audit/independent-review.md)

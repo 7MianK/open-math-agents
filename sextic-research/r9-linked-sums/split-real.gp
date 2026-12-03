@@ -1,0 +1,10 @@
+S=2451910157011021615957946; D=2438846590886845507798417; h=493; d=D/h^2;
+K=bnfinit(x^2-x+(1-d)/4,1);
+if(K.cyc!=[16,2,2,2] || K.zk!=[1,x],error("unexpected field"));
+ps=[2,37,1409,1663681,14134868843801,17,29];
+gens=List();
+addgen(p,j)={my(P=idealprimedec(K,p)[j],A=bnfisprincipal(K,idealpow(K,P,16),4));if(A[1]!=[0,0,0,0]~,error("principal failure"));listput(gens,A[2])};
+for(i=1,#ps,for(j=1,2,addgen(ps[i],j)));
+listput(gens,bnfunits(K)[1][1]); gens=Vec(gens);
+emit(q)={my(places=idealprimedec(K,q));if(#places!=2,return());for(j=1,2,my(H=idealhnf(K,places[j]),B=idealstar(K,H,2),root=(-2*H[1,2]-1)%q,g=lift(znprimroot(q)),orient=ideallog(K,g,B)[1]%3);if((root^2-d)%q || !orient,error("residue field inconsistency"));print([q,j,root,g, vector(#gens,i,(ideallog(K,gens[i],B)[1]*orient)%3)]))};
+forprime(q=7,1600,if(q%3==1 && gcd(q,6*S*D)==1,emit(q)));

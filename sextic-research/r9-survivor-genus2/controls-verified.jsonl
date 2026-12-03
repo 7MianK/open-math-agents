@@ -1,0 +1,5 @@
+{"x": 1, "y": 2, "z": 3, "w": 1, "n": 794, "slope": [1, 3], "alpha_classes": 2, "matched": [1], "after_sieve": [0, 1]}
+{"x": 5, "y": 9, "z": 1, "w": 1, "n": 547067, "slope": [854, 1], "alpha_classes": 4, "matched": [1], "after_sieve": [1, 2]}
+{"x": 9, "y": 21, "z": 5, "w": 1, "n": 86313187, "slope": [1998, 25], "alpha_classes": 12, "matched": [8], "after_sieve": [8, 11]}
+{"x": 5, "y": 44, "z": 117, "w": 5, "n": 164634914, "slope": [85309, 1601613], "alpha_classes": 8, "matched": [4], "after_sieve": [3, 4]}
+{"x": 1, "y": 7, "z": 4, "w": 1, "n": 121746, "slope": [43, 8], "alpha_classes": 6, "matched": [3], "after_sieve": [0, 3]}

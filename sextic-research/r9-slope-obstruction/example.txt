@@ -1,0 +1,2 @@
+Verified N=59q, Lucas primality certificates, q principal, all exceptional local places,
+six reduced discriminant -152 forms, and the nonzero 3-component at 59.

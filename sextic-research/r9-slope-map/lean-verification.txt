@@ -1,0 +1,4 @@
+Lean 4.33.1, pinned project Mathlib. Exit status 0.
+'SexticPencil.firstQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticPencil.mixedQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticPencil.recoverFirst' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+Complete box survivors: 2562 rejected for a verified reason: 2450
+Complete local data: 20 {'at-w-zero': 3213, 'section': 6939, 'simple': 60, 'x': 11049} largest finite prime: 32762407735103
+Five independent nonzero rational controls pass all three sieve stages.

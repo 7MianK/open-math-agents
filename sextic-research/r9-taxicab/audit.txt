@@ -1,0 +1,4 @@
+Independent difference-of-cubes check through 350: 143
+Original difference-of-sixth-powers positive controls: 383
+Primitive quartets, allocations, surviving rows: 5351 7375398 0
+Squarefree family polynomial: 11149595730*x**12 + 388787745024*x**10 + 5160250368000*x**8 + 4261880528896*x**6 + 47928311808000*x**4 + 33539399614464*x**2 + 8933531975680

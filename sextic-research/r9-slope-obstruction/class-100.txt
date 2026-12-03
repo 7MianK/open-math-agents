@@ -1,0 +1,4 @@
+Certified quadratic class groups 3020
+Locally soluble rows 24974 class-excluded 760 remaining 24214
+Excluded first seed [(60, 71)]
+First ten class obstructions [(0, 60, 71), (2, 64, 31), (3, 3, 88), (3, 8, 31), (3, 23, 56), (3, 44, 5), (3, 44, 49), (3, 56, 53), (3, 80, 13), (5, 3, 19)]

@@ -1,0 +1,188 @@
+{
+  "verified": [
+    {
+      "a": 562059,
+      "b": 227752,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 241371,
+      "b": 373184,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 371709,
+      "b": 524104,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 361413,
+      "b": 161896,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 992079,
+      "b": 145432,
+      "small_prime_survivors": [
+        11
+      ],
+      "ramified_tests": [
+        {
+          "p": 103,
+          "allowed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "remaining": [
+            11
+          ]
+        },
+        {
+          "p": 13033379,
+          "allowed": [
+            0,
+            1,
+            4,
+            5,
+            8,
+            9,
+            12,
+            13
+          ],
+          "remaining": []
+        }
+      ],
+      "with_ramified_places": []
+    },
+    {
+      "a": 342657,
+      "b": 743744,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 605747,
+      "b": 397880,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 208557,
+      "b": 727160,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 791443,
+      "b": 408856,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 3087,
+      "b": 390248,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 797305,
+      "b": 524104,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 481417,
+      "b": 688744,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 24696,
+      "b": 794275,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 541648,
+      "b": 440069,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 562536,
+      "b": 526505,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 159152,
+      "b": 90641,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 784784,
+      "b": 671525,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 60368,
+      "b": 389297,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 651357,
+      "b": 676712,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    },
+    {
+      "a": 828688,
+      "b": 977357,
+      "small_prime_survivors": [],
+      "ramified_tests": [],
+      "with_ramified_places": []
+    }
+  ],
+  "positive_control": [
+    1
+  ]
+}

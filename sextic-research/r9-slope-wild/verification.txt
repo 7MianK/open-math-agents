@@ -1,0 +1,3 @@
+Confirmed raw joint roots to 18 digits: 243
+Confirmed empty primitive projective charts modulo 512 or 2401: 93
+Rows: 112

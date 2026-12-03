@@ -1,0 +1,1 @@
+547 distinct common sums fully factored with verified primes; 466 forbid every ratio of binary sums of sixth powers, 81 pass this factor test.

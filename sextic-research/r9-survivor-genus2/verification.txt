@@ -1,0 +1,3 @@
+20 certified local fibres, 770 candidate ideal cube cosets; all eliminated.
+All 770 norms equal 2*N*b^2 times a rational cube.
+5 planted controls preserve the exact nfroots-identified cube class.

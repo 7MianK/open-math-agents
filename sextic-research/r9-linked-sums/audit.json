@@ -1,0 +1,50 @@
+{
+  "main_catalogue_cases": 3276,
+  "main": {
+    "local": 3271,
+    "binary valuation": 4,
+    "locally soluble": 1
+  },
+  "supplemental_cases": 6,
+  "supplemental": {
+    "locally soluble": 1,
+    "local": 5
+  },
+  "excluded_before_elliptic_descent": 3280,
+  "globally_excluded_after_supplemental_rank_check": 3281,
+  "locally_soluble": [
+    [
+      2451910157011021615957946,
+      2438846590886845507798417,
+      4853,
+      [
+        4853,
+        7929,
+        11396
+      ],
+      [
+        1505,
+        10285,
+        10404
+      ]
+    ],
+    [
+      10824753654794,
+      10824753654793,
+      1,
+      [
+        1,
+        132,
+        133
+      ],
+      [
+        71,
+        92,
+        147
+      ]
+    ]
+  ],
+  "controls": 20,
+  "planted_rational_point": "(U/Z,V/Z)=(1/3,1/3) on 365 X^6+364 Y^6=1",
+  "source_sha256": "16dbbd7609f8c6c9965baf14c1a82dfe8ac5abcd483a05923c7cffbcb1494974"
+}

@@ -1,0 +1,1 @@
+39 nontrivial tables; 160807 admissible denominators.

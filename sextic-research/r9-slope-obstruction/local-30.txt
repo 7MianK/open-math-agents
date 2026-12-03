@@ -1,0 +1,5 @@
+Height 30 including T=0, positive reduced T: 555
+Rows 242972 eliminated 239929 everywhere locally soluble 3043
+Surviving first seed [(21, 8), (24, 13)]
+Surviving T=0: 39
+Distinct seeds with survivors 345

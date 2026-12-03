@@ -1,0 +1,4 @@
+minimal_model=[0, 0, 0, 0, 148624397897583712362403095829928267919877691156490287474120826052]
+change=[1, 0, 0, 0]
+rank=[0, 0, 0, []] torsion=[1, [], []]
+planted rational ellipse projection verified

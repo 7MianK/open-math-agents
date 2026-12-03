@@ -1,0 +1,58 @@
+moduli=[64,81,49,13,19,31,37,43,61,67,73,79,97,103,109,127,139,151,157,163,181,193,199,211,223,229,241,271,283,307,313];
+init_masks()={
+ my(m,powers,tbl);
+ masks=vector(#moduli);
+ for(k=1,#moduli,m=moduli[k];powers=Set(vector(m,x,(x-1)^6%m));tbl=vector(m,i,0);
+   for(i=1,#Ns,for(j=1,#powers,t=(Ns[i]%m)*powers[j]%m+1;tbl[t]=bitor(tbl[t],2^(i-1))));
+   masks[k]=tbl
+ );
+};
+{
+check_point(Q,d,ss,coef,ti)=
+my(X,Y,den,A,B,digits,pre=vector(#moduli),v,w,mask,val,R,root,candidate=0);
+stats[1]++;
+if(#Q==1,return());
+X=(36*d+Q[2])/(6*Q[1]);Y=(36*d-Q[2])/(6*Q[1]);
+if(min(X,Y)<=0,return()); stats[2]++;
+den=lcm(denominator(X),denominator(Y));A=X*den;B=Y*den;
+if(A^3+B^3!=d*den^3,error("invalid cubic point"));
+my(g=gcd(A,B),ph=max(A,B)/g);
+digits=logint(ph,10)+1;
+stats[3]=max(stats[3],digits);if(ph>300,stats[4]++);
+if(!#example && digits>=18 && digits<=42,example=[coef,ti,A,B,den]);
+for(k=1,#moduli,my(m=moduli[k]);pre[k]=[((A%m)^6+(B%m)^6)%m,(den%m)^6%m]);
+for(j=1,#ss,
+ stats[5]++;v=ss[j][1];w=ss[j][2];mask=2^(#Ns)-1;
+ for(k=1,#moduli,my(m=moduli[k]);
+     val=(v^6*pre[k][1]+w^6*pre[k][2])%m;
+     mask=bitand(mask,masks[k][val+1]);if(!mask,break)
+ );
+ if(mask,
+   stats[6]++;R=(v*A)^6+(v*B)^6+(w*den)^6;
+   for(i=1,#Ns,if(bittest(mask,i-1),stats[7]++;
+       if(R%Ns[i]==0,stats[8]++;if(ispower(R/Ns[i],6,&root),
+         listput(hit,[i,coef,ti,j,v*A,v*B,w*den,root])
+       ))
+   ))
+ )
+);
+};
+{
+runjob(job)=
+my(d=job[1],points=job[2],box=job[3],tor=job[4],ss=job[5],r=#box,
+E=ellinit([0,-432*d^2]),T=[[0]],old,ms=vector(r),grid=vector(r,i,[-box[i],box[i]]));
+stats=vector(8);example=[];hit=List();
+for(i=1,#points,if(!ellisoncurve(E,points[i]),error("invalid source point")));
+for(i=1,#tor,old=T;T=concat(vector(tor[i],k,vector(#old,j,elladd(E,old[j],ellmul(E,points[r+i],k-1))))));
+if(r==0,for(ti=1,#T,check_point(T[ti],d,ss,[],ti)),
+ for(i=1,r,my(g=points[i]);ms[i]=vector(2*box[i]+1);ms[i][box[i]+1]=[0];
+     for(k=1,box[i],ms[i][k+box[i]+1]=elladd(E,ms[i][k+box[i]],g);
+         ms[i][box[i]-k+1]=ellneg(E,ms[i][k+box[i]+1])));
+ forvec(coef=grid,my(sgn=0,Q=[0]);for(i=1,r,if(coef[i]&&!sgn,sgn=sign(coef[i])));
+    if(sgn>=0,for(i=1,r,Q=elladd(E,Q,ms[i][coef[i]+box[i]+1]));
+       for(ti=1,#T,check_point(elladd(E,Q,T[ti]),d,ss,Vec(coef),ti))
+    )
+ )
+);
+return([stats,example,Vec(hit)]);
+};
