@@ -1,0 +1,32 @@
+{
+  "sphere_points": 437,
+  "rotation_orbits": 10488,
+  "circle_fibres": 396,
+  "proven_prime_factors": 404,
+  "integral_circle_seeds": 823,
+  "split_primes": 80,
+  "circle_orbits": 65840,
+  "all_certificates_passed": true,
+  "arbitrary_support_cover": [
+    13,
+    37,
+    229
+  ],
+  "cumulative_covered_seeds": [
+    555,
+    767,
+    823
+  ],
+  "arbitrary_support_prime_examples": [
+    [
+      54377,
+      44,
+      229
+    ],
+    [
+      224041,
+      200,
+      429
+    ]
+  ]
+}

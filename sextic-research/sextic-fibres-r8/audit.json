@@ -1,0 +1,21 @@
+{
+  "unconditional_prime_checks": 26792,
+  "fixed_coordinate_counts": [
+    192645,
+    9467,
+    625,
+    283
+  ],
+  "ratio_sweeps": [
+    [
+      338238,
+      92
+    ],
+    [
+      27398,
+      6
+    ]
+  ],
+  "positive_ratio_controls": 55,
+  "reconstruction_checks": 3003
+}

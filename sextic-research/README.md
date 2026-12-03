@@ -88,3 +88,12 @@ In every putative witness, each four-term sum must have at least two different p
 The four-linear branch, in which four bases sum to the right-hand base, excludes every arithmetic and geometric progression among the four linear contributors. [Proof and Lean components](four-linear/README.md)
 
 In the two-linear branch, 437 primitive pairs through five million admit completions over every local field. Exact tests exclude integral completions in the stated normalization, and an explicit infinite progression passes every local test. [Classification and reproducible searches](two-linear/README.md)
+
+
+## Rational completions of the 437 linear seeds
+
+For the first seed (F,A,B)=(310385,235298,75087), any completion normalized by 42 has each individual denominator at least 17 and common denominator greater than 1024. If any two remaining coordinates have a reduced ratio of height at most 300, the common denominator must exceed 300,095,681. [Projective descent and point recovery](sextic-fibres-r8/README.md) · [Independent denominator search](r8-denominators/README.md)
+
+For all 437 seeds the tangent plane through the signed starting point on the diagonal cubic has no positive rational square-coordinate lift. The last case uses a modulo-25 obstruction. Additional secant and sphere searches recover planted nonintegral solutions. [Cubic construction](r8-cubic-surface/README.md) · [Sphere construction](r8-three-square/README.md)
+
+All four coordinate-cubing K3 quotients taken together admit Brauer-orthogonal local data lifted from the original ternary sextic for every one of the 437 seeds. The calculation identifies the entire Brauer groups of these four quotient surfaces. The original ternary sextic surface may have further classes. [Proof and certificates](ternary-brauer-r8/README.md) · [Independent audit](r8-del-pezzo/README.md)

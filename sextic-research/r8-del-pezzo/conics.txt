@@ -1,0 +1,1 @@
+distinct smooth basis and conjugate conics checked at p=229: 25

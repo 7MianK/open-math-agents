@@ -1,0 +1,14 @@
+{
+  "first": 1,
+  "last": 1024,
+  "n": 131944506981915861938433,
+  "primitive_denominators": 1024,
+  "local": 752,
+  "searched": 272,
+  "z_candidates": 799783,
+  "y_candidates": 0,
+  "witnesses": [],
+  "rows_sha256": "4b0825f96c2084697d2fbf3e5dba32cf53a42bb3eadb7f8369d261f74bbb6784",
+  "planted_tuples": 12,
+  "independent_denominator_replays": 9
+}

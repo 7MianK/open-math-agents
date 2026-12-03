@@ -1,0 +1,3 @@
+equal H1 invariant factors (2, 2, 2) invariant Picard rank 1
+other H1 invariant factors (2,) invariant Picard rank 1
+split prime 109 cube root 57 twelfth root 8 Gram determinant -432

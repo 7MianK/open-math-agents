@@ -1,0 +1,4 @@
+437 seeds and 1152 distinct proven prime divisors
+3496 affine smooth residue points; all eight sign masks for each seed
+first tuple [310385, 235298, 75087] N and certifying prime [131944506981915861938433, 13033379]
+first residue points (y,z) for x=1, masks 0 through 7 [[5, 10443721], [9, 11008474], [2, 10573893], [10, 9870854], [1, 5465292], [6, 11312533], [17, 95337], [7, 3673651]]

@@ -1,0 +1,5 @@
+finite image 24 fixed rank 1 H1[2],H1[4],H1[3] sizes {2: 8, 4: 8, 3: 1}
+equal H1 invariant factors (2, 2, 2) invariant Picard rank 1
+finite image 72 fixed rank 1 H1[2],H1[4],H1[3] sizes {2: 2, 4: 2, 3: 1}
+other H1 invariant factors (2,) invariant Picard rank 1
+split prime 229 cube root 52 twelfth root 18 Gram determinant -432

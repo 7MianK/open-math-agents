@@ -1,0 +1,12 @@
+{
+  "n": 131944506981915861938433,
+  "first": 1,
+  "last": 16,
+  "locally_excluded": 12,
+  "exhaustively_searched": 4,
+  "z_candidates": 159,
+  "y_candidates": 0,
+  "witnesses": [],
+  "elapsed_seconds": 0.063,
+  "rows_sha256": "f11ebc7d9a59f4880f9e16226fb5c1f95637372e5467da172fa70f073947dbe5"
+}

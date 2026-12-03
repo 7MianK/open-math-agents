@@ -1,0 +1,18 @@
+{
+  "rows": 437,
+  "common_height": 3,
+  "first_height": 9,
+  "first": {
+    "first_points": 113,
+    "positive": 4660,
+    "square_coordinates": 0,
+    "affine_secants": 38194
+  },
+  "all": {
+    "first_points": 7525,
+    "positive": 44841,
+    "square_coordinates": 0,
+    "affine_secants": 408794
+  },
+  "wins": []
+}

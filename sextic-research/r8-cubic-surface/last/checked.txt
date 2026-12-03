@@ -1,0 +1,4 @@
+All 30 projective directions modulo 25 clash at ratios [11, 16].
+Checked 1200 primitive affine representatives for the two classes.
+The scale-free mod-25 obstruction excludes 28 of the 437 tangent planes.
+F=615313 has A/B = 16 (mod 25).

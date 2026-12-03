@@ -1,0 +1,65 @@
+[
+  {
+    "denominator": 17,
+    "rows": 1,
+    "z_candidates": 93,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 19,
+    "rows": 1,
+    "z_candidates": 154,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 23,
+    "rows": 1,
+    "z_candidates": 124,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 25,
+    "rows": 1,
+    "z_candidates": 131,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 29,
+    "rows": 1,
+    "z_candidates": 161,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 37,
+    "rows": 1,
+    "z_candidates": 206,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 41,
+    "rows": 1,
+    "z_candidates": 230,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 43,
+    "rows": 1,
+    "z_candidates": 521,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 47,
+    "rows": 1,
+    "z_candidates": 243,
+    "y_candidates": 0,
+    "hits": []
+  }
+]
