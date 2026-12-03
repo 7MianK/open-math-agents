@@ -1,0 +1,6 @@
+v2,v3(sigma) (0, 0) assignments 72 first valuation-admitted |n| 456191 base valuations (11, 5, 6)
+v2,v3(sigma) (0, 1) assignments 41 first valuation-admitted |n| 7323049 base valuations (5, 6, 6)
+v2,v3(sigma) (1, 0) assignments 52 first valuation-admitted |n| 15102289 base valuations (6, 5, 6)
+v2,v3(sigma) (1, 1) assignments 24 first valuation-admitted |n| 46675439 base valuations (6, 6, 6)
+first |n| passing 2,3,7 unit and valuation conditions 15558479
+normalized residual valuation and unit [(2, (7, 5)), (3, (6, 2)), (7, (6, 1))]

@@ -1,0 +1,16 @@
+{
+  "controls": 14,
+  "curves": 345,
+  "counts": {
+    "identity": 380,
+    "boundary": 979,
+    "nonsquare": 1151
+  },
+  "shapes": {
+    "old_False_new_True": 30,
+    "old_True_new_True": 67,
+    "old_True_new_False": 41,
+    "old_False_new_False": 34
+  },
+  "hits": []
+}

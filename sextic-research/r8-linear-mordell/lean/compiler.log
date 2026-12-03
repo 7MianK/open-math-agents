@@ -1,0 +1,5 @@
+'SexticHeight.quartic_to_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticHeight.no_sixth_167' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticHeight.exceptional_mod_883' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticHeight.exceptional_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticHeight.index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

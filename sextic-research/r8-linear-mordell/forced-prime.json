@@ -1,0 +1,28 @@
+{
+  "group_checks": [
+    {
+      "p": 3,
+      "order_mod_E1": 12,
+      "parameter_valuation": 1
+    },
+    {
+      "p": 7,
+      "order_mod_E1": 10,
+      "parameter_valuation": 2
+    },
+    {
+      "p": 223,
+      "order_mod_E1": 54,
+      "parameter_valuation": 1
+    }
+  ],
+  "nonzero_ternary_zeroes_mod223": 0,
+  "modulus_with_223": 178677277059132,
+  "other_modulus": 24010,
+  "period": 2145020711094879660,
+  "minimum_multiplier": 739009217916569951,
+  "log10F_strictly_above": 148800351701385980661848673176019266,
+  "shape_count": 172,
+  "quartic_sixth_cases": 189,
+  "remaining_coefficient_exclusion": 883
+}
