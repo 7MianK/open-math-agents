@@ -72,3 +72,12 @@ The right-hand square also cannot equal the sum of the squares of any three summ
 ## Fourth powers of subsets
 
 If five positive sixth powers sum to $f^6$, no subset of those five bases has fourth powers summing to $f^4$. The main cases exclude every three-term and four-term quartic identity as a potential sextic construction, at arbitrary scale and with rational completions. [Proof and verification](quartic-seeds/four-seeds.md)
+
+## Bounds for linear, square and cubic relations
+
+* When three summand bases add to the right-hand base, its value after normalizing those three bases must be at least 235,298. The 67 binary sextic curves in the first interval with points over every completion of the rationals have no rational points. [Linear-seed proof and audit](linear-seeds/README.md)
+* When the squares of four summand bases add to the square of the right-hand base, every triple selected from those four has a primitive shape with a base greater than 30. The certificate covers all 4,027 primitive shapes through 30 and all rational scales. [Four-square proof and audit](four-square-surface/README.md)
+* When the cubes of three summand bases add to the cube of the right-hand base, its normalized value exceeds 1,000,000. [Cubic census and independent audit](cubic-census/README.md)
+* When the cubes of four summand bases add to the cube of the right-hand base, those four bases must be pairwise distinct, and the omitted base must exceed the second largest selected base. [Lean proofs](four-cubics/FourCubics.lean)
+
+For the four-cube case, prescribing three of the four cubic summands yields 4,027 normalized triples through 30. None can be completed at any rational scale. The final triple $(2,9,16)$ also admits a short descent ending modulo 9. [Four-cube verification and descent](four-cubic-fibres/README.md)

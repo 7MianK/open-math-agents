@@ -1,0 +1,15 @@
+{
+  "independent_counts": {
+    "congruence_generated": 1162381,
+    "divisible_by_42_sixth": 145236,
+    "passes_2_3_7": 2544,
+    "passes_primes_up_to_400": 126
+  },
+  "pratt_primes": 581,
+  "gaussian_exclusions": 64,
+  "cyclotomic_exclusions": [
+    172195,
+    194287,
+    217597
+  ]
+}

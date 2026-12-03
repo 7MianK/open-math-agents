@@ -1,0 +1,5 @@
+64 distinct normalized seeds reconstructed by the gap/divisor method.
+46 excluded at p=2.
+14 excluded at p=3.
+4 excluded at p=7.
+All 64 recorded obstructions confirmed without factoring any residual.

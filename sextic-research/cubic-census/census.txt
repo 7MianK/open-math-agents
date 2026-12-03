@@ -1,0 +1,1 @@
+F_bound 1000000 candidate_F_U 693083 pairs_b_c 118637453 matches 1310 primitive_rows 64

@@ -1,0 +1,5 @@
+Shape (2,9,16), S=4833, P=3024584, Y²=X³+565183178745408.
+Known rational point reduces to (2,0) mod 7. E(F7) has order 4 and double subgroup {O}.
+No affine first-equation residue mod 7. The putative point is a rational double.
+Mod 19 a=14 is not a cube and b=5 is not a sixth power. X must be nonzero.
+E(F19) has order 12 and double subgroup {O,(0,7),(0,12)}. Contradiction.

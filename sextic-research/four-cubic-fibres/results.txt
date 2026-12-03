@@ -1,0 +1,18 @@
+Local certificate counts: [((2, 7), 1896), ((3, 5), 1653), ((7, 3), 370), ((11, 2), 1), ((13, 2), 65), ((19, 2), 6), ((31, 2), 7), ((37, 1), 2), ((43, 1), 5), ((67, 1), 1), ((73, 1), 2), ((79, 1), 2), ((97, 1), 2)]
+Ramified exclusion: (3, 6, 26) 103 valuation of S = 1; 2P residue 68
+Ramified exclusion: (20, 24, 27) 41507 valuation of S = 1; 2P residue 4895
+Rank and torsion: (1, 8, 18) 1 0 0 3
+Rank and torsion: (1, 15, 18) 2 0 0 3
+Rank and torsion: (2, 25, 30) 2 0 0 3
+Rank and torsion: (3, 6, 17) 1 0 0 3
+Rank and torsion: (3, 20, 24) 2 0 0 3
+Rank and torsion: (4, 18, 23) 1 0 0 3
+Rank and torsion: (5, 6, 27) 1 0 0 3
+Rank and torsion: (6, 12, 17) 2 0 0 3
+Rank and torsion: (9, 15, 22) 1 0 0 3
+Rank and torsion: (11, 25, 30) 1 0 0 3
+Rank and torsion: (12, 17, 19) 1 0 0 3
+Rank and torsion: (15, 16, 18) 1 0 0 3
+Rank bounds [1,1], trivial rational torsion; good reductions at 5 and 19: (6, (2, 1), (2, 4)) (27, (10, 3), (10, 16))
+Affine residues (U, required sixth power): [(0, 5), (13, 2)] ; 2S mod 19 = 14 is not a cube.
+All 4027 primitive base triples through 30 excluded at arbitrary rational scale.
