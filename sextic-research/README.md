@@ -68,3 +68,7 @@ For a primitive witness with three different exceptional summands at 2, 3 and 7,
 If $A^2+B^2=F^2$ for two summand bases and the right-hand base, the other three bases, divided by their own gcd, cannot all be at most 30,000. Two independent enumerations gave 23 candidate triples. A coprime-factor descent and the theorem on arithmetic progressions of rational cubes exclude all 23 at every triangle size. The product of the primitive triangle legs must also be divisible by $42^3$. [Proof and reproducible computations](pythagorean-cubes/README.md)
 
 The right-hand square also cannot equal the sum of the squares of any three summand bases. A parity contradiction between 3-adic valuations proves this at every height. [Lean proof](pythagorean-cubes/ThreeSquares.lean)
+
+## Fourth powers of subsets
+
+If five positive sixth powers sum to $f^6$, no subset of those five bases has fourth powers summing to $f^4$. The main cases exclude every three-term and four-term quartic identity as a potential sextic construction, at arbitrary scale and with rational completions. [Proof and verification](quartic-seeds/four-seeds.md)

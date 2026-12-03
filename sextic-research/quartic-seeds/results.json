@@ -1,0 +1,33 @@
+{
+  "source": "https://powersums.jorisperrenet.com/export.csv?category=4-1-3&sort=highest",
+  "sha256": "a67bd1a52dd762f21975ce57a93ef67b3d42f2b6a918f27ace064aec1b93e069",
+  "distinct_primitive_rows": 180,
+  "obstructed_rows": 180,
+  "scaled_residues_mod_8": {
+    "3": 123,
+    "6": 57
+  },
+  "positive_rational_controls": 8000,
+  "examples": [
+    {
+      "bases": [
+        95800,
+        217519,
+        414560
+      ],
+      "rhs": 422481,
+      "residual": 503747922879133395121681923840000,
+      "normalized_residue": 3
+    },
+    {
+      "bases": [
+        2682440,
+        15365639,
+        18796760
+      ],
+      "rhs": 20615673,
+      "residual": 19501007820667093917809687053880774446460928,
+      "normalized_residue": 6
+    }
+  ]
+}

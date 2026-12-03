@@ -1,0 +1,21 @@
+{
+  "source": "https://powersums.jorisperrenet.com/export.csv?category=4-1-4&sort=highest",
+  "sha256": "611deada00649c3b3606ae8cfdf939d14f389c73d6edfe5fd3b1ad771f70cd1f",
+  "independent_integral_square_controls": 2543,
+  "distinct_catalogue_rows": 335,
+  "scaled_residues_mod_8": {
+    "1": 12,
+    "3": 21,
+    "6": 302
+  },
+  "additional_historical_example": {
+    "rhs": 353,
+    "bases": [
+      30,
+      120,
+      272,
+      315
+    ],
+    "scaled_residue_mod_8": 3
+  }
+}
