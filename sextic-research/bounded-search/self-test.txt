@@ -1,0 +1,1 @@
+Self-tests passed: exact 2/3/4-term sums, five positive synthetic partition cases, independent brute force for f=1..45.

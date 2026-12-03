@@ -1,0 +1,41 @@
+{
+  "first": 320001,
+  "last": 350000,
+  "count": 30000,
+  "rhs_coprime_to_42": 8571,
+  "solutions": 0,
+  "exceptional_assignments_by_partition": [
+    90,
+    583758,
+    592055,
+    711139,
+    4805562756
+  ],
+  "runs": [
+    {
+      "file": "run-320001-330000.txt",
+      "seconds": 56.7352,
+      "first": 320001,
+      "last": 330000,
+      "count": 10000,
+      "sha256": "ff9005bc1a650f8a480dec2083a7bd3d0cc60b8f1b84bc48be536649094e51bf"
+    },
+    {
+      "file": "run-330001-340000.txt",
+      "seconds": 62.2258,
+      "first": 330001,
+      "last": 340000,
+      "count": 10000,
+      "sha256": "31905b0744f21cb67c668a30f1afd70f5b725061750c7783d166efa4e1f80279"
+    },
+    {
+      "file": "run-340001-350000.txt",
+      "seconds": 66.0315,
+      "first": 340001,
+      "last": 350000,
+      "count": 10000,
+      "sha256": "f90f4f26b1aa35c4f8a3d15262f55197b279b5fada94155b4437e8e73da5fed7"
+    }
+  ],
+  "source_sha256": "6bba1f43f445a6a97e4c42299c19c6c454f7e353f7a9ebfe39e49eeb5c327190"
+}

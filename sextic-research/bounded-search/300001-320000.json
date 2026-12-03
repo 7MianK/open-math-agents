@@ -1,0 +1,47 @@
+{
+  "first": 300001,
+  "last": 320000,
+  "count": 20000,
+  "rhs_coprime_to_42": 5715,
+  "solutions": 0,
+  "exceptional_assignments_by_partition": [
+    55,
+    342129,
+    342421,
+    411874,
+    2537393455
+  ],
+  "seconds_sum": 106.55992,
+  "runs": [
+    {
+      "file": "run-300001-300512.txt",
+      "first": 300001,
+      "last": 300512,
+      "count": 512,
+      "seconds": 5.06092,
+      "sha256": "4e96e228266e627736fde2ae4fe3c2212b9f13bc82c04b5ada7f0c38cb8f75c8"
+    },
+    {
+      "file": "run-300513-310000.txt",
+      "first": 300513,
+      "last": 310000,
+      "count": 9488,
+      "seconds": 47.4934,
+      "sha256": "ddfc82c0b03ffc2392c902e5b67cb13d1198355d4dfb6335e9cf1f6abbe9cf5b"
+    },
+    {
+      "file": "run-310001-320000.txt",
+      "first": 310001,
+      "last": 320000,
+      "count": 10000,
+      "seconds": 54.0056,
+      "sha256": "b679ba3b127db3cc5389d124616ffda9e58f0c563761d5d3aa1277bd4775bdf0"
+    }
+  ],
+  "source_sha256": "6bba1f43f445a6a97e4c42299c19c6c454f7e353f7a9ebfe39e49eeb5c327190",
+  "independent_rhs_300001": [
+    "RHS=300001; admissible exceptional assignments by partition=[0, 0, 0, 66, 452071]",
+    "exact pair targets=907321; matching low 64-bit values=0; exact matches=0"
+  ],
+  "self_test": "Self-tests passed: exact 2/3/4-term sums, five positive synthetic partition cases, independent brute force for f=1..45."
+}

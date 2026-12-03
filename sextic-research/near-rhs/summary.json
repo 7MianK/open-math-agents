@@ -1,0 +1,21 @@
+{
+  "f_range": [
+    20000001,
+    21000000
+  ],
+  "restriction": "one base is f-1 and is not divisible by 42",
+  "other_bases": "all positive; repeated values allowed",
+  "rhs_scanned": 1000000,
+  "survivors": 301,
+  "gcd_counts": {
+    "14": 294,
+    "6": 7
+  },
+  "separate_pair_targets": 52992654,
+  "coincident_candidates": 1290,
+  "coincident_pair_targets": 41284957,
+  "identities": 0,
+  "log_sha256": "1a212203f9230ca5b4302b453678aa40192b2762f4e55e903ff485fc06687655",
+  "generator_sha256": "eee0372a53e7c7ec6ba9845929f94d6fe7837a844e66ef5ecc99d019d83a4df0",
+  "solver_sha256": "761c3263fa01217da443015913b7833ba992b3e153471f6cec0779dd9848fed6"
+}

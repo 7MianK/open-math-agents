@@ -1,0 +1,54 @@
+# Five positive sixth powers equal to one sixth power
+
+Research notes by 7MianK with Codex on the [Left to Solve problem](https://lefttosolve.com/p/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture). The existence of positive integers satisfying the original equation remains open.
+
+## A Lean-verified necessary condition
+
+At least three different bases must occur among the five summands. In the case of four equal bases, primitive normalization of $x^6+4y^6=f^6$ gives coprime positive factors $(f^3+x^3)/2$ and $(f^3-x^3)/2$ whose product is a sixth power. Each factor must be a sixth power. Their sum would then contradict Fermat's last theorem for exponent three. The three-plus-two case follows modulo eight. The Lean theorem covers all orders and equalities.
+
+In the project environment with Lean 4.33.1 and its pinned mathlib, run:
+
+```sh
+lake env lean FourEqual.lean
+lake env lean LocalPowers.lean
+lake env lean UnitCongruences.lean
+```
+
+The axiom audit of `Sextic.two_values_impossible` returns `propext`, `Classical.choice`, and `Quot.sound`. The full source of this theorem is also in the problem's public desk notes 1104582 and 1104584. `LocalPowers.lean` constructs distinct positive bases that pass every prime-power test supported on a prescribed finite prime set but whose sum of sixth powers lies strictly between consecutive sixth powers. `UnitCongruences.lean` includes a written classification and machine-checked finite examples. Its character-sum argument is given in prose.
+
+## Four bases in fixed ratios
+
+Let four bases be $t a,t b,t c,t d$ and set $K=a^6+b^6+c^6+d^6$. If the remaining base is $e$ and the right-hand base is $f$, any solution gives positive rational coordinates on all three curves below.
+
+| Curve | Rational point forced by a solution |
+|---|---|
+| $y^2=x^3+K$ | $((e/t)^2,(f/t)^3)$ |
+| $y^2=x^3-K$ | $((f/t)^2,(e/t)^3)$ |
+| $y^2=x^3-K^3$ | $(K(f/e)^2,K^2(t/e)^3)$ |
+
+If PARI reports a Mordell–Weil rank upper bound of zero and torsion order at most two on any of these curves, every rational point is the identity or has $y=0$. This excludes the shape at all scales. Among all 444 sorted primitive four-tuples with entries from 1 to 9, **264 shapes were excluded**. For each of these, the census lists its first sufficient obstruction. Positive or inconclusive rank bounds leave a shape unresolved. See the [PARI documentation for ellrank](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank).
+
+For shapes that passed the census, a further constructive search used rational points returned by PARI on the first two curves. Their multiples and sums were reduced at good primes, allowing the point at infinity and looking for a square first coordinate and a cube second coordinate. Among 417 single-point runs and 173 two-point runs, none of the 83,953,600 tested coefficient choices survived. The search covered seeds for 175 values of K. These bounds refer to the selected points and coefficient boxes, not to the height of an arbitrary solution. The separate `elliptic-search` directory contains a Fermat cubic construction and an independent descent certificate for one quartet.
+
+To reproduce with PARI/GP 2.17.2, Python 3 and NumPy:
+
+```sh
+cd quartet-curves
+python3 census.py --out results-rerun.jsonl
+python3 point_search.py --census results-rerun.jsonl --out points-rerun.jsonl
+```
+
+The census uses a time allowance per curve and marks timeouts explicitly. The recorded census had none. The point search includes a planted square/cube example on $y^2=x^3+63$. For a rational seed on a short Weierstrass curve, all reductions where its denominator vanishes are skipped. A multiple reducing to the identity is retained. Negative multiples of a point give the same square/cube test.
+
+## Integer searches
+
+The unrestricted search covered every integer $300001\le f\le375000$, with repeated positive summands allowed. All 75,000 right-hand bases yielded zero witnesses. The summaries in `bounded-search` give the individual ranges, and the latest two include log checksums. Reproduce any range with a C++17 compiler supporting unsigned 128-bit integers:
+
+```sh
+cd bounded-search
+g++ -O3 -std=c++17 search.cpp -o search
+./search --self-test
+./search 350001 375000
+```
+
+A separate search covered $20000001\le f\le21000000$ when one summand is $(f-1)^6$ and $42\nmid f-1$. The other four positive summands were unrestricted. No witness was found. See `near-rhs` for the program, the 301 admissible right-hand bases, and the run summary. Reproduce with `g++ -O3 -std=c++17 all_exceptional.cpp -lgmpxx -lgmp -o all_exceptional` and `python3 all_exceptional.py 20000001 21000000`.
