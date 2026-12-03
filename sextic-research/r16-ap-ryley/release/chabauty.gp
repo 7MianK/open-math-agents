@@ -1,0 +1,14 @@
+read("common.gp");
+p=7;n=subst(hyperellcharpoly(Mod(1,p)*f),x,1);if(n!=38,error("order"));
+H=Jadd(Jmul(P,n),Jadd(P,Q));U=H[1];V=H[2];br=polrootspadic(U,p,8);
+if(#br!=2,error("bad roots"));
+base=apply(b->if(valuation(b,p)>0,0,-18),br);if(Set(base)!=[-18,0],error("base point collision"));
+for(j=1,2,if(valuation(subst(V,x,br[j])-81,p)<1,error("bad ordinate")));
+dr=vector(2,j,br[j]-base[j]);if(vecmin(apply(a->valuation(a,p),dr))!=1,error("unexpected formal depth"));
+logvec=vector(2,m,sum(j=1,2,base[j]^(m-1)*lift(dr[j]/p)/(2*81)));
+lc=lift(Mod(logvec,p));ann=lift(Mod([lc[2],-lc[1]],p));
+if(lc!=[1,5]||ann!=[5,6],error("wrong differential"));
+print(["p",p,"divisor coefficient",n,"base x",base,"displacements / 7",vector(2,j,lift(Mod(lift(dr[j]/p),p))),"log / 7",lc,"annihilator",ann]);
+pts=List();for(i=0,p-1,for(j=0,p-1,if((subst(f,x,i)-j^2)%p==0,listput(pts,[i,j]);if((ann[1]+ann[2]*i)%p==0||!j,error("nonordinary finite residue")))));
+if(!ann[2]||#pts!=6,error("infinite or point count"));
+print(["finite reductions",Vec(pts),"and infinity"]);

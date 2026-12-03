@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+'GaussianSix.gaussian_fifth_times_conjugate_real_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.real_derivative_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.no_real_derivative_zero_of_count_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.no_real_derivative_zero_of_length_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.gaussian_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.gaussian_sixth_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.gaussian_fifth_times_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.ramified_real_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianSix.axis_parity' depends on axioms: [propext, Quot.sound]
+'GaussianSix.axis_count_impossible' depends on axioms: [propext, Quot.sound]
+replaying GaussianSix
+leanchecker exited successfully

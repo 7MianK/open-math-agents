@@ -1,0 +1,18 @@
+f=x^5+45*x^4+675*x^3+3888*x^2+8748*x+6561; A=x^2+18*x+27; B=x^3+27*x^2+162*x+243;
+L=[x^2-6,x^3-3*x+1];K=apply(nfinit,L);r=vector(2,i,Mod(x,L[i])); U=r[1];V=r[2];
+ttheta=[-9+3*U,-3*V^2-6*V-3];if(subst(A,x,ttheta[1])||subst(B,x,ttheta[2]),error("bad embeddings"));
+S=concat(apply(w->[w,1],[-1,5+2*U,2+U,3+U]),apply(w->[1,w],[-1,V,V-1,V+1,2]));
+C=vector(512,k,vector(2,i,prod(j=1,9,if(bittest(k-1,j-1),S[j][i],1))));
+dc(s)=vector(2,i,s-ttheta[i]);
+TT=[-subst(B,x,ttheta[1]),subst(A,x,ttheta[2])];P=dc(0);Q=dc(-18);
+scale2(v,w)=vector(2,i,v[i]*w[i]);
+V2=[P,Q,TT,dc(-2998)];V3=[P,TT];
+span(h)=vector(2^#h,k,vector(2,i,prod(j=1,#h,if(bittest(k-1,j-1),h[j][i],1))));
+sreal(v)=concat(vector(2,i,nfeltsign(K[i],v[i])));
+myset(i)=if(issquare(prod(k=1,2,nfeltnorm(K[k],C[i][k]))),1,0);
+live=select(i->myset(i),[1..512]);print(["norm",#live]);
+realimg=Set(apply(sreal,span([dc(-18),dc(-4)])));if(subst(f,x,-4)<=0||#realimg!=4,error("bad real input"));live=select(i->setsearch(realimg,sreal(C[i])),live);print(["real",#live]);
+same(v,w,ps)=prod(i=1,2,nfislocalpower(K[i],ps[i],v[i]/w[i],2));
+at(p,gs)={my(ps=vector(2,i,idealprimedec(K[i],p)[1]),v=span(gs),rep=List());for(k=1,#v,if(!#select(j->same(v[k],j,ps),Vec(rep)),listput(rep,v[k])));print(["image size",p,#rep]);if(#rep!=if(p==2,8,2),error("incomplete local subgroup"));live=select(i->#select(vv->same(C[i],vv,ps),Vec(rep)),live);print(["prime",p,#live,apply(i->i-1,live)]);};
+at(3,V3);at(2,V2);
+if(subst(f,x,-2998)%8!=1,error("no dyadic point"));for(i=1,2,for(j=1,2,if(#idealprimedec(K[i],[2,3][j])!=1,error("split local field"))));

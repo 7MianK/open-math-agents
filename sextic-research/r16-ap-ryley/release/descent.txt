@@ -1,0 +1,6 @@
+["gen,norm", 9, 64]
+["reals", 16]
+["prime", 3, "full local", 2, "Selmer survivors", 8, [0, 51, 221, 238, 324, 375, 409, 426]]
+["new local point x", 2, -2998]
+["prime", 2, "full local", 8, "Selmer survivors", 4, [0, 238, 324, 426]]
+["rank", 1]
