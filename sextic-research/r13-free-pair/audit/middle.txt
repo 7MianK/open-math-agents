@@ -1,0 +1,1 @@
+shell targets, factor allocations, excluded, reaching last stage: 3542 8121 8045 76

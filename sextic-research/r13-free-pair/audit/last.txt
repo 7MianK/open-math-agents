@@ -1,0 +1,2 @@
+targets, factor allocations, individually obstructed ring classes: [75, 76, 411]
+All required obstructions verified on all pairs (x,y) modulo each prime.

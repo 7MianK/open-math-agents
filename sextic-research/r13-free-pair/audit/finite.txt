@@ -1,0 +1,9 @@
+2-adic, 3-adic primitive classes: [(0, 1), (1, 1), (1, 5)] [(0, 1), (0, 2)]
+unit residue restriction 7 2 6
+unit residue restriction 19 9 18
+unit residue restriction 31 15 30
+unit residue restriction 43 28 42
+unit residue restriction 67 55 66
+unit residue restriction 79 65 78
+unit residue restriction 139 115 138
+unit residue restriction 223 185 222

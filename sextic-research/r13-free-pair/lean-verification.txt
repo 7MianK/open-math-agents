@@ -1,0 +1,3 @@
+'SexticFreePair.points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticFreePair.xCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticFreePair.secondCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]

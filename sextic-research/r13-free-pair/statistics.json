@@ -1,0 +1,22 @@
+{
+  "full-65000": {
+    "primitive triples": 64208582,
+    "small prime survivors": 48861,
+    "unresolved": 0,
+    "everywhere locally soluble rows": 27915,
+    "Gaussian survivors": 3559,
+    "factor split survivors": 75,
+    "factor split assignments": 76,
+    "distinct locally soluble sixth-free coefficients": 27915
+  },
+  "any-3000": {
+    "primitive triples": 17490142,
+    "small prime survivors": 556729,
+    "unresolved": 0,
+    "everywhere locally soluble rows": 305106,
+    "Gaussian survivors": 36604,
+    "factor split survivors": 969,
+    "factor split assignments": 990,
+    "distinct locally soluble sixth-free coefficients": 305094
+  }
+}
