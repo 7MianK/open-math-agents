@@ -1,0 +1,6 @@
+PARI proven prime count, least Boolean result, largest bit length: [584, 1, 153]
+rational heights and sizes: [250, 800, 15000] [26, 61, 171]
+all triples, positive residual, universal congruences, after valuations: 271206 256911 391 206
+residuals after factor local tests: 61
+rationals remaining [(231288005, (224171451, 112111090, 90957750), 4303542985628596875601011963477989089346), (754231525, (87507525, 202002878, 296613750), 33401102435885368531191084049964231926544809)]
+excluded triples 271204 of 271206

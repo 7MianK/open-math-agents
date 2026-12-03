@@ -56,3 +56,9 @@ g++ -O3 -std=c++17 search.cpp -o search
 ```
 
 A separate search covered $20000001\le f\le21000000$ when one summand is $(f-1)^6$ and $42\nmid f-1$. The other four positive summands were unrestricted. No witness was found. See `near-rhs` for the program, the 301 admissible right-hand bases, and the run summary. Reproduce with `g++ -O3 -std=c++17 all_exceptional.cpp -lgmpxx -lgmp -o all_exceptional` and `python3 all_exceptional.py 20000001 21000000`.
+
+## Fixing ratios to the right-hand base
+
+The [four-term local criterion](reverse-local/README.md) gives necessary and sufficient conditions for a positive rational number to be a sum of four sixth powers over every completion of the rationals. For the ratio of one summand to the right-hand base, only the primes 2, 3, 7 and 31 can give a local obstruction. [Lean proofs and a ratio census](reverse-ratio/README.md) quantify the resulting exclusions at 31.
+
+For a primitive witness with three different exceptional summands at 2, 3 and 7, at least one of their reduced denominators relative to the right-hand base must exceed 250, 800 and 15,000, respectively. [The descent and certificates](distinct-ratios/README.md) exclude all 271,206 eligible triples in that box at arbitrary scale.

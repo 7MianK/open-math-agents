@@ -1,0 +1,4 @@
+rank bounds, Sha bound, independent points = [0, 0, 0, []]
+rational torsion = [4, [4], [[1, 1]]]
+finite reduction sizes = [8, 8]
+double (1,1) = [0, 0]

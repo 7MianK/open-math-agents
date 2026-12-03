@@ -1,0 +1,110 @@
+{
+  "census": {
+    "maximum_F": 5000000,
+    "divisible_31": 1424829541816,
+    "valuation_at_least_6": 33184,
+    "valuation_positive_multiple_of_6": 32114,
+    "ratios_excluded_all_denominators": 1424829509702
+  },
+  "finite_search": {
+    "small": {
+      "candidate_ratios": 6,
+      "excluded_by_valuation": [
+        [
+          187,
+          56
+        ]
+      ],
+      "ratios_and_scale_counts": [
+        [
+          131,
+          112,
+          1134
+        ],
+        [
+          145,
+          98,
+          1134
+        ],
+        [
+          173,
+          70,
+          1134
+        ],
+        [
+          215,
+          28,
+          1134
+        ],
+        [
+          229,
+          14,
+          1134
+        ]
+      ],
+      "cases": 5670,
+      "min_rhs": 536707,
+      "max_rhs": 1875739
+    },
+    "lift": {
+      "candidate_ratios": 7,
+      "excluded_by_valuation": [],
+      "ratios_and_scale_counts": [
+        [
+          1851019,
+          425824,
+          9
+        ],
+        [
+          2944541,
+          2930956,
+          10
+        ],
+        [
+          3461417,
+          2373742,
+          5
+        ],
+        [
+          3468979,
+          2429182,
+          5
+        ],
+        [
+          3562141,
+          173992,
+          5
+        ],
+        [
+          4290313,
+          168980,
+          4
+        ],
+        [
+          4963199,
+          1212008,
+          3
+        ]
+      ],
+      "cases": 41,
+      "min_rhs": 1851019,
+      "max_rhs": 108948017
+    }
+  },
+  "cases": 5711,
+  "witnesses": 0,
+  "counts": {
+    "separate_pairs": 178394751,
+    "coincident_candidates": 5526,
+    "coincident_pairs": 125377276
+  },
+  "independent_case": {
+    "F": 2944541,
+    "E": 2930956,
+    "scale": 1,
+    "distinct_pair_sums": 770661,
+    "separate": 154,
+    "coincident": 0,
+    "matches": 0
+  }
+}
