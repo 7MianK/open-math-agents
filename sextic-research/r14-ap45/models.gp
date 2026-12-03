@@ -1,0 +1,10 @@
+default(realprecision,160);
+f=x^3-x^2-2716798806*x-54668111641344;K=nfinit(f);C=3^2*5^2*17^2*22713910537; P=Mod(x,f);
+G=[509866158821617057/510*P^2-3397600806174772381853/102*P-137497916702856192611019297/85,10031605747792246189/255*P^2-60417924539890500876809/51*P-6089894193272776087110401418/85,-4196258881462069461/85*P^2+25384541912810076258819/17*P+7511624496761002337171627136/85];
+mkg(g,index)={my(F=idealfactor(K,g),I=matid(3),dk=Mod(deriv(f),f),a=g/dk,es=nfeltembed(K,a));if(!ispower(nfeltnorm(K,g)/C,3),error("wrong norm"));
+for(j=1,matsize(F)[1],I=idealmul(K,I,idealpow(K,F[j,1],-floor(F[j,2]/3))));my(T=matrix(3,3));for(j=1,3,my(z=nfeltembed(K,I[,j]));T[1,j]=abs(es[1])^(1/3)*z[1];T[2,j]=abs(es[2])^(1/3)*real(z[2]);T[3,j]=abs(es[2])^(1/3)*imag(z[2]));
+my(H=I*qflll(round(T*10^40)),bs=vector(3,j,nfbasistoalg(K,H[,j])),co=List());
+for(i=0,3,for(j=0,3-i,my(k=3-i-j,aa=6/(i!*j!*k!)*nfelttrace(K,a*bs[1]^i*bs[2]^j*bs[3]^k));listput(co,[i,j,k,aa])));
+my(c=content(vector(#co,j,co[j][4])),coeff=vector(#co,j,[co[j][1],co[j][2],co[j][3],co[j][4]/c]));print(["model",index,coeff]);print(["basis",index,vector(3,k,Vec(H[,k]))]);
+my(eq=sum(k=1,#coeff,coeff[k][4]*'u^coeff[k][1]*'v^coeff[k][2]),E=ellminimalmodel(ellinit(ellfromeqn(eq))),N=16829761372931924273,E0=ellminimalmodel(ellinit([0,10173*(3*N)^2])));if(E[1..5]!=E0[1..5],error("unexpected Jacobian"));print(["jacobian",index,E[1..5]]);};
+for(i=1,3,mkg(G[i],i-1));

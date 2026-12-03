@@ -1,0 +1,2 @@
+Mixed-field comparisons agree at 70 allocated steps.
+Ramified-ring comparisons agree at 8 allocated steps.

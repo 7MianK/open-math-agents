@@ -1,0 +1,4 @@
+index 0 gradient resultant exponents at bad primes [4, 24, 12, 12, 2, 4, 4]
+index 1 gradient resultant exponents at bad primes [4, 24, 12, 12, 2, 4, 4]
+index 2 gradient resultant exponents at bad primes [4, 24, 12, 12, 2, 4, 4]
+Three covariants, 21 Hensel certificates, three global minimizations verified.

@@ -1,0 +1,5 @@
+local modulus 3 remaining 3
+local modulus 9 remaining 0
+unramified survivors [(299, 84)]
+verified endpoints, ideal allocations, initial sixth-power classes 108 123 13284
+global survivors 0

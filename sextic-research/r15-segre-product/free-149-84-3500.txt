@@ -1,0 +1,2 @@
+retained planted distinct free pair and exceptional equal-pair class 2
+f=149 e=84 first_height=3500 total=3724312 {"Gaussian": 194, "coprime factors": 15267, "joint": 6, "local": 3708845}

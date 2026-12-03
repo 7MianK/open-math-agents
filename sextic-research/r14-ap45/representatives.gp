@@ -1,0 +1,11 @@
+default(realprecision,160);
+f=x^3-x^2-2716798806*x-54668111641344;K=nfinit(f);C=3^2*5^2*17^2*22713910537; P=Mod(x,f);
+G=[509866158821617057/510*P^2-3397600806174772381853/102*P-137497916702856192611019297/85,10031605747792246189/255*P^2-60417924539890500876809/51*P-6089894193272776087110401418/85,-4196258881462069461/85*P^2+25384541912810076258819/17*P+7511624496761002337171627136/85];
+N=16829761372931924273;q=740945129;p=22713910537;
+if(K.disc!=-3391*q^2||K.index!=510||kronecker(-3391,q)!=-1||qfbclassno(-3391)!=37,error("field data"));
+if(!isprime(q)||!isprime(p)||!isprime(3391)||N!=q*p,error("factorization"));
+Pq=idealprimedec(K,q);if(#Pq!=1||Pq[1].e!=3||Pq[1].f!=1||q%9!=5,error("unit elimination"));
+check(g,k)={my(F=idealfactor(K,g),good=[2,3,5,17,p],places=List());for(j=1,matsize(F)[1],if(F[j,2]%3 && !setsearch(good,F[j,1].p),error("outside support")));
+for(j=1,#good,my(D=idealprimedec(K,good[j]),vs=vector(#D,h,idealval(K,g,D[h])%3));listput(places,vs));
+my(expected=[[0,k,(3-k)%3],[2,0],[0,2,0],[0,2,0],[1,0]]);if(Vec(places)!=expected||!ispower(nfeltnorm(K,g)/C,3),error("wrong classes"));print(["representative",k,Vec(places),"norm cube",sqrtnint(abs(nfeltnorm(K,g)/C),3)]);};
+for(j=1,3,check(G[j],j-1));

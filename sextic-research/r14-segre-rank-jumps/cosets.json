@@ -1,0 +1,1 @@
+[{"seed":[126,252,271],"generators":[{"ijk":[4,0,0],"mod3":[1,2],"square3":[true,false],"positive":[true,true]},{"ijk":[1,3,0],"mod3":[2,null],"square3":[false,true],"positive":[true,true]}],"admissible":[{"ijk":[1,0,0],"mod3":[1,2],"square3":[true,false],"positive":[true,false]}]}]

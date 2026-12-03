@@ -1,0 +1,8 @@
+p 2 allowed (valuation mod 6, unit residue) [(0, 1), (1, 1), (1, 5), (2, 1), (2, 5)]
+p 3 allowed (valuation mod 6, unit residue) [(0, 1), (0, 2), (0, 4)]
+p 7 allowed (valuation mod 6, unit residue) [(0, 1), (0, 2), (0, 4)]
+p 19 excluded unit residues [10, 13, 15]
+p 31 excluded unit residues [11, 13, 21, 22, 26]
+independent ranges F<=180, shape height<=14 {'local237': 91, 'small_inert': 13, 'everywhere_local': 4} exact hits 0
+first everywhere-locally-soluble endpoint (109, 84) factorization [(5, 2), (13, 1), (193, 1), (2161, 1), (9781, 1)]
+exact planted fractional quartet 126/5 182/5 693/5 1001/5

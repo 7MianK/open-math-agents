@@ -1,0 +1,4 @@
+control target=71476452047882 shapes=(2,11),(9,13) reduced_scale=7/5 quartet=126/5,182/5,693/5,1001/5 repeated_scale=1/5 negative_control=passed
+shape_signature_collision 1237 1934 242 3383 exact_same_class=0
+shape_signature_collision 171 3074 1900 3169 exact_same_class=0
+shape_height=3500 shapes=3724312 signature_keys=3724310 support_primes=3157011 endpoints=1..180 local237=91 small_inert=13 factored=13 everywhere_local=4 bucket_viable=4 bucket_entries_probed=4532 character_matches=0 hits=0

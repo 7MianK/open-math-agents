@@ -1,0 +1,1 @@
+{"height": 3000, "endpoint_pairs": 28326, "small_local": 6660, "factor_local": 2311}

@@ -1,0 +1,5 @@
+control target=71476452047882 shapes=(2,11),(9,13) reduced_scale=7/5 quartet=126/5,182/5,693/5,1001/5 repeated_scale=1/5 negative_control=passed
+shape_signature_collision 1237 1934 242 3383 exact_same_class=0
+shape_signature_collision 171 3074 1900 3169 exact_same_class=0
+shape_height=3500 shapes=3724312 signature_keys=3724310 support_primes=3157011 endpoints=1..150000 local237=74692798 small_inert=14513955 factored=14513955 everywhere_local=992111 bucket_viable=152913 bucket_entries_probed=5147919 character_matches=0 hits=0
+shape_height=3500 shapes=3724312 signature_keys=3724310 support_primes=3157011 endpoints=1000001..1002500 local237=16637526 small_inert=3241065 factored=3241065 everywhere_local=154934 bucket_viable=9043 bucket_entries_probed=64286 character_matches=0 hits=0

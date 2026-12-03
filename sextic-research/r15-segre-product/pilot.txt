@@ -1,0 +1,2 @@
+control target=71476452047882 shapes=(2,11),(9,13) reduced_scale=7/5 quartet=126/5,182/5,693/5,1001/5 repeated_scale=1/5 negative_control=passed
+shape_height=250 shapes=19024 signature_keys=19024 support_primes=17616 endpoints=1..4000 local237=52912 small_inert=10698 factored=10698 everywhere_local=1368 bucket_viable=188 bucket_entries_probed=1324 character_matches=0 hits=0

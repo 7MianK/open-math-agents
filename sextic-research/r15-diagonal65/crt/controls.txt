@@ -1,0 +1,16 @@
+POINT f=-67 a=-562 u=67 v=562 t=11
+ROW f=-67 a=-562 T=12 lattices=48 sites=1 modular=1 exact=1 hits=1
+POINT f=-3165 a=-107 u=3165 v=107 t=11
+ROW f=-3165 a=-107 T=12 lattices=2 sites=1 modular=1 exact=1 hits=1
+POINT f=-2964 a=-1579 u=2964 v=1579 t=11
+ROW f=-2964 a=-1579 T=12 lattices=72 sites=1 modular=1 exact=1 hits=1
+POINT f=-2897 a=-2141 u=2897 v=2141 t=11
+ROW f=-2897 a=-2141 T=12 lattices=144 sites=1 modular=1 exact=1 hits=1
+ROW f=0 a=-1 T=12 lattices=1 sites=0 modular=0 exact=0 hits=0
+POINT f=0 a=-66 u=1 v=1 t=1
+ROW f=0 a=-66 T=12 lattices=4 sites=21 modular=17 exact=1 hits=1
+POINT f=0 a=-129 u=2 v=1 t=1
+ROW f=0 a=-129 T=12 lattices=12 sites=40 modular=17 exact=1 hits=1
+POINT f=0 a=-4161 u=4 v=1 t=1
+POINT f=0 a=-4161 u=1 v=2 t=1
+ROW f=0 a=-4161 T=12 lattices=72 sites=39 modular=32 exact=2 hits=2

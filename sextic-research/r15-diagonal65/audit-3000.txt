@@ -1,0 +1,5 @@
+Verified complete orientation sets, individual source-chart obstructions and remaining targets: 2311 11018 3876 108
+Recovered planted orientation for (u,v,t,N): 67 562 11 1156046114289 11
+Recovered planted orientation for (u,v,t,N): 3165 107 11 567395931428210 1
+Recovered planted orientation for (u,v,t,N): 2964 1579 11 951404660122241 0
+Recovered planted orientation for (u,v,t,N): 2897 2141 11 3867607956918954 7

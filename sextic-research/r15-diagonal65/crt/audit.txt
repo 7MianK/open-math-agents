@@ -1,0 +1,2 @@
+prime-power exhaustive checks 15
+independent rectangle and exhaustive sixth-power recovery 8 fixtures 104 sites 8 points

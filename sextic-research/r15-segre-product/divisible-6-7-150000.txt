@@ -1,0 +1,1 @@
+first=(6,7) S=164305 CRT_roots=24 F<=150000 {"Gaussian": 1, "candidate endpoints": 330962, "coprime factors": 8, "everywhere locally soluble": 9, "other finite-place failures": 66777, "other inert factors": 60}
