@@ -1,0 +1,1 @@
+slopes 90 initial unordered squareclass triples 547 excluded slopes 90 remaining slopes 0 remaining triples 0

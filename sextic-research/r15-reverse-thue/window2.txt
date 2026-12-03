@@ -1,0 +1,1 @@
+2 H 100000 prefix 1250000 A0 27370669 narrow 1090 extra 1 eligible_extra 0 primitive_local 321 triple_mod 165 hits 0

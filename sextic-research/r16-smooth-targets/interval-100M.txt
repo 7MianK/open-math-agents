@@ -1,0 +1,3 @@
+smooth bases 935 normalized pair sums 6982
+bound 100000000 RHS after preliminary modular sieve 362682
+stage counts {'passed 13,19': 362682, 'all marker pools nonempty': 121741, 'tails 3': 3486, 'tails 2': 314721, 'tails 4': 1} complete hits [] seconds 5.9

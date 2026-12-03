@@ -78,4 +78,12 @@ def main():
   data[p]=row
  (root/'reciprocity.json').write_text(json.dumps(data,separators=(',',':'))+'\n')
  print([(p,v['quadratic_char_a'],v['local_invariant_twice']) for p,v in data.items()])
+ # A genuine planted AP with nonzero quaternion invariants at two different places.
+ # beta=theta+2 has norm -4, j=16 theta/beta^3 from the planted tangent.
+ # At 23,103 its unit squareclass agrees with theta*(theta+2).
+ assert norm((2,1,0))==-4
+ for p in (23,103):
+  v=sum(char((0,2,1),p,m)==-1 for m,e in flist(p) if char(A,p,m)==0)%2
+  assert v==1
+ print('Planted beta=theta+2: the invariants at 23 and 103 both equal one half, all others zero.')
 if __name__=='__main__':main()

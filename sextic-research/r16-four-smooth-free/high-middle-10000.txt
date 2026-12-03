@@ -1,0 +1,2 @@
+smooth bases 308769 normalized pair sums 2958683
+middle10000 {'F windows': 3225, 'all X': 32250000, 'passed coupled unit masks': 311388, 'positive witnesses': 0} {4: 311388, 3: 135746, 2: 336780} 15.16

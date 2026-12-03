@@ -1,0 +1,1 @@
+height 12000 unordered-be 72006000 after-local 15320 primitive 1905 D-positive 0 square-discriminant 0 F-square 0 a-square 0 positive-solutions 0

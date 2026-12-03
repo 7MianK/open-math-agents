@@ -1,0 +1,1 @@
+e 23 F 41753905413413116367045797 positive/negative bases 10541 10532 bucket pairs 55465319 compatible quadruples 1914255622 exact-root targets 0 hits 0

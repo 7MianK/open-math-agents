@@ -1,0 +1,11 @@
+smooth bases 308769 normalized pair sums 2958683
+25 completed
+30 completed
+35 completed
+40 completed
+45 completed
+50 completed
+55 completed
+59 completed
+60 completed
+integer RHS 9009 primitive-eligible 2577 stage counts {'passed 13,19': 2255, 'all marker pools nonempty': 620, 'tails 2': 3360057, 'tails 3': 30} positive witnesses [] seconds 33.6

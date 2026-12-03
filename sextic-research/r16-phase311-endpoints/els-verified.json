@@ -1,0 +1,90 @@
+[
+  {
+    "F": 1081,
+    "C": 840,
+    "local": {
+      "near-C": 4,
+      "affine": 196,
+      "infinity": 184
+    },
+    "initial_squareclass_triples": 5,
+    "last_obstruction": 43
+  },
+  {
+    "F": 1835,
+    "C": 252,
+    "local": {
+      "near-C": 3,
+      "infinity": 90,
+      "affine": 289
+    },
+    "initial_squareclass_triples": 2,
+    "last_obstruction": 23
+  },
+  {
+    "F": 1975,
+    "C": 168,
+    "local": {
+      "near-C": 3,
+      "infinity": 96,
+      "affine": 286
+    },
+    "initial_squareclass_triples": 5,
+    "last_obstruction": 13
+  },
+  {
+    "F": 2705,
+    "C": 924,
+    "local": {
+      "near-C": 4,
+      "infinity": 96,
+      "affine": 284
+    },
+    "initial_squareclass_triples": 2,
+    "last_obstruction": 13
+  },
+  {
+    "F": 3125,
+    "C": 2184,
+    "local": {
+      "near-C": 4,
+      "infinity": 97,
+      "affine": 283
+    },
+    "initial_squareclass_triples": 5,
+    "last_obstruction": 29
+  },
+  {
+    "F": 4177,
+    "C": 840,
+    "local": {
+      "near-C": 4,
+      "affine": 290,
+      "infinity": 90
+    },
+    "initial_squareclass_triples": 5,
+    "last_obstruction": 19
+  },
+  {
+    "F": 4705,
+    "C": 2772,
+    "local": {
+      "near-C": 4,
+      "infinity": 96,
+      "affine": 283
+    },
+    "initial_squareclass_triples": 5,
+    "last_obstruction": 29
+  },
+  {
+    "F": 4955,
+    "C": 3864,
+    "local": {
+      "near-C": 4,
+      "infinity": 99,
+      "affine": 283
+    },
+    "initial_squareclass_triples": 5,
+    "last_obstruction": 31
+  }
+]

@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+'Phase311.pythagorean_product_ne_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase311.pythagorean_three_equal_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Phase311
+leanchecker exited successfully

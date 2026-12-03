@@ -1,0 +1,2 @@
+exact dyadic-bracket/euclidean checks 38 upper fractions matched 506
+two planted scalar residuals recover the integral pair (1,2) and rational-only pair (44/5,117/5)

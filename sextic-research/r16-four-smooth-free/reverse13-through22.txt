@@ -1,0 +1,6 @@
+e 17 F 8650415919381337933 positive/negative bases 4121 4109 bucket pairs 8443611 compatible quadruples 44426392 exact-root targets 0 hits 0
+e 18 F 112455406951957393129 positive/negative bases 4927 4909 bucket pairs 12051214 compatible quadruples 90687745 exact-root targets 0 hits 0
+e 19 F 1461920290375446110677 positive/negative bases 5827 5819 bucket pairs 16932618 compatible quadruples 178331779 exact-root targets 0 hits 0
+e 20 F 19004963774880799438801 positive/negative bases 6832 6828 bucket pairs 23313411 compatible quadruples 337708328 exact-root targets 0 hits 0
+e 21 F 247064529073450392704413 positive/negative bases 7955 7941 bucket pairs 31532870 compatible quadruples 619504634 exact-root targets 0 hits 0
+e 22 F 3211838877954855105157369 positive/negative bases 9187 9171 bucket pairs 42057282 compatible quadruples 1102350161 exact-root targets 0 hits 0

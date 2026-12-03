@@ -1,0 +1,3 @@
+finite 13889 norm-admissible 7379 prime factors certified 26306 initial class triples 78416 surviving triples 2
+surviving slopes [(67961, 8400, [(1, 1, 21663240801173305441)]), (97795, 48216, [(1, 7173360961, 16603928401)])]
+terminal conic obstructions at 421 verified

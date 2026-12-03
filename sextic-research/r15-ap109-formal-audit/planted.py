@@ -14,7 +14,7 @@ def run():
  path=root.parent/'r15-ap109-audit'/'audit.py'
  sp=importlib.util.spec_from_file_location('direct_residue',path);rr=importlib.util.module_from_spec(sp);sp.loader.exec_module(rr)
  z0=(0,1,0);baseg=(2,-4,0); out=[]
- for beta in [(1,0,0),(3,1,0)]:
+ for beta in [(1,0,0),(3,1,0),(2,1,0)]:
   h=mult(mult(beta,beta),beta);w=inv(h)
   gamma=mult(baseg,mult(w,w));u=sx(w,2);t=sx(w,-2)
   j=sx(mult(z0,w),16);jp=sx(w,8)
@@ -32,5 +32,5 @@ def run():
     m=sum(F.char(F.scale(a,F.value(pack(j))))<<i for i,F in enumerate(fs));assert m in allow
    out.append([beta,p,cls,cls2,sorted(allow),len(dirs),zeros])
  (root/'planted.json').write_text(json.dumps(out,separators=(',',':'))+'\n')
- print('two actual source points, all three tested primes and all rational gauges passed')
+ print('three actual source points, all three tested primes and all rational gauges passed')
 if __name__=='__main__':run()

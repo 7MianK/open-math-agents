@@ -1,0 +1,15 @@
+{
+  "first": 1000001,
+  "last": 1500000,
+  "width": 500000,
+  "witness": null,
+  "partition_assignment_counts": [
+    5401,
+    135114972,
+    134368863,
+    162146575,
+    4195968120628
+  ],
+  "ordered_full_rows_sha256": "b055776aa45bf39b56396861948c5a3c7401732a0312c4a15f28ee19e97c0ac4",
+  "ordered_decisions_sha256": "35dab79cd8b860bce61d0af6683daa7ad1d81110ff72ed26b4e2c1c7e0db6d11"
+}

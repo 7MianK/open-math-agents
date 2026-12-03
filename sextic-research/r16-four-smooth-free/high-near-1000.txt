@@ -1,0 +1,2 @@
+smooth bases 308769 normalized pair sums 2958683
+near1000 {'F windows': 3225, 'all X': 3225000, 'passed coupled unit masks': 22903} {4: 22903, 3: 9252, 2: 18133} 9.48

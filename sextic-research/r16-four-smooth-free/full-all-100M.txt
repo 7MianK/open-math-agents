@@ -1,0 +1,2 @@
+smooth bases 935 normalized pair sums 6982
+full100000013 {'F windows': 101, 'all X': 4487950114, 'passed coupled unit masks': 4365678, 'original feasible X before reduction': 10099996162, 'positive witnesses': 0} {4: 4365678, 3: 1751872, 2: 465131} 27.35

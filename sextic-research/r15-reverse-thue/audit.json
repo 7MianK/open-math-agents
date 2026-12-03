@@ -1,0 +1,26 @@
+[
+  {
+    "q": 2,
+    "candidates": 321,
+    "unique_7_unit_pivots": 1553,
+    "integer_pair_lookups": 20013642,
+    "largest_candidate_F": 4772987,
+    "hits": 0
+  },
+  {
+    "q": 65,
+    "candidates": 349,
+    "unique_7_unit_pivots": 1678,
+    "integer_pair_lookups": 21531595,
+    "largest_candidate_F": 5526805,
+    "hits": 0
+  },
+  {
+    "q": 4097,
+    "candidates": 187,
+    "unique_7_unit_pivots": 891,
+    "integer_pair_lookups": 11488215,
+    "largest_candidate_F": 4743841,
+    "hits": 0
+  }
+]

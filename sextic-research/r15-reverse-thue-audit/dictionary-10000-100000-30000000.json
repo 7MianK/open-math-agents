@@ -1,0 +1,21 @@
+{
+ "Fmax": 30000000,
+ "height": 10000,
+ "denominator": 100000,
+ "rows": 139433,
+ "minimum": 164634913,
+ "maximum": 1980469370369316672885376,
+ "control": [
+  [
+   16553,
+   24329
+  ]
+ ],
+ "statistics": {
+  "endpoint_pairs": 2860272,
+  "tests_2": 5543599,
+  "tests_65": 3103149,
+  "tests_4097": 1555273
+ },
+ "answers": []
+}

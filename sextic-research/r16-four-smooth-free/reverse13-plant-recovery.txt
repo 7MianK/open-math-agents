@@ -1,0 +1,2 @@
+HIT 42 15876 6804 56010528 169
+e 7 F 62748517 positive/negative bases 232 232 bucket pairs 27017 compatible quadruples 630 exact-root targets 1 hits 1

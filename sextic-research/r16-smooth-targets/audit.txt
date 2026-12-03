@@ -1,0 +1,2 @@
+smooth bases 36 normalized pair sums 149
+complete arbitrary-integer oracle targets 61 tuples 61 height 160

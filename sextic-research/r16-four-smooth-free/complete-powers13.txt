@@ -1,0 +1,14 @@
+smooth bases 3908 normalized pair sums 32798
+exponent 1 F 13 residuals 0 solutions []
+exponent 2 F 169 residuals 0 solutions []
+exponent 3 F 2197 residuals 0 solutions []
+exponent 4 F 28561 residuals 0 solutions []
+exponent 5 F 371293 residuals 0 solutions []
+exponent 6 F 4826809 residuals 0 solutions []
+exponent 7 F 62748517 residuals 47 solutions []
+exponent 8 F 815730721 residuals 614 solutions []
+exponent 9 F 10604499373 residuals 7994 solutions []
+exponent 10 F 137858491849 residuals 103908 solutions []
+exponent 11 F 1792160394037 residuals 1350801 solutions []
+exponent 12 F 23298085122481 residuals 17560392 solutions []
+counts {'F windows': 12, 'all X': 25239592216008, 'passed coupled unit masks': 19023756} time 129.31

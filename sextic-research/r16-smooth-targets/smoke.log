@@ -1,0 +1,4 @@
+smooth bases 93323 normalized pair sums 878018
+Recovered all three planted targets with two, three, and four remaining terms.
+target count 463 first and last (12063348350820368238715343, 47, 15) (9381465766970461872264625493558368225663, 127, 19)
+counts {'passed 13,19': 438, 'all marker pools nonempty': 59, 'tails 2': 55022, 'tails 3': 2} positive witnesses [] seconds 2.69

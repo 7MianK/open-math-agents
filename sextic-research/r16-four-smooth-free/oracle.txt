@@ -1,0 +1,2 @@
+smooth bases 30 normalized pair sums 120
+independent four-summand positive targets 37516

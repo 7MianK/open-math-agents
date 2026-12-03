@@ -1,0 +1,1 @@
+4097 H 100000 prefix 1250000 A0 5589885 narrow 620 extra 0 eligible_extra 0 primitive_local 187 triple_mod 130 hits 0

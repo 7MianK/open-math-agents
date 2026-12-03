@@ -1,0 +1,1 @@
+e 12 F 23298085122481 positive/negative bases 1373 1368 bucket pairs 936315 compatible quadruples 551096 exact-root targets 0 hits 0

@@ -1,0 +1,1 @@
+slopes 7379 initial unordered squareclass triples 78416 excluded slopes 7377 remaining slopes 2 remaining triples 2

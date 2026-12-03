@@ -1,0 +1,3 @@
+independent exact recovery, positive D primitive rows 67258 height 60
+integral and half-integral recovery, all 22 relaxed local controls, elliptic maps, cubic discriminant passed
+genuine pole at 5 included, planted rational triple 1 84/5 31589712/5 retains all three squareclasses through prime 397

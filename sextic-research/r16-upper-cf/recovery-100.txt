@@ -1,0 +1,2 @@
+12 exhaustive Gaussian norm controls, five positive integer pairs, and rational pair (44/5,117/5) passed
+row accounting {"Gaussian": 56, "Gaussian norm pairs": 7868, "coprime factors": 1105, "everywhere locally soluble": 1166, "inert exclusion": 1638, "joint": 5, "rows": 2804} smallest everywhere-local sixth-free class 23526250864252915644157825

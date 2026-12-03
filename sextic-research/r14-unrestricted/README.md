@@ -1,6 +1,6 @@
 # Unrestricted integer search above one million
 
-**All 400,000 right-hand bases from 1,000,001 through 1,400,000 were tested. None has a positive five-term representation.** Combining with the previous complete prefix excludes every integer right-hand base through 1,400,000. The new run has eighty contiguous journals of 5,000 cases. Its ordered decision SHA-256 is `c4d7781e3694c8b16959e09fb81a58c07c1c7ee7e5f054c200c8dfa822726a3d`. [Verified summary, counters and full-row checksum](summary-1400000.json)
+**Every right-hand base through 1,500,000 is excluded.** The earlier complete prefix covers the first million. For the next 500,000 cases, 100 contiguous journals each contain 5,000 integer bases. The verifier checks every row and independently totals the five possible allocations of the exceptional summands at 2, 3 and 7. The ordered decision SHA-256 is `35dab79cd8b860bce61d0af6683daa7ad1d81110ff72ed26b4e2c1c7e0db6d11`. [Counters and row hash](summary-1500000.json)
 
 The decision problem is
 \[
@@ -46,6 +46,7 @@ python3 run.py /tmp/sextic-r14 1100001 1175000
 python3 run.py /tmp/sextic-r14 1175001 1250000
 python3 run.py /tmp/sextic-r14 1250001 1325000
 python3 run.py /tmp/sextic-r14 1325001 1400000
-python3 verify.py 1400000
+python3 run.py /tmp/sextic-r14 1400001 1500000
+python3 verify.py 1500000
 python3 count_controls.py
 ```

@@ -1,0 +1,12 @@
+smooth bases 74 normalized pair sums 371
+PLANTED 9792043925 (6, 14, 21, 42, 462)
+PLANTED 9792043925 (6, 14, 21, 42, 462)
+PLANTED 7752010325 (14, 21, 42, 42, 66)
+PLANTED 10778413141 (6, 21, 42, 42, 154)
+PLANTED 8833910485 (21, 42, 42, 42, 22)
+PLANTED 9963576167 (6, 14, 42, 42, 231)
+PLANTED 8530964321 (14, 42, 42, 42, 33)
+PLANTED 6530813645 (6, 42, 42, 42, 77)
+PLANTED 5489031755 (42, 42, 42, 42, 11)
+All 8 unit masks recovered their planted tuple, including a factor 11 in X.
+Checked all unrestricted X for primitive-eligible F below 125.
