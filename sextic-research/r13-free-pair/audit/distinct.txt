@@ -1,0 +1,3 @@
+all mask rows and distinct classes: 305106 305094
+full mask rows and distinct classes: 27915 27915
+common, combined distinct classes: 0 333009

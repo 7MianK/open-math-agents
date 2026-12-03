@@ -1,0 +1,3 @@
+counts-20k.txt 5 451363 213 all mask counts agree
+counts-65k.txt 5 63757219 48648 all mask counts agree
+counts-all3k.txt 15 17490142 556729 all mask counts agree

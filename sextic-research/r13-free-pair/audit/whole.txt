@@ -1,0 +1,101 @@
+Checking 20k
+{'targets': 213, 'inert': 75, 'ram certificates': 68, 'chart certificates': 812}
+Gaussian survivors passed to the rational-factor stage: 17
+shell targets, factor allocations, excluded, reaching last stage: 17 28 28 0
+Checking 65k
+{'targets': 48648, 'chart certificates': 216050, 'inert': 20871, 'ram certificates': 14924}
+Gaussian survivors passed to the rational-factor stage: 3542
+shell targets, factor allocations, excluded, reaching last stage: 3542 8121 8045 76
+targets, factor allocations, individually obstructed ring classes: [75, 76, 411]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A200
+{'targets': 11, 'inert': 4, 'chart certificates': 52}
+Gaussian survivors passed to the rational-factor stage: 0
+shell targets, factor allocations, excluded, reaching last stage: 0 0 0 0
+targets, factor allocations, individually obstructed ring classes: [0, 0, 0]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A400
+{'targets': 157, 'chart certificates': 498, 'inert': 63, 'ram certificates': 32}
+Gaussian survivors passed to the rational-factor stage: 10
+shell targets, factor allocations, excluded, reaching last stage: 10 21 21 0
+targets, factor allocations, individually obstructed ring classes: [0, 0, 0]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A600
+{'targets': 674, 'inert': 280, 'chart certificates': 2790, 'ram certificates': 162}
+Gaussian survivors passed to the rational-factor stage: 45
+shell targets, factor allocations, excluded, reaching last stage: 45 109 108 1
+targets, factor allocations, individually obstructed ring classes: [1, 1, 1]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A800
+{'targets': 1961, 'inert': 799, 'chart certificates': 8868, 'ram certificates': 520}
+Gaussian survivors passed to the rational-factor stage: 121
+shell targets, factor allocations, excluded, reaching last stage: 121 262 257 5
+targets, factor allocations, individually obstructed ring classes: [5, 5, 20]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A1000
+{'targets': 4320, 'chart certificates': 19174, 'ram certificates': 1232, 'inert': 1809}
+Gaussian survivors passed to the rational-factor stage: 280
+shell targets, factor allocations, excluded, reaching last stage: 280 652 644 8
+targets, factor allocations, individually obstructed ring classes: [8, 8, 34]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A1200
+{'targets': 7341, 'chart certificates': 31392, 'inert': 3120, 'ram certificates': 2088}
+Gaussian survivors passed to the rational-factor stage: 490
+shell targets, factor allocations, excluded, reaching last stage: 490 1078 1070 8
+targets, factor allocations, individually obstructed ring classes: [8, 8, 20]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A1400
+{'targets': 11636, 'inert': 4968, 'chart certificates': 50504, 'ram certificates': 3492}
+Gaussian survivors passed to the rational-factor stage: 797
+shell targets, factor allocations, excluded, reaching last stage: 797 1732 1719 13
+targets, factor allocations, individually obstructed ring classes: [13, 13, 26]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A1600
+{'targets': 18851, 'inert': 8124, 'chart certificates': 83206, 'ram certificates': 5566}
+Gaussian survivors passed to the rational-factor stage: 1231
+shell targets, factor allocations, excluded, reaching last stage: 1231 2739 2709 30
+targets, factor allocations, individually obstructed ring classes: [30, 30, 116]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A1800
+{'targets': 27466, 'chart certificates': 120136, 'inert': 12099, 'ram certificates': 8534}
+Gaussian survivors passed to the rational-factor stage: 1915
+shell targets, factor allocations, excluded, reaching last stage: 1915 4284 4240 44
+targets, factor allocations, individually obstructed ring classes: [44, 44, 160]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A2000
+{'targets': 38631, 'chart certificates': 169652, 'inert': 17090, 'ram certificates': 11618}
+Gaussian survivors passed to the rational-factor stage: 2551
+shell targets, factor allocations, excluded, reaching last stage: 2551 5790 5721 69
+targets, factor allocations, individually obstructed ring classes: [67, 69, 294]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A2200
+{'targets': 50035, 'chart certificates': 220710, 'inert': 22611, 'ram certificates': 15260}
+Gaussian survivors passed to the rational-factor stage: 3376
+shell targets, factor allocations, excluded, reaching last stage: 3376 7879 7781 98
+targets, factor allocations, individually obstructed ring classes: [96, 98, 337]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A2400
+{'targets': 69319, 'chart certificates': 304274, 'ram certificates': 20764, 'inert': 31286}
+Gaussian survivors passed to the rational-factor stage: 4567
+shell targets, factor allocations, excluded, reaching last stage: 4567 10471 10341 130
+targets, factor allocations, individually obstructed ring classes: [127, 130, 611]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A2600
+{'targets': 89160, 'inert': 40378, 'chart certificates': 391244, 'ram certificates': 28374}
+Gaussian survivors passed to the rational-factor stage: 6004
+shell targets, factor allocations, excluded, reaching last stage: 6004 13847 13681 166
+targets, factor allocations, individually obstructed ring classes: [165, 166, 688]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A2800
+{'targets': 106839, 'inert': 49108, 'chart certificates': 465658, 'ram certificates': 32196}
+Gaussian survivors passed to the rational-factor stage: 6772
+shell targets, factor allocations, excluded, reaching last stage: 6772 15242 15066 176
+targets, factor allocations, individually obstructed ring classes: [174, 176, 692]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Checking A3000
+{'targets': 130328, 'chart certificates': 573510, 'inert': 59884, 'ram certificates': 40230}
+Gaussian survivors passed to the rational-factor stage: 8445
+shell targets, factor allocations, excluded, reaching last stage: 8445 19352 19110 242
+targets, factor allocations, individually obstructed ring classes: [231, 242, 998]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+Both complete censuses verified.

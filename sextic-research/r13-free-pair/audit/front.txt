@@ -1,0 +1,2 @@
+{'targets': 48648, 'chart certificates': 216050, 'inert': 20871, 'ram certificates': 14924}
+Gaussian survivors passed to the rational-factor stage: 3542

@@ -1,0 +1,3 @@
+trial and full factor primes certified 1024
+source identities 909 positional quartets 31815 distinct normalized raw gaps 31815 locally soluble incidences 208 locally soluble sixth-classes 208
+local elimination counts [('7', 7444), ('3', 6837), ('31', 5504), ('2', 4502), ('19', 3701), ('11', 1184), ('43', 770), ('23', 349), ('67', 262), ('79', 216), ('139', 178), ('223', 131), ('47', 45), ('59', 29), ('71', 24), ('83', 8), ('107', 6), ('167', 6), ('131', 6), ('179', 6), ('199', 5), ('239', 5)]

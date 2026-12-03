@@ -1,0 +1,3 @@
+tested {'tested': 381754, 'unchanged': 26} distinct 381748 partial pass 929 distinct partial 929
+locally soluble classes 474 incidences 474
+global outcomes Counter({'Gaussian': 419, 'rational split': 53, 'Gaussian/Eisenstein': 2}) remaining 0 []

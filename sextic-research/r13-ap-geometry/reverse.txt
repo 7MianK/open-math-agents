@@ -1,0 +1,22 @@
+twist 794, control (d,z,w)=[1, 2, 1], recovered ["AP", 1, 2]
+1 AP
+2 outside the cubic image
+3 outside the cubic image
+4 cubic only
+5 outside the cubic image
+6 outside the cubic image
+7 cubic only
+8 outside the cubic image
+9 outside the cubic image
+10 cubic only
+twist 3175571297, control (d,z,w)=[73, 117, 5], recovered ["AP", 73/5, 117/5]
+1 AP
+2 outside the cubic image
+3 outside the cubic image
+4 cubic only
+5 outside the cubic image
+6 outside the cubic image
+7 cubic only
+8 outside the cubic image
+9 outside the cubic image
+10 cubic only

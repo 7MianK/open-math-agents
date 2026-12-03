@@ -1,0 +1,2 @@
+Two cited seventh-summand identities, the published K3 control, and reconstruction identities passed.
+Outward-rounded interval proof: (alpha,beta,gamma) in (1.038,1.039) x (4.563,4.564) x (4.601,4.602).

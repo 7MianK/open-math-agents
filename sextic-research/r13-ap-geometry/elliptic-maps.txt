@@ -1,0 +1,5 @@
+cubic discriminant, degree-three Mordell constant, monotonicity squared quadratic 366228 -3391 [40, 47, 35]
+quartic and primitive polynomial of differential coefficient: u**4 + 20*u**3 + 30*u**2 + 6*u - 45 -80*v**4 + 188*v**3 - 420*v**2 + 1860*v - 909
+quartic and primitive polynomial of differential coefficient: 9*u**4 + 120*u**3 + 180*u**2 + 24*u - 220 -105*v**4 + 282*v**3 - 720*v**2 + 2260*v - 1106
+field control 2 N 3175571297 recovered (d/w)^2 and (z/w)^2 5329/25 13689/25
+field control 3 N 3175571297 recovered (d/w)^2 and (z/w)^2 13689/25 5329/25

@@ -1,0 +1,2 @@
+planted 6
+tested 31815 coefficient allocations 98005014 after modular tests 64210 in shapes 31815 after elliptic square test 0 in shapes 0 []

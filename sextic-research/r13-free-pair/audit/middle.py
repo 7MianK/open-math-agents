@@ -50,16 +50,16 @@ def verify(a, b, cert, n):
         assert all(x not in aunits or y not in bunits for x, y in values)
 
 
-def run():
+def run(label='65k'):
     source = {}
-    for line in (ROOT / 'descent-65k.jsonl').open():
+    for line in (ROOT / f'descent-{label}.jsonl').open():
         record = json.loads(line)
         t = record['target']
         if t[0] > 0 and any(w is None for _, _, w in record.get('classes', [])):
             source[tuple(t)] = [(p, v%6) for p, v in record['fac'] if v%6]
     last = set()
     nt = branches = absent = 0
-    for line in (ROOT / 'factor-split-65k.jsonl').open():
+    for line in (ROOT / f'factor-split-{label}.jsonl').open():
         t, rows = json.loads(line)
         if t[0] < 0:
             continue
@@ -76,8 +76,11 @@ def run():
                 verify(a, b, w, n)
                 absent += 1
     assert not source
+    path = ROOT / f'joint-{label}.jsonl'
+    if not path.is_file():
+        assert label == '20k' and not last
     final = {(tuple(t), a, b)
-             for line in (ROOT / 'joint-65k.jsonl').open()
+             for line in (path.open() if path.is_file() else ())
              for t, rows in [json.loads(line)] if t[0] > 0 for a, b, _, _ in rows}
     assert last == final
     print('shell targets, factor allocations, excluded, reaching last stage:',

@@ -1,0 +1,1 @@
+positive triples 38774857 matching valuation and unit classes 99619 exact identities 0 planted checks 909

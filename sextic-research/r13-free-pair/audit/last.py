@@ -68,9 +68,9 @@ def verify_class(x, y, obstruction, other, ring):
             assert (a+b) % p not in target
 
 
-def run():
+def run(label='65k'):
     counts = [0, 0, 0]
-    for line in (ROOT / 'joint-65k.jsonl').open():
+    for line in (ROOT / f'joint-{label}.jsonl').open():
         target, rows = json.loads(line)
         if target[0] < 0:
             continue

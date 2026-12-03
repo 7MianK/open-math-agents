@@ -1,0 +1,5 @@
+all surviving local factor lists prime-certified; outcomes {'Gaussian': 177, 'rational split': 31} remaining 0 []
+controls
+730 1 3 survived
+793 2 3 survived
+4825 3 4 survived

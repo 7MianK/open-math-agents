@@ -112,6 +112,9 @@ int main(int argc,char**argv){
                     if(bases[c].sixth>=r)break;
                     if(std::gcd(g,c)!=1)continue;
                     ++pat.before;
+#ifdef COUNTS_ONLY
+                    continue;
+#endif
                     auto n=(r-bases[c].sixth)/pat.scale;
                     assert(n*pat.scale==r-bases[c].sixth);
                     bool ok=n<=UINT64_MAX?local(uint64_t(n),tests):local(n,tests);

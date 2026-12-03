@@ -11,7 +11,7 @@ Suppose five positive integers satisfy the five-to-one sextic equation. Choose a
 | Coprime rational-factor descent | 969 | 75 |
 | Joint Gaussian and Eisenstein necessary conditions | 0 | 0 |
 
-The two columns overlap. The first contains **305,094 distinct sixth-power-free coefficients** producing smooth projective plane sextics with local points everywhere and no rational point. The second contains 27,915 distinct coefficients. Neither list contains the exceptional classes 1 or 2. Real points at infinity are impossible, and a rational zero coordinate would require sixth-free class 1. [Computed counts](statistics.json) · [Independent enumeration and late certificates](audit/README.md) · [Separate rank criterion for positive pairs](rank.md)
+The search ranges overlap. Their lists of locally soluble sixth-power-free coefficients are disjoint, giving 333,009 distinct curves in total. The first contains **305,094 distinct sixth-power-free coefficients** producing smooth projective plane sextics with local points everywhere and no rational point. The second contains 27,915 distinct coefficients. Neither list contains the exceptional classes 1 or 2. Real points at infinity are impossible, and a rational zero coordinate would require sixth-free class 1. [Computed counts](statistics.json) · [Independent enumeration and late certificates](audit/README.md) · [Separate rank criterion for positive pairs](rank.md)
 
 ## Normalization and local tests
 

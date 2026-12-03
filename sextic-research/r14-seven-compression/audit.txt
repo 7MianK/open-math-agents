@@ -1,0 +1,3 @@
+Exact source reconstruction and independent residue-chart checks for 208 + 474 global Gaussian lists.
+Exact quartet union 31815 allocations 98005014 surviving modular rows 64210 final zero for all.
+Factor digest 47818fee3045ce10c03a1b6e59c9dcee12e18f8b0cf36a0f168f359413def469 residue digest 91c0dd610332282f1e1a2bb0e8858c5e537bb6f68daa833f8beb2782a42657c1

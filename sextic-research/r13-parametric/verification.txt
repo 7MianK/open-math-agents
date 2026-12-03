@@ -1,0 +1,13 @@
+PGL2 orbits=39 partitions=3836
+degree=6 surviving necessary patterns=0
+degree=7 surviving necessary patterns=0
+degree=8 surviving necessary patterns=0
+finite and infinite chart positive jet controls passed
+degree=9 surviving jet patterns by F-space dimension={}
+degree=10 surviving jet patterns by F-space dimension={}
+degree=11 surviving jet patterns by F-space dimension={}
+order-six coefficient controls passed in both charts
+representative label patterns=460
+patterns before projective symmetry=22393
+projective F candidates=176937
+passing all eight order-six coefficients=0

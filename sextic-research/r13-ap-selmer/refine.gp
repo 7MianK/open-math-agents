@@ -1,0 +1,37 @@
+read("filter.gp");
+{localmask(alpha,p,P,M)=
+  vector(#P,k,my(v=idealval(nf,alpha,P[k]),u=nfmodpr(nf,alpha/p^v,M[k]));
+     (v%2)*2+(!issquare(u)));
+}
+{ramcandidate(n,e,p,r,roots,P,M)=
+  vector(#P,k,my(x=roots[k]);if(x==r,
+    !issquare(Mod(3*r^2+60*r+60,p)),
+    (e%2)*2+(!issquare((n/p^e)*(r-x)))));
+}
+{goodcandidate(n,s,p,roots,P,M)=
+  my(x=2*s^2);
+  vector(#P,k,my(r=roots[k]);if(r==x,!issquare(3*r^2+60*r+60),!issquare(n*(x-r))));
+}
+{refine(n,s,B)=
+  my(G=groupclasses(n,2,rr),F=factor(n),info=List());
+  for(k=1,matsize(F)[1],
+    my(p=F[k,1],e=F[k,2]);if(6*poldisc(pol)%p==0,next);
+    if(!isprime(p),error("not prime"));
+    my(P=idealprimedec(nf,p),M=vector(#P,i,nfmodprinit(nf,P[i])),roots=vector(#P,i,nfmodpr(nf,rr,M[i])));
+    my(allowed=List());for(i=1,#P,if(P[i].f==1 && issquare(2*roots[i]),
+       listput(allowed,ramcandidate(n,e,p,lift(roots[i].pol),roots,P,M))));
+    my(s2=select(pair->setsearch(Set(allowed),localmask(G[pair[1]+1],p,P,M)),s));
+    if(s2!=s,listput(info,[0,p,#s2]));s=s2;if(!#s,return([Vec(info),s])));
+  forprime(p=5,B,
+    if(n*poldisc(pol)%p==0,next);
+    my(P=idealprimedec(nf,p));if(#P==1,next);
+    my(M=vector(#P,i,nfmodprinit(nf,P[i])),roots=vector(#P,i,nfmodpr(nf,rr,M[i])));
+    my(masks=vector(#s,i,localmask(G[s[i][1]+1],p,P,M)));
+    my(six=Set(vector(p,k,lift(Mod(k,p)^6))),allowed=List());
+    if(setsearch(six,lift(Mod(2/n,p))),listput(allowed,vector(#P,i,0)));
+    for(t=0,(p-1)/2,my(h=2*t^6+30*t^4+30*t^2+3);
+      if(setsearch(six,lift(Mod(h/n,p))),listput(allowed,goodcandidate(n,t,p,roots,P,M))));
+    my(A=Set(allowed),s2=vecextract(s,select(i->setsearch(A,masks[i]),[1..#s])));
+    if(s2!=s,listput(info,[1,p,#s2]));s=s2;if(!#s,break));
+  [Vec(info),s];
+}

@@ -1,0 +1,5 @@
+K=481/625;E=ellinit([0,4,0,16*K,16*K^2]);P=[-416/625,25948/15625];T=[0,4*K];R=ellmul(E,P,6);
+one(p,n)={my(h=O(p^90),ep=ellinit([h,4+h,h,16*K+h,16*K^2+h]),z=elladd(ep,vector(2,i,T[i]+h),ellmul(ep,vector(2,i,R[i]+h),n)));if(#z<2||z[1]==0,return([]));my(a=-(4*K+z[2])/(2*z[1]),b=-(4*K-z[2])/(2*z[1]),f=a+b-1);if(vecmin([padicprec(a,p)-valuation(a,p),padicprec(b,p)-valuation(b,p),padicprec(f,p)-valuation(f,p)])<4,return([]));[issquare(a),issquare(b),issquare(f),valuation(z[1],p)];}
+re(n)={my(h=0.,ep=ellinit([h,4+h,h,16*K+h,16*K^2+h]),z=elladd(ep,vector(2,i,T[i]+h),ellmul(ep,vector(2,i,R[i]+h),n)),a=-(4*K+z[2])/(2*z[1]),b=-(4*K-z[2])/(2*z[1]));[a,b,a+b-1];}
+for(n=1,16001,if(n%8==1&&n%3==2&&setsearch([7,14,28],n%49)&&vecmin(re(n))>1,print("n ",n," re ",re(n));for(i=1,3,p=[2,3,7][i];print("p ",p," ",one(p,n)));break))
+if(one(2,497)[1..3]!=[1,1,1]||one(3,497)[1..3]!=[1,1,1]||one(7,497)[1..3]!=[1,1,1]||one(5,497)[1..3]!=[0,0,0],error("local certificate failed"));print("p=5 exact square classes ",one(5,497));
