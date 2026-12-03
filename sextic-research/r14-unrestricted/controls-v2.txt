@@ -1,0 +1,8 @@
+all seven CRT masks and 130 cached-prefix queries at f=1000003 verified
+all seven CRT masks and 130 cached-prefix queries at f=1050001 verified
+all seven CRT masks and 130 cached-prefix queries at f=2020589 verified
+high positive partition 0 largest=1028959 verified
+high positive partition 1 largest=1028433 verified
+high positive partition 2 largest=1028426 verified
+high positive partition 3 largest=1028922 verified
+high positive partition 4 largest=1028433 verified

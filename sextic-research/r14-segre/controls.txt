@@ -1,0 +1,1 @@
+native plane chord vs Weierstrass checks=508980 finite X=0 cases=15012 identity cases=30464

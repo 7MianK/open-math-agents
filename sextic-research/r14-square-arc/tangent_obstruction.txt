@@ -1,0 +1,4 @@
+Primitive binary-sextic residues modulo 9: [1, 5, 7]
+Disjoint negatives: [2, 4, 8]
+Exact plane-elimination identity checked.
+Opposite valuation pattern local control at A=1, B=W=3, U=V=0 verified.

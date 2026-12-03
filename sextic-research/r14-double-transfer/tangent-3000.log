@@ -1,0 +1,2 @@
+max parameter 3000 counts {'raw': 1602823, 'parity': 1068614, 'ternary': 267158, 'small-local': 266107, 'gauss': 475, 'rational split': 97, 'factor-local': 369, 'joint': 3} primes certified 3014
+remaining []

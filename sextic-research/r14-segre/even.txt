@@ -1,0 +1,12 @@
+discriminant -62208
+rank bounds and generators [0, 0, 0, []]
+torsion [1, [], []]
+good p=5 order=10
+good p=7 order=5
+good p=11 order=8
+good p=13 order=13
+good p=17 order=14
+good p=19 order=19
+good p=23 order=20
+good p=29 order=30
+good p=31 order=28

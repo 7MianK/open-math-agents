@@ -1,0 +1,6 @@
+{'first': 999751, 'last': 1000000, 'rows': 250, 'assignments': [1, 43363, 39196, 49698, 999759481], 'sha256': '91b3eb50734c20aedc0ed6dff302e6f8e31b0e7d3dfb71fbea959a55a805fa43', 'witness': None}
+{'first': 1000001, 'last': 1005000, 'rows': 5000, 'assignments': [43, 917273, 875069, 1030633, 20616558559], 'sha256': '1e1f5d5624bdf5c3b5712983e98019f011792ec703733fce0a5e8380b6eb4ed3', 'witness': None}
+{'first': 1005001, 'last': 1010000, 'rows': 5000, 'assignments': [54, 835630, 875468, 1045581, 21074446715], 'sha256': 'ffe1300011fcd7c7733f64493df0dba95ab575f12844161e9eb359a66fb9aba9', 'witness': None}
+{'first': 1010001, 'last': 1015000, 'rows': 5000, 'assignments': [39, 887969, 882817, 1056373, 21438705769], 'sha256': '73eb8c091d6c007dad160a143a292d3fabb14fdf27697e3a7cc5fc83974d0ea7', 'witness': None}
+{'first': 1015001, 'last': 1020000, 'rows': 5000, 'assignments': [45, 896496, 893593, 1067693, 21803932591], 'sha256': '9d46a10cfbf7410b6e2a20c3d67c5fa602b32a0020fb9f3021336ce69cd752f4', 'witness': None}
+{'first': 1020001, 'last': 1025000, 'rows': 5000, 'assignments': [55, 876137, 888684, 1078226, 22143229921], 'sha256': '4a4e7596ed33dd203795754c1aafd3b9f0a1b7682adee6237698f013eec96f73', 'witness': None}

@@ -1,0 +1,3 @@
+chosen chart (48, Fraction(1, 1), Fraction(1, 3), (2, 1, 0), Fraction(310988, 366795), Fraction(-252343016, 313609725), Fraction(-85529925, 212408))
+positive exact cubic point; square at 4 primes through 7 numerator/denominator bits [(95443, 95443), (95721, 95813), (95723, 95813)] global squares [False, False, False]
+positive exact cubic point; square at 25 primes through 97 numerator/denominator bits [(1478561, 1478561), (1482910, 1484359), (1482912, 1484359)] global squares [False, False, False]

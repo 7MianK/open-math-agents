@@ -1,0 +1,7 @@
+chord degrees [72, 66, 72, 66]
+chord degrees [148, 148, 146, 146]
+chord degrees [108, 99, 108, 100]
+chord degrees [510, 512, 512, 510]
+Exact cubic identity checked over Q[s].
+four primitive distinct squarefree branch blocks over Q via p=1009 [510, 511, 511, 510]
+Boundary jets, positive-parameter test points, and complete degrees checked.
