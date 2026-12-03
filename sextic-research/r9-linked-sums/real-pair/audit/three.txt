@@ -1,0 +1,7 @@
+31 roots [13, 18] angular characters [(2, 0), (2, 2), (0, 0), (0, 0), (1, 2), (0, 0), (1, 2)] unit [1, 2]
+constant 2 target 2 linear row (1, 0, 0, 0, 1, 0, 1, 1)
+277 roots [76, 201] angular characters [(2, 1), (1, 1), (2, 2), (1, 2), (2, 1), (1, 0), (2, 2)] unit [1, 2]
+constant 1 target 0 linear row (2, 0, 0, 1, 1, 2, 0, 1)
+6060928669 roots [861686234, 5199242435] angular characters [(2, 1), (2, 2), (0, 0), (1, 0), (1, 2), (2, 0), (2, 1)] unit [1, 2]
+constant 1 target 1 linear row (2, 0, 0, 2, 1, 1, 2, 1)
+Sum modulo 3 [2, 0, 0, 0, 0, 0, 0, 0] forces s_13 = 0, while s_13 is +1 or -1.

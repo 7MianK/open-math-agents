@@ -1,0 +1,3 @@
+Lean 4.33.1, pinned project Mathlib, exit status 0.
+'LinkedSextic.character_contradiction' depends on axioms: [propext, Quot.sound]
+'LinkedSextic.no_three_divisor' depends on axioms: [propext, Quot.sound]
