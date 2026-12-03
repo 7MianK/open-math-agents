@@ -1,6 +1,6 @@
 # Unrestricted integer search above one million
 
-**Every right-hand base through 1,650,000 is excluded.** The earlier complete prefix covers the first million. For the following 650,000 bases, 130 contiguous journals each contain 5,000 rows. The verifier checks every row and totals the five possible allocations of the exceptional summands at 2, 3 and 7. The ordered decision SHA-256 is `77cbc610045bb0b64d8b23942d95509b56c47e704608ae0eda5f035ba9535c69`. [Counters and row hash](summary-1650000.json)
+**The continuous exclusion ends at F = 1,715,080.** The preceding complete prefix covers the first million. Every one of the following 715,080 rows was checked in order. Separate completed windows cover 1,800,001–1,869,548, 2,000,001–2,007,114, and 2,999,991–3,000,000. [Final ranges and row hashes](final-coverage.json) · [Full-journal cross-check through 1,715,000](summary-1715000.json) · [Wide-integer search](../r19-wide-search/README.md)
 
 The decision problem is
 \[

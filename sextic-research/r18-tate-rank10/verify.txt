@@ -1,0 +1,4 @@
+5-adic obstruction cosets 256 of 1024 images [[0, 0], [0, 0], [1, 1], [1, 1], [1, 0], [1, 0], [1, 0], [1, 1], [1, 0], [1, 1]]
+obstructed nonzero ternary combinations modulo overall sign 7380
+positive exact seven-term control 34781
+independent two-prime exhaustive check 21 16 6

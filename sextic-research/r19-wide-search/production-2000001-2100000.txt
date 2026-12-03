@@ -1,0 +1,8 @@
+{'first': 2000001, 'last': 2005000, 'rows': 5000, 'assignments': [94, 3439788, 4180317, 4080517, 165144107208], 'sha256': 'd66b88112086f328fbce3354390af119fc5e3060b76acb288910e211ce838c39', 'witness': None}
+Traceback (most recent call last):
+  File "/workspace/scratch/sextic/r19-wide-search/../r14-unrestricted/run.py", line 110, in <module>
+    run(sys.argv[1],int(sys.argv[2]),int(sys.argv[3]))
+  File "/workspace/scratch/sextic/r19-wide-search/../r14-unrestricted/run.py", line 95, in run
+    assert hit and int(hit[1])==f
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

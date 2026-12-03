@@ -1,0 +1,3 @@
+candidate 0 1 1
+shapes_including_control 29525 everywhere_tested_survivors 22145 rational_shifts_coprime_denominator 3323441 in_allowed_buckets 209585904 transverse_candidates 1
+single_local_obstruction 25 7380

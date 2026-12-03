@@ -1,0 +1,1 @@
+five-adically soluble shapes 22144 primes <=500 requiring explicit points 60 failures 0 Counter()

@@ -1,0 +1,2 @@
+five-adically soluble 22144 with any potential exceptional primes 0
+distinct defect pairs 1 most frequent [((1, 1), 22144)]

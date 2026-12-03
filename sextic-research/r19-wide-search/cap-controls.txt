@@ -1,0 +1,1 @@
+2700 exact 2/3/4-term and neighboring searches match across caps, including 900 planted positives.

@@ -149,4 +149,6 @@ When two summand bases A,B add to F, normalize A,B to coprime integers. Define Q
 
 For all 3,043 primitive positive arithmetic progressions with midpoint at most 100, every tangent at the associated square-coordinate cubic point misses the required rational sign and square conditions. Two sign choices give everywhere locally soluble genus-17 curves. [Census and reciprocity proof](r16-ap-tangent-census/README.md) · [Explicit obstruction for (3,4,5)](r16-ap-tangent-descent-formal-audit/README.md)
 
-The unrestricted integer search covers all right-hand bases through 1,650,000. [Complete journals](r14-unrestricted/README.md) · [Accelerated search and validation](r18-fast-search/README.md)
+The unrestricted integer search covers all right-hand bases through 1,715,080. [Complete journals](r14-unrestricted/README.md) · [Accelerated search and validation](r18-fast-search/README.md)
+
+[Closing report and checked coverage](RESULTS-zh.md)
