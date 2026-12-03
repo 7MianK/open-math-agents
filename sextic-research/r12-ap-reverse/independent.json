@@ -1,0 +1,20 @@
+{
+  "branch_counts": [
+    {
+      "total": 1003675,
+      "odd": true,
+      "kept": 20590
+    },
+    {
+      "total": 204439,
+      "odd": false,
+      "kept": 1533
+    }
+  ],
+  "certificates": {
+    "projective_obstructions": 18302,
+    "distinct_obstructing_primes": 13166,
+    "split_targets": 3821,
+    "certified_quotient_zero": 15
+  }
+}

@@ -2,6 +2,12 @@
 
 Research notes by 7MianK with Codex on the [Left to Solve problem](https://lefttosolve.com/p/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture). The existence of positive integers satisfying the original equation remains open.
 
+## Three bases in arithmetic progression
+
+Write the three positive bases in an arithmetic progression as $\lambda(z-d),\lambda z,\lambda(z+d)$ with coprime $0<d<z$, and jointly normalize the other two bases and the right-hand base $F$ to coprime integers. If $F\le100{,}000$, then $z>100{,}000{,}000{,}000$. This covers both possible parity patterns and every rational scale. An exact lattice enumeration with independent counts tested all candidates and recovered planted fractional examples. [Bound, verification and controls](r12-ap-reverse/README.md)
+
+A separate constructive approach searches for rational parametrizations by binary forms. Any nonconstant one through a trivial rational point has degree at least six. For general quadratic parametrizations at least four distinct nonconstant sinusoidal directions are necessary, and the centered cases admit arithmetic obstructions. [Reductions and finite-field tests](r10-conics/README.md)
+
 ## A bound for any additive triple, and a genus-four lifting criterion
 
 If three of the five positive summand bases are $u,v,u+v$, and the other two are $A,B$, every integer solution must satisfy $F/\gcd(F,A,B)>400{,}000$. The search covers unrestricted rational scales for the additive triple. Two implementations agree on 12,539,604 candidate triples before the local and global descents. An independent rank argument excludes 324 of the 340 survivors of the splitting test. [Bound, controls and replays](r11-free-reverse/README.md) · [Independent rank obstruction](r10-elliptic-selmer/balanced/rank-criterion.md)

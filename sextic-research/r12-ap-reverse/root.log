@@ -1,0 +1,1 @@
+inputs 22123 split survivors 3821 reconstructed 298274 wins [] lowest [{'FAB': [10999, 7452, 2366], 'R': 18645671614846601, 'N': 18645671614846601, 'root_directions': 4, 'reconstructions': 26, 'height_bound': 96554833}, {'FAB': [12395, 9444, 8260], 'R': 30307494259935489, 'N': 30307494259935489, 'root_directions': 4, 'reconstructions': 23, 'height_bound': 123100556}]
