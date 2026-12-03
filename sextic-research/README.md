@@ -46,14 +46,7 @@ The census uses a time allowance per curve and marks timeouts explicitly. The re
 
 ## Integer searches
 
-The unrestricted search covered every integer $300001\le f\le375000$, with repeated positive summands allowed. All 75,000 right-hand bases yielded zero witnesses. The summaries in `bounded-search` give the individual ranges, and the latest two include log checksums. Reproduce any range with a C++17 compiler supporting unsigned 128-bit integers:
-
-```sh
-cd bounded-search
-g++ -O3 -std=c++17 search.cpp -o search
-./search --self-test
-./search 350001 375000
-```
+The unrestricted search tested every right-hand base from 1 through 1,000,000 with five positive summands, allowing repetitions. It found zero witnesses. An independent audit read each right-hand base in order and checked all five partition counts under the forced common-factor reductions. The earlier implementation reproduced 25,000 output rows. The archive links Anders Høyer Berg’s overlapping search. [Program, mathematical justification and reproduction commands](unrestricted-census/README.md) · [Audit of all 1,000,000 decisions](unrestricted-census/census-audit.json)
 
 A separate search covered $20000001\le f\le21000000$ when one summand is $(f-1)^6$ and $42\nmid f-1$. The other four positive summands were unrestricted. No witness was found. See `near-rhs` for the program, the 301 admissible right-hand bases, and the run summary. Reproduce with `g++ -O3 -std=c++17 all_exceptional.cpp -lgmpxx -lgmp -o all_exceptional` and `python3 all_exceptional.py 20000001 21000000`.
 
@@ -81,3 +74,8 @@ If five positive sixth powers sum to $f^6$, no subset of those five bases has fo
 * When the cubes of four summand bases add to the cube of the right-hand base, those four bases must be pairwise distinct, and the omitted base must exceed the second largest selected base. [Lean proofs](four-cubics/FourCubics.lean)
 
 For the four-cube case, prescribing three of the four cubic summands yields 4,027 normalized triples through 30. None can be completed at any rational scale. The final triple $(2,9,16)$ also admits a short descent ending modulo 9. [Four-cube verification and descent](four-cubic-fibres/README.md)
+
+
+## Using a quintic identity as a seed
+
+Suppose the fifth powers of four inputs sum to the fifth power of the same right-hand base. After making those four inputs primitive, any fifth base completing the sixth-power equation must be divisible by 84 and the right-hand base must exceed 117,649. The local divisibility exponents at 2, 3 and 7 can all be attained over their respective local fields. The two catalogued positive primitive examples both fail. [Proof, source data and computations](quintic-seeds/README.md)

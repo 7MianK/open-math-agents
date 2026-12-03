@@ -1,0 +1,357 @@
+{
+  "status": "complete",
+  "first": 1,
+  "last": 1000000,
+  "rows_checked": 1000000,
+  "coverage_complete": true,
+  "missing_ranges": [],
+  "partition_totals": [
+    4339,
+    56876032,
+    57582486,
+    68376374,
+    1033421848420
+  ],
+  "witnesses": [],
+  "rows_sha256": "c3d31858305d410d244864ef1d1ade1cfa2c117a1457395f85828e593f7c0195",
+  "runs": [
+    {
+      "first": 1,
+      "planned_last": 400000,
+      "actual_last": 400000,
+      "partition_totals": [
+        708,
+        3645542,
+        3828132,
+        4400987,
+        26368040426
+      ],
+      "rows_sha256": "dbaaac01e974fa57522bf8795532eafab25d78c59e11b59678559327289233c3"
+    },
+    {
+      "first": 400001,
+      "planned_last": 417000,
+      "actual_last": 417000,
+      "partition_totals": [
+        54,
+        485381,
+        486856,
+        578989,
+        4740940362
+      ],
+      "rows_sha256": "7cdcc23f10dc616baa79244b0e84c786f542d46b1bf8aee9d241d0ef874000c2"
+    },
+    {
+      "first": 417001,
+      "planned_last": 434000,
+      "actual_last": 434000,
+      "partition_totals": [
+        64,
+        551031,
+        523652,
+        668881,
+        5698859666
+      ],
+      "rows_sha256": "545bb465ae7edecd3a42ad0e918059dc73c54a34d58a14726204e44567ef233b"
+    },
+    {
+      "first": 434001,
+      "planned_last": 450000,
+      "actual_last": 450000,
+      "partition_totals": [
+        63,
+        549007,
+        527608,
+        675611,
+        6042099677
+      ],
+      "rows_sha256": "87f205ad20ec5ee6941699b08daa179578b8bf0582ede1b2011896b08371870c"
+    },
+    {
+      "first": 450001,
+      "planned_last": 475000,
+      "actual_last": 475000,
+      "partition_totals": [
+        94,
+        929647,
+        895235,
+        1143417,
+        10741620606
+      ],
+      "rows_sha256": "2e26fc7a3e7ef9b9ec8b1ee576b34f91efdf2007369b30545e2882076311dce4"
+    },
+    {
+      "first": 475001,
+      "planned_last": 500000,
+      "actual_last": 500000,
+      "partition_totals": [
+        111,
+        1030735,
+        987467,
+        1250940,
+        12402684833
+      ],
+      "rows_sha256": "1416bad0a23fa94f6b46429c6a2e1aaaf506692e10faae250541e2d9470b3a26"
+    },
+    {
+      "first": 500001,
+      "planned_last": 525000,
+      "actual_last": 525000,
+      "partition_totals": [
+        111,
+        1134392,
+        1087496,
+        1359428,
+        14176924292
+      ],
+      "rows_sha256": "b86b47f3ad14842652211f58b9a1b9cbf5fe10d3140b6db844a14228719000aa"
+    },
+    {
+      "first": 525001,
+      "planned_last": 550000,
+      "actual_last": 550000,
+      "partition_totals": [
+        122,
+        1216975,
+        1185968,
+        1473437,
+        16097874742
+      ],
+      "rows_sha256": "1ff63cdcf10125774a448990482ed18df7fdbb5c97faa66d5c7e404a95e12dad"
+    },
+    {
+      "first": 550001,
+      "planned_last": 575000,
+      "actual_last": 575000,
+      "partition_totals": [
+        118,
+        1337758,
+        1289742,
+        1589860,
+        18175118048
+      ],
+      "rows_sha256": "8164cd733df2373dbdf1d7a768ad0a837d385971d6e93f057023929369df6adc"
+    },
+    {
+      "first": 575001,
+      "planned_last": 600000,
+      "actual_last": 600000,
+      "partition_totals": [
+        123,
+        1454574,
+        1444587,
+        1722622,
+        20464675038
+      ],
+      "rows_sha256": "4ccd037e3b38c331f7ed1afa13043faafca671d0563fe29f11ab3160e6539745"
+    },
+    {
+      "first": 600001,
+      "planned_last": 625000,
+      "actual_last": 625000,
+      "partition_totals": [
+        135,
+        1574073,
+        1643491,
+        1868393,
+        23016860017
+      ],
+      "rows_sha256": "d27899e0c2740218bb705152187de3ec8e9b3f5386484ae11609933c66596f9c"
+    },
+    {
+      "first": 625001,
+      "planned_last": 650000,
+      "actual_last": 650000,
+      "partition_totals": [
+        136,
+        1683309,
+        1778729,
+        2012715,
+        25742001875
+      ],
+      "rows_sha256": "31d0dab1279ec990b46926e27e1b46181721552c91adf4148b5354e742717ed2"
+    },
+    {
+      "first": 650001,
+      "planned_last": 675000,
+      "actual_last": 675000,
+      "partition_totals": [
+        149,
+        1897117,
+        1909830,
+        2272766,
+        30087005091
+      ],
+      "rows_sha256": "33fd58c028d226dc90e3dbd5ca8c608081ed2ce4da52fa98f465a008c8dc8b58"
+    },
+    {
+      "first": 675001,
+      "planned_last": 700000,
+      "actual_last": 700000,
+      "partition_totals": [
+        141,
+        2018335,
+        2041305,
+        2438811,
+        33759755209
+      ],
+      "rows_sha256": "832d2c922cdb09e50310236a3ed33912774c015f3ef91edc784fdb892396a379"
+    },
+    {
+      "first": 700001,
+      "planned_last": 725000,
+      "actual_last": 725000,
+      "partition_totals": [
+        156,
+        2178704,
+        2182740,
+        2597336,
+        37375568836
+      ],
+      "rows_sha256": "941fb80f791e75fa2982c462f71741223e1d734630e6d18b1870b74584e8ea1b"
+    },
+    {
+      "first": 725001,
+      "planned_last": 750000,
+      "actual_last": 750000,
+      "partition_totals": [
+        163,
+        2292543,
+        2324748,
+        2756219,
+        41113873001
+      ],
+      "rows_sha256": "664910fa7ded9d4fbefd93286e8204de8860a7f634d713e9738f125d4173cc3b"
+    },
+    {
+      "first": 750001,
+      "planned_last": 775000,
+      "actual_last": 775000,
+      "partition_totals": [
+        160,
+        2471113,
+        2470201,
+        2968966,
+        45607772977
+      ],
+      "rows_sha256": "892d977759885de626bb4645a310c6c0bef16d67ce314c0049f6f32dfefefbdc"
+    },
+    {
+      "first": 775001,
+      "planned_last": 800000,
+      "actual_last": 800000,
+      "partition_totals": [
+        174,
+        2680110,
+        2617183,
+        3249353,
+        51607987596
+      ],
+      "rows_sha256": "022c82398b36bc0ec9762a3e3a4c32f8dc962dafecab4c7e2c1bd2353f190031"
+    },
+    {
+      "first": 800001,
+      "planned_last": 825000,
+      "actual_last": 825000,
+      "partition_totals": [
+        166,
+        2845497,
+        2779696,
+        3441317,
+        56654573456
+      ],
+      "rows_sha256": "dbd7cf1fd4e7f9a80ced0d3dfc1a987e3befd9b1a00c8de5b107f790b7c15d6b"
+    },
+    {
+      "first": 825001,
+      "planned_last": 850000,
+      "actual_last": 850000,
+      "partition_totals": [
+        188,
+        3022349,
+        3088489,
+        3666921,
+        62002604450
+      ],
+      "rows_sha256": "5a304c98a0c262fe491619100f4ce39fb4d86dd0b76bb26b6ff26d67d77bc9bf"
+    },
+    {
+      "first": 850001,
+      "planned_last": 875000,
+      "actual_last": 875000,
+      "partition_totals": [
+        177,
+        3209140,
+        3287705,
+        3862538,
+        67336849779
+      ],
+      "rows_sha256": "2237d2b9030e7d2b671a41a16e567a070c7b1682bf1e723cdf7d5023b4e23d10"
+    },
+    {
+      "first": 875001,
+      "planned_last": 900000,
+      "actual_last": 900000,
+      "partition_totals": [
+        199,
+        3365180,
+        3468054,
+        4067968,
+        72877978462
+      ],
+      "rows_sha256": "af15e79c09e026fefafee36fba02080d826bf7b546c7b2160dc497855e789a5a"
+    },
+    {
+      "first": 900001,
+      "planned_last": 925000,
+      "actual_last": 925000,
+      "partition_totals": [
+        202,
+        3553103,
+        3656081,
+        4273406,
+        78639178401
+      ],
+      "rows_sha256": "f7731a70f55e1763941969ffc7ab67546c4002b23fd90c93ce6f3d3d3cf75bc3"
+    },
+    {
+      "first": 925001,
+      "planned_last": 950000,
+      "actual_last": 950000,
+      "partition_totals": [
+        199,
+        3734862,
+        3838523,
+        4473534,
+        84602525209
+      ],
+      "rows_sha256": "107102d87a9507df9517362b33d2d3abaec220cc7baef6d7179b055e2ad2ed80"
+    },
+    {
+      "first": 950001,
+      "planned_last": 975000,
+      "actual_last": 975000,
+      "partition_totals": [
+        213,
+        3926981,
+        4028077,
+        4677592,
+        90798082987
+      ],
+      "rows_sha256": "b17575a52e841bcba243950b746e7b6b8b7c4f8b495e04e781426d10a0aea617"
+    },
+    {
+      "first": 975001,
+      "planned_last": 1000000,
+      "actual_last": 1000000,
+      "partition_totals": [
+        213,
+        4088574,
+        4210891,
+        4884367,
+        97290393384
+      ],
+      "rows_sha256": "8c36a6fc77105777fb349ae069922a41f52e4ce51d5b90e279e9b6cc875d8b66"
+    }
+  ]
+}

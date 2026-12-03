@@ -1,0 +1,14 @@
+{
+  "first": 375001,
+  "last": 400000,
+  "identical_rhs_lines": 25000,
+  "partition_totals": [
+    87,
+    631439,
+    651699,
+    760029,
+    5947141179
+  ],
+  "seconds": 12.8987,
+  "row_sha256": "47f35046e86f6c634d50e136f2f8d2e04f96073edbca4120c647230d13ba0fc7"
+}

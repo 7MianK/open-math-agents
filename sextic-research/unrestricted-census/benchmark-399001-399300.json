@@ -1,0 +1,24 @@
+{
+  "new": {
+    "wall_seconds": 1.7,
+    "user_seconds": 1.648,
+    "system_seconds": 0.049,
+    "peak_rss_kib": 78208
+  },
+  "baseline": {
+    "wall_seconds": 6.925,
+    "user_seconds": 5.311,
+    "system_seconds": 1.578,
+    "peak_rss_kib": 714880
+  },
+  "partition_totals": [
+    1,
+    3911,
+    9247,
+    9573,
+    77210714
+  ],
+  "first": 399001,
+  "last": 399300,
+  "identical_rhs_lines": 300
+}

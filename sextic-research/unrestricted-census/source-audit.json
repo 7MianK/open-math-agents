@@ -1,0 +1,13 @@
+{
+  "census_source_sha256": "06cc2da9723f6c7ce92f915eab5736a5e07c6f225445a7b96dbd866a93eb932b",
+  "release_source_sha256": "0b2c312c8c3f81ff1433e3f1cb8b7a9650cf6ece3a30f6edac5ace7b6ab66e28",
+  "identical_search_code_sha256": "2dfc61fe3a1ce116b40f05f6a4694cc7c56e3b3a00a43c860a834dafde2507a3",
+  "identical_main_sha256": "69eb3d0b487d0cb1ea54b1e23fa1ac03a9bf1caf417971a730b3ddd256af825d",
+  "only_difference": "The release selfTest() adds optional self-tests and updates their success message. Normal range-processing code and main are byte-identical.",
+  "normal_entry_smoke_test": {
+    "first": 59401,
+    "last": 59600,
+    "identical_rows": 200,
+    "rows_sha256": "b0e83843d02d859031f2e7c335d8a377ad5220883b8107bd97b07a0847903921"
+  }
+}

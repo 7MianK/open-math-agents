@@ -1,0 +1,6 @@
+{
+  "source": "https://powersums.jorisperrenet.com/export.csv?category=5-5-n&sort=highest",
+  "sha256": "178f8b1c6b8e80fed79ff6767537881f6c0c035d3599d67f970d98f40f5c05c0",
+  "input_rows": 5531,
+  "zero_rows": 4
+}

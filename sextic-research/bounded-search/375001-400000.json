@@ -1,0 +1,42 @@
+{
+  "first": 375001,
+  "last": 400000,
+  "count": 25000,
+  "rhs_coprime_to_42": 7143,
+  "solutions": 0,
+  "exceptional_assignments_by_partition": [
+    87,
+    631439,
+    651699,
+    760029,
+    5947141179
+  ],
+  "source_sha256": "6bba1f43f445a6a97e4c42299c19c6c454f7e353f7a9ebfe39e49eeb5c327190",
+  "self_test": "Self-tests passed: exact 2/3/4-term sums, five positive synthetic partition cases, independent brute force for f=1..45.",
+  "runs": [
+    {
+      "file": "run-375001-383000.txt",
+      "first": 375001,
+      "last": 383000,
+      "count": 8000,
+      "elapsed_seconds": 75.3214,
+      "sha256": "15839efc5959e626ff253851bbc149280bf31d41f8abfa0fb131eeb17b8a7a62"
+    },
+    {
+      "file": "run-383001-391000.txt",
+      "first": 383001,
+      "last": 391000,
+      "count": 8000,
+      "elapsed_seconds": 77.3147,
+      "sha256": "99aab84e6e22af0e6117150764023061b3f577eff39932b0a4701cf62ee69cea"
+    },
+    {
+      "file": "run-391001-400000.txt",
+      "first": 391001,
+      "last": 400000,
+      "count": 9000,
+      "elapsed_seconds": 94.4352,
+      "sha256": "ec6962c5083d7aa590c37ff94fd89b06c1654f3f4725d07ceca3bc8fb7f7df5f"
+    }
+  ]
+}

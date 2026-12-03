@@ -1,0 +1,149 @@
+{
+  "public_seeds": [
+    {
+      "f": 144,
+      "bases": [
+        27,
+        84,
+        110,
+        133
+      ],
+      "fifth_equality": true,
+      "missing_residual": 1257953142382,
+      "lower_sixth_root": 103
+    },
+    {
+      "f": 85359,
+      "bases": [
+        55,
+        3183,
+        28969,
+        85282
+      ],
+      "fifth_equality": true,
+      "missing_residual": 1497840031828930053124048542,
+      "lower_sixth_root": 33825
+    }
+  ],
+  "local_controls": [
+    {
+      "prime": 2,
+      "missing_base": 84,
+      "lift_exponent": 30,
+      "modulus": 1073741824,
+      "h": 1014928777,
+      "x": 678689947,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "prime": 2,
+      "missing_base": 168,
+      "lift_exponent": 30,
+      "modulus": 1073741824,
+      "h": 341044041,
+      "x": 221408859,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "prime": 2,
+      "missing_base": 756,
+      "lift_exponent": 30,
+      "modulus": 1073741824,
+      "h": 407302537,
+      "x": 547625115,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "prime": 3,
+      "missing_base": 84,
+      "lift_exponent": 30,
+      "modulus": 205891132094649,
+      "h": 170714477627291,
+      "x": 70092170859508,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "prime": 3,
+      "missing_base": 168,
+      "lift_exponent": 30,
+      "modulus": 205891132094649,
+      "h": 95325144035537,
+      "x": 182236214810410,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "prime": 3,
+      "missing_base": 756,
+      "lift_exponent": 30,
+      "modulus": 205891132094649,
+      "h": 108684735548046,
+      "x": 161431491053629,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "prime": 7,
+      "missing_base": 84,
+      "lift_exponent": 30,
+      "modulus": 22539340290692258087863249,
+      "h": 9110648810633308909093802,
+      "x": 2026246437391139526012661,
+      "y": 1,
+      "z": 3
+    },
+    {
+      "prime": 7,
+      "missing_base": 168,
+      "lift_exponent": 30,
+      "modulus": 22539340290692258087863249,
+      "h": 20643768939299937470239515,
+      "x": 2558532905833590681539552,
+      "y": 1,
+      "z": 3
+    },
+    {
+      "prime": 7,
+      "missing_base": 756,
+      "lift_exponent": 30,
+      "modulus": 22539340290692258087863249,
+      "h": 1637178073007042396249755,
+      "x": 9137871163722846600751389,
+      "y": 1,
+      "z": 3
+    }
+  ],
+  "formal_controls": [
+    {
+      "shape": [
+        1,
+        1,
+        1
+      ],
+      "distinguished_input": "5/18",
+      "order_in_w": 18
+    },
+    {
+      "shape": [
+        1,
+        2,
+        3
+      ],
+      "distinguished_input": "5/1656",
+      "order_in_w": 18
+    },
+    {
+      "shape": [
+        3,
+        7,
+        11
+      ],
+      "distinguished_input": "5/1068606",
+      "order_in_w": 18
+    }
+  ]
+}
