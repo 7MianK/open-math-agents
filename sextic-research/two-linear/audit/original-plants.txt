@@ -1,0 +1,1 @@
+The original implementation returned all 20 planted denominator-one triples.

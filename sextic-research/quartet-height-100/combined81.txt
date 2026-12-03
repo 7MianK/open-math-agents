@@ -1,0 +1,80 @@
+height 81 shapes 88227 rows 25246248 residue_shapes 88227 residue_rows 178014 original_shapes 0 original_rows 0
+filter 81 0 raw_rejected 5890 shapes 82337 rows 21928148 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 81 1 raw_rejected 6075 shapes 82152 rows 21791300 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 81 2 raw_rejected 6076 shapes 82151 rows 21790244 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 82 shapes 82940 rows 24402426 residue_shapes 82940 residue_rows 167390 original_shapes 0 original_rows 0
+filter 82 0 raw_rejected 4521 shapes 78419 rows 21353484 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 82 1 raw_rejected 4639 shapes 78301 rows 21233412 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 82 2 raw_rejected 4640 shapes 78300 rows 21232584 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 83 shapes 98769 rows 26587546 residue_shapes 98769 residue_rows 199260 original_shapes 0 original_rows 0
+filter 83 0 raw_rejected 5350 shapes 93419 rows 23239208 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 83 1 raw_rejected 5477 shapes 93292 rows 23116756 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 83 2 raw_rejected 5481 shapes 93288 rows 23115756 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 84 shapes 85304 rows 27129254 residue_shapes 85304 residue_rows 172076 original_shapes 0 original_rows 0
+filter 84 0 raw_rejected 5363 shapes 79941 rows 23602274 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 84 1 raw_rejected 5537 shapes 79767 rows 23462614 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 84 2 raw_rejected 5538 shapes 79766 rows 23461542 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 85 shapes 104992 rows 28164872 residue_shapes 104992 residue_rows 211486 original_shapes 0 original_rows 0
+filter 85 0 raw_rejected 5935 shapes 99057 rows 24568096 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 85 1 raw_rejected 6094 shapes 98898 rows 24432268 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 85 2 raw_rejected 6094 shapes 98898 rows 24430364 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 86 shapes 95543 rows 31169060 residue_shapes 95543 residue_rows 192468 original_shapes 0 original_rows 0
+filter 86 0 raw_rejected 4664 shapes 90879 rows 27496238 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 86 1 raw_rejected 4789 shapes 90754 rows 27374566 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 86 2 raw_rejected 4790 shapes 90753 rows 27373622 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 87 shapes 109060 rows 34277474 residue_shapes 109060 residue_rows 220378 original_shapes 0 original_rows 0
+filter 87 0 raw_rejected 6831 shapes 102229 rows 30028886 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 87 1 raw_rejected 6995 shapes 102065 rows 29860594 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 87 2 raw_rejected 6998 shapes 102062 rows 29859490 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 88 shapes 102200 rows 31782592 residue_shapes 102200 residue_rows 206134 original_shapes 0 original_rows 0
+filter 88 0 raw_rejected 5351 shapes 96849 rows 27930658 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 88 1 raw_rejected 5505 shapes 96695 rows 27786442 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 88 2 raw_rejected 5506 shapes 96694 rows 27784694 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 89 shapes 121484 rows 34527936 residue_shapes 121484 residue_rows 245108 original_shapes 0 original_rows 0
+filter 89 0 raw_rejected 6412 shapes 115072 rows 30351314 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 89 1 raw_rejected 6567 shapes 114917 rows 30193210 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 89 2 raw_rejected 6571 shapes 114913 rows 30191166 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 90 shapes 104156 rows 33430332 residue_shapes 104156 residue_rows 209776 original_shapes 0 original_rows 0
+filter 90 0 raw_rejected 7001 shapes 97155 rows 29078628 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 90 1 raw_rejected 7200 shapes 96956 rows 28934400 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 90 2 raw_rejected 7201 shapes 96955 rows 28932944 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 91 shapes 129228 rows 25713584 residue_shapes 129228 residue_rows 261038 original_shapes 0 original_rows 0
+filter 91 0 raw_rejected 8683 shapes 120545 rows 21948472 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 91 1 raw_rejected 8900 shapes 120328 rows 21818256 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 91 2 raw_rejected 8902 shapes 120326 rows 21817060 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 92 shapes 116732 rows 36063770 residue_shapes 116732 residue_rows 235428 original_shapes 0 original_rows 0
+filter 92 0 raw_rejected 6181 shapes 110551 rows 31712168 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 92 1 raw_rejected 6349 shapes 110383 rows 31508216 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 92 2 raw_rejected 6349 shapes 110383 rows 31507200 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 93 shapes 132950 rows 38659126 residue_shapes 132950 residue_rows 268132 original_shapes 0 original_rows 0
+filter 93 0 raw_rejected 8180 shapes 124770 rows 33616920 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 93 1 raw_rejected 8398 shapes 124552 rows 33438652 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 93 2 raw_rejected 8400 shapes 124550 rows 33436488 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 94 shapes 124453 rows 38903680 residue_shapes 124453 residue_rows 251030 original_shapes 0 original_rows 0
+filter 94 0 raw_rejected 6377 shapes 118076 rows 34235758 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 94 1 raw_rejected 6549 shapes 117904 rows 34035418 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 94 2 raw_rejected 6552 shapes 117901 rows 34033226 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 95 shapes 146076 rows 53993256 residue_shapes 146076 residue_rows 294258 original_shapes 0 original_rows 0
+filter 95 0 raw_rejected 6908 shapes 139168 rows 48264402 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 95 1 raw_rejected 7084 shapes 138992 rows 48016866 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 95 2 raw_rejected 7084 shapes 138992 rows 48014490 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 96 shapes 127328 rows 42988622 residue_shapes 127328 residue_rows 256472 original_shapes 0 original_rows 0
+filter 96 0 raw_rejected 7864 shapes 119464 rows 37654258 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 96 1 raw_rejected 8056 shapes 119272 rows 37459306 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 96 2 raw_rejected 8058 shapes 119270 rows 37457382 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 97 shapes 156848 rows 44866322 residue_shapes 156848 residue_rows 316780 original_shapes 0 original_rows 0
+filter 97 0 raw_rejected 8074 shapes 148774 rows 39466234 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 97 1 raw_rejected 8279 shapes 148569 rows 39237518 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 97 2 raw_rejected 8281 shapes 148567 rows 39235674 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 98 shapes 140399 rows 45051696 residue_shapes 140399 residue_rows 283514 original_shapes 0 original_rows 0
+filter 98 0 raw_rejected 7191 shapes 133208 rows 39743398 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 98 1 raw_rejected 7408 shapes 132991 rows 39511006 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 98 2 raw_rejected 7408 shapes 132991 rows 39509266 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 99 shapes 159950 rows 48877260 residue_shapes 159950 residue_rows 322638 original_shapes 0 original_rows 0
+filter 99 0 raw_rejected 10053 shapes 149897 rows 42740488 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 99 1 raw_rejected 10313 shapes 149637 rows 42524932 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 99 2 raw_rejected 10316 shapes 149634 rows 42523060 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+height 100 shapes 148280 rows 46590176 residue_shapes 148280 residue_rows 298694 original_shapes 0 original_rows 0
+filter 100 0 raw_rejected 7885 shapes 140395 rows 40951500 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 100 1 raw_rejected 8125 shapes 140155 rows 40734368 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0
+filter 100 2 raw_rejected 8127 shapes 140153 rows 40731316 residue_shapes 0 residue_rows 0 full_shapes 0 full_rows 0

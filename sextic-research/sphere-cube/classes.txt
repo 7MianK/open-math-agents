@@ -1,0 +1,3 @@
+1965 primitive positive differences with f <= 80 passed.
+444 quartet shapes, 76 excluded by the support of K alone.
+894 surviving coefficient rows before the two-column test, 0 after.

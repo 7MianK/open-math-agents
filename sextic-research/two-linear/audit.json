@@ -1,0 +1,17 @@
+{
+  "no_primitive_zero_primes": [
+    7,
+    31,
+    67,
+    79,
+    139,
+    223
+  ],
+  "independent_pairs": 437,
+  "denominator_one_positive_controls": 220,
+  "denominator_five_control": [
+    5,
+    44,
+    117
+  ]
+}

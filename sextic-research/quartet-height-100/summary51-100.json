@@ -1,0 +1,43 @@
+{
+  "heights": [
+    51,
+    100
+  ],
+  "totals": {
+    "shapes": 3794493,
+    "rows": 1096552180,
+    "residue_shapes": 3794493,
+    "residue_rows": 7653348,
+    "original_shapes": 0,
+    "original_rows": 0
+  },
+  "support": [
+    {
+      "raw_rejected": 222872,
+      "shapes": 3571621,
+      "rows": 957304876,
+      "residue_shapes": 0,
+      "residue_rows": 0,
+      "full_shapes": 0,
+      "full_rows": 0
+    },
+    {
+      "raw_rejected": 228845,
+      "shapes": 3565648,
+      "rows": 951915284,
+      "residue_shapes": 0,
+      "residue_rows": 0,
+      "full_shapes": 0,
+      "full_rows": 0
+    },
+    {
+      "raw_rejected": 228901,
+      "shapes": 3565592,
+      "rows": 951867320,
+      "residue_shapes": 0,
+      "residue_rows": 0,
+      "full_shapes": 0,
+      "full_rows": 0
+    }
+  ]
+}

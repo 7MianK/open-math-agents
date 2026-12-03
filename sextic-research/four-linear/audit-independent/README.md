@@ -1,0 +1,15 @@
+# Independent check for four consecutive geometric bases with their sum as the right-hand base
+
+Given a positive rational ratio $v/u$ in lowest terms, any such positive quartet is a positive rational multiple of $(u^3,u^2v,uv^2,v^3)$. Dividing by the same multiple on both sides gives $F=(u+v)(u^2+v^2)$ and the residual
+$$R=E^6=F^6-(u^6+v^6)(u^{12}+v^{12}).$$
+Since $E$ is rational and its sixth power is an integer, $E$ is an integer. Equal ratios $u=v$ are included by the normalization. Odd $u,v$ give $R\equiv4\pmod8$, impossible. Swap the order of the geometric bases to make $v$ even. If $3\nmid uv$, then all four sixth powers are 1 modulo 9, while $F^6,E^6$ each belong to $\{0,1\}$ modulo 9, again impossible.
+
+Set $L=u^2+v^2$. This is odd, coprime to $3u$, and divides $R$. Using $u^6+v^6=L(u^4-u^2v^2+v^4)$ and reducing $v^2=-u^2\pmod L$ gives $R/L\equiv-6u^{16}\pmod L$. Hence $\gcd(L,R/L)=1$ and $L=w^6$ for an integer $w$.
+
+Let $p$ divide precisely one of $u,v$ to exponent $r$. Denote the other variable by $a$ and the divisible one by $b$. Then $F-a^3=b(a^2+ab+b^2)$ has valuation $r$. For $p>3$, reduction of the sixth-power difference gives $v_p(F^6-a^{18})=r$. For $p=3$, the binomial valuation (or LTE) gives $r+1$. For $p=2$, $r\ge2$ forces $F+a^3$ to have valuation 1, so that the sixth-power difference has valuation $r+1$. Every other sixth-power summand has valuation at least $6r$. Thus these are also the exact valuations of $R$ and are multiples of 6. The case $p=2,r=1$ is deliberately unrestricted. Since $v$ is even and exactly one of $u,v$ is divisible by 3, this proves
+$$u=Dx^6,\quad v=Cy^6,\qquad(D,C)=(1,486),(1,7776),(243,2),(243,32).$$
+The residue sets in the last two cases forbid $w^6=D^2x^{12}+C^2y^{12}$, modulo 13 and 7 respectively (see `output.txt`); $x,y$ cannot both vanish modulo the testing prime because $u,v$ are coprime.
+
+For $D=1$, a solution gives a nontrivial rational point $(X,Y)=((w/x^2)^2,v/x^6)$ on $Y^2=X^3-1$, with $Y>0$. Here is an unconditional check that this is impossible. Translate $x'=X-1$ for the model $E:y^2=x'(x'^2+3x'+3)$, with dual 2-isogenous curve $E':y^2=x'(x'^2-6x'-3)$. In the elementary 2-isogeny descent, the image classes are signed squarefree divisors of 3 on both curves. On $E$ positivity leaves 1 and 3, both attained by the identity and rational point of order two. On $E'$ these points give 1 and $-3$. The class $-1$ would require coprime integers $a,b$ with $n^2=-a^4-6a^2b^2+3b^4$. Reduction modulo 3 forces $3\mid a,n$, and then modulo 9 forces $3\mid b$. This excludes $-1$ and, by multiplying by $-3$, also excludes 3. The standard 2-isogeny formula gives $2^r=2\cdot2/4=1$. Good reductions at 5 and 7 have respectively 6 and 4 points, so the rational torsion order divides 2. Indeed $(1,0)$ is the unique nonidentity point. This rules out the proposed strictly positive $Y$.
+
+The proof covers positive rational rescaling of the displayed linear construction; no constraint on an arbitrary fifth term or the unrestricted sextic conjecture follows by itself. Run `python3 verify.py` for the exact residue calculations and the small numerical regression checks.

@@ -1,0 +1,23 @@
+[
+  {
+    "denominator": 5,
+    "rows": 55,
+    "z_candidates": 26153,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 11,
+    "rows": 55,
+    "z_candidates": 64354,
+    "y_candidates": 0,
+    "hits": []
+  },
+  {
+    "denominator": 13,
+    "rows": 55,
+    "z_candidates": 76076,
+    "y_candidates": 0,
+    "hits": []
+  }
+]

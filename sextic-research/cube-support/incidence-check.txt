@@ -1,0 +1,2 @@
+'Sextic.CubeSupport.four_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.CubeSupport.not_all_matching' depends on axioms: [propext, Classical.choice, Quot.sound]

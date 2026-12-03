@@ -1,0 +1,4 @@
+'Sextic.FourLinear.square_sum_is_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.FourLinear.exclude_243_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.FourLinear.exclude_243_thirty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.FourLinear.to_mordell' depends on axioms: [propext, Classical.choice, Quot.sound]

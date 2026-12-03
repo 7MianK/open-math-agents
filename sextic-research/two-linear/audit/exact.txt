@@ -1,0 +1,1 @@
+census_rows=437 z_candidates=81580 y_candidates=0 hits=0 planted_tuples_recovered=40

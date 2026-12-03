@@ -1,0 +1,5 @@
+Anisotropic primes 5..400: [7, 31, 67, 79, 139, 223]
+Primitive residue sets mod 8,9: [1, 2, 3] [1, 2, 3]
+All 437 rows agree after removing parity and 7-adic valuation shortcuts; relaxed integral count 13069
+Original split, integral, and local 2/3/7 counts 99572 11253 746
+32 planted triple/scale local checks passed.

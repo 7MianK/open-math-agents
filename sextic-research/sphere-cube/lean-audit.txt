@@ -1,0 +1,8 @@
+'Sextic.SphereCube.to_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.SphereCube.inverse_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.SphereCube.from_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.SphereCube.symmetric_cube_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.SphereCube.no_cube_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.SphereCube.slope_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.SphereCube.cube_norm_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.SphereCube.parameter_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

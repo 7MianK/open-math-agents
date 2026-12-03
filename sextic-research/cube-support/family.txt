@@ -1,0 +1,658 @@
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 292 discriminant -575532
+twist 73 rank [0, 0] torsion [1, [], []]
+certified x^3 - 73 discriminant -15987
+twist 146 rank [0, 0] torsion [1, [], []]
+certified x^3 - 146 discriminant -575532
+twist 292 rank [0, 0] torsion [1, [], []]
+twist 5329 rank [0, 0] torsion [1, [], []]
+twist 10658 rank [0, 0] torsion [1, [], []]
+twist 21316 rank [0, 0] torsion [1, [], []]
+complete support [2, 73] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 796 discriminant -4276908
+twist 199 rank [0, 0] torsion [1, [], []]
+certified x^3 - 199 discriminant -118803
+twist 398 rank [0, 0] torsion [1, [], []]
+certified x^3 - 398 discriminant -4276908
+twist 796 rank [0, 0] torsion [1, [], []]
+twist 39601 rank [0, 0] torsion [1, [], []]
+twist 79202 rank [0, 0] torsion [1, [], []]
+twist 158404 rank [0, 0] torsion [1, [], []]
+complete support [2, 199] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1948 discriminant -25614252
+twist 487 rank [0, 0] torsion [1, [], []]
+certified x^3 - 487 discriminant -711507
+twist 974 rank [0, 0] torsion [1, [], []]
+certified x^3 - 974 discriminant -25614252
+twist 1948 rank [0, 0] torsion [1, [], []]
+twist 237169 rank [0, 0] torsion [1, [], []]
+twist 474338 rank [0, 0] torsion [1, [], []]
+twist 948676 rank [0, 0] torsion [1, [], []]
+complete support [2, 487] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2164 discriminant -31609548
+twist 541 rank [0, 0] torsion [1, [], []]
+certified x^3 - 541 discriminant -878043
+twist 1082 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1082 discriminant -31609548
+twist 2164 rank [0, 0] torsion [1, [], []]
+twist 292681 rank [0, 0] torsion [1, [], []]
+twist 585362 rank [0, 0] torsion [1, [], []]
+twist 1170724 rank [0, 0] torsion [1, [], []]
+complete support [2, 541] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2452 discriminant -40583052
+twist 613 rank [0, 0] torsion [1, [], []]
+certified x^3 - 613 discriminant -1127307
+twist 1226 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1226 discriminant -40583052
+twist 2452 rank [0, 0] torsion [1, [], []]
+twist 375769 rank [0, 0] torsion [1, [], []]
+twist 751538 rank [0, 0] torsion [1, [], []]
+twist 1503076 rank [0, 0] torsion [1, [], []]
+complete support [2, 613] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3028 discriminant -61889292
+twist 757 rank [0, 0] torsion [1, [], []]
+certified x^3 - 757 discriminant -1719147
+twist 1514 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1514 discriminant -61889292
+twist 3028 rank [0, 0] torsion [1, [], []]
+twist 573049 rank [0, 0] torsion [1, [], []]
+twist 1146098 rank [0, 0] torsion [1, [], []]
+twist 2292196 rank [0, 0] torsion [1, [], []]
+complete support [2, 757] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3964 discriminant -106064748
+twist 991 rank [0, 0] torsion [1, [], []]
+certified x^3 - 991 discriminant -2946243
+twist 1982 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1982 discriminant -106064748
+twist 3964 rank [0, 0] torsion [1, [], []]
+twist 982081 rank [0, 0] torsion [1, [], []]
+twist 1964162 rank [0, 0] torsion [1, [], []]
+twist 3928324 rank [0, 0] torsion [1, [], []]
+complete support [2, 991] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4468 discriminant -134750412
+twist 1117 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1117 discriminant -3743067
+twist 2234 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2234 discriminant -134750412
+twist 4468 rank [0, 0] torsion [1, [], []]
+twist 1247689 rank [0, 0] torsion [1, [], []]
+twist 2495378 rank [0, 0] torsion [1, [], []]
+twist 4990756 rank [0, 0] torsion [1, [], []]
+complete support [2, 1117] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4612 discriminant -143576172
+twist 1153 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1153 discriminant -3988227
+twist 2306 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2306 discriminant -143576172
+twist 4612 rank [0, 0] torsion [1, [], []]
+twist 1329409 rank [0, 0] torsion [1, [], []]
+twist 2658818 rank [0, 0] torsion [1, [], []]
+twist 5317636 rank [0, 0] torsion [1, [], []]
+complete support [2, 1153] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 5116 discriminant -176670828
+twist 1279 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1279 discriminant -4907523
+twist 2558 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2558 discriminant -176670828
+twist 5116 rank [0, 0] torsion [1, [], []]
+twist 1635841 rank [0, 0] torsion [1, [], []]
+twist 3271682 rank [0, 0] torsion [1, [], []]
+twist 6543364 rank [0, 0] torsion [1, [], []]
+complete support [2, 1279] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 5188 discriminant -181678572
+twist 1297 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1297 discriminant -5046627
+twist 2594 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2594 discriminant -181678572
+twist 5188 rank [0, 0] torsion [1, [], []]
+twist 1682209 rank [0, 0] torsion [1, [], []]
+twist 3364418 rank [0, 0] torsion [1, [], []]
+twist 6728836 rank [0, 0] torsion [1, [], []]
+complete support [2, 1297] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 6772 discriminant -309554892
+twist 1693 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1693 discriminant -8598747
+twist 3386 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3386 discriminant -309554892
+twist 6772 rank [0, 0] torsion [1, [], []]
+twist 2866249 rank [0, 0] torsion [1, [], []]
+twist 5732498 rank [0, 0] torsion [1, [], []]
+twist 11464996 rank [0, 0] torsion [1, [], []]
+complete support [2, 1693] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 7492 discriminant -378877932
+twist 1873 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1873 discriminant -10524387
+twist 3746 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3746 discriminant -378877932
+twist 7492 rank [0, 0] torsion [1, [], []]
+twist 3508129 rank [0, 0] torsion [1, [], []]
+twist 7016258 rank [0, 0] torsion [1, [], []]
+twist 14032516 rank [0, 0] torsion [1, [], []]
+complete support [2, 1873] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 8212 discriminant -455199372
+twist 2053 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2053 discriminant -12644427
+twist 4106 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4106 discriminant -455199372
+twist 8212 rank [0, 0] torsion [1, [], []]
+twist 4214809 rank [0, 0] torsion [1, [], []]
+twist 8429618 rank [0, 0] torsion [1, [], []]
+twist 16859236 rank [0, 0] torsion [1, [], []]
+complete support [2, 2053] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 8716 discriminant -512788428
+twist 2179 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2179 discriminant -14244123
+twist 4358 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4358 discriminant -512788428
+twist 8716 rank [0, 0] torsion [1, [], []]
+twist 4748041 rank [0, 0] torsion [1, [], []]
+twist 9496082 rank [0, 0] torsion [1, [], []]
+twist 18992164 rank [0, 0] torsion [1, [], []]
+complete support [2, 2179] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 9148 discriminant -564879852
+twist 2287 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2287 discriminant -15691107
+twist 4574 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4574 discriminant -564879852
+twist 9148 rank [0, 0] torsion [1, [], []]
+twist 5230369 rank [0, 0] torsion [1, [], []]
+twist 10460738 rank [0, 0] torsion [1, [], []]
+twist 20921476 rank [0, 0] torsion [1, [], []]
+complete support [2, 2287] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 9868 discriminant -657297612
+twist 2467 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2467 discriminant -18258267
+twist 4934 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4934 discriminant -657297612
+twist 9868 rank [0, 0] torsion [1, [], []]
+twist 6086089 rank [0, 0] torsion [1, [], []]
+twist 12172178 rank [0, 0] torsion [1, [], []]
+twist 24344356 rank [0, 0] torsion [1, [], []]
+complete support [2, 2467] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 11884 discriminant -953298828
+twist 2971 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2971 discriminant -26480523
+twist 5942 rank [0, 0] torsion [1, [], []]
+certified x^3 - 5942 discriminant -953298828
+twist 11884 rank [0, 0] torsion [1, [], []]
+twist 8826841 rank [0, 0] torsion [1, [], []]
+twist 17653682 rank [0, 0] torsion [1, [], []]
+twist 35307364 rank [0, 0] torsion [1, [], []]
+complete support [2, 2971] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 12316 discriminant -1023866028
+twist 3079 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3079 discriminant -28440723
+twist 6158 rank [0, 0] torsion [1, [], []]
+certified x^3 - 6158 discriminant -1023866028
+twist 12316 rank [0, 0] torsion [1, [], []]
+twist 9480241 rank [0, 0] torsion [1, [], []]
+twist 18960482 rank [0, 0] torsion [1, [], []]
+twist 37920964 rank [0, 0] torsion [1, [], []]
+complete support [2, 3079] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 12748 discriminant -1096952652
+twist 3187 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3187 discriminant -30470907
+twist 6374 rank [0, 0] torsion [1, [], []]
+certified x^3 - 6374 discriminant -1096952652
+twist 12748 rank [0, 0] torsion [1, [], []]
+twist 10156969 rank [0, 0] torsion [1, [], []]
+twist 20313938 rank [0, 0] torsion [1, [], []]
+twist 40627876 rank [0, 0] torsion [1, [], []]
+complete support [2, 3187] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 14044 discriminant -1331329068
+twist 3511 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3511 discriminant -36981363
+twist 7022 rank [0, 0] torsion [1, [], []]
+certified x^3 - 7022 discriminant -1331329068
+twist 14044 rank [0, 0] torsion [1, [], []]
+twist 12327121 rank [0, 0] torsion [1, [], []]
+twist 24654242 rank [0, 0] torsion [1, [], []]
+twist 49308484 rank [0, 0] torsion [1, [], []]
+complete support [2, 3511] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 14116 discriminant -1345014828
+twist 3529 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3529 discriminant -37361523
+twist 7058 rank [0, 0] torsion [1, [], []]
+certified x^3 - 7058 discriminant -1345014828
+twist 14116 rank [0, 0] torsion [1, [], []]
+twist 12453841 rank [0, 0] torsion [1, [], []]
+twist 24907682 rank [0, 0] torsion [1, [], []]
+twist 49815364 rank [0, 0] torsion [1, [], []]
+complete support [2, 3529] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 14332 discriminant -1386492012
+twist 3583 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3583 discriminant -38513667
+twist 7166 rank [0, 0] torsion [1, [], []]
+certified x^3 - 7166 discriminant -1386492012
+twist 14332 rank [0, 0] torsion [1, [], []]
+twist 12837889 rank [0, 0] torsion [1, [], []]
+twist 25675778 rank [0, 0] torsion [1, [], []]
+twist 51351556 rank [0, 0] torsion [1, [], []]
+complete support [2, 3583] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 19156 discriminant -2476928268
+twist 4789 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4789 discriminant -68803563
+twist 9578 rank [0, 0] torsion [1, [], []]
+certified x^3 - 9578 discriminant -2476928268
+twist 19156 rank [0, 0] torsion [1, [], []]
+twist 22934521 rank [0, 0] torsion [1, [], []]
+twist 45869042 rank [0, 0] torsion [1, [], []]
+twist 91738084 rank [0, 0] torsion [1, [], []]
+complete support [2, 4789] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 19444 discriminant -2551966668
+twist 4861 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4861 discriminant -70887963
+twist 9722 rank [0, 0] torsion [1, [], []]
+certified x^3 - 9722 discriminant -2551966668
+twist 19444 rank [0, 0] torsion [1, [], []]
+twist 23629321 rank [0, 0] torsion [1, [], []]
+twist 47258642 rank [0, 0] torsion [1, [], []]
+twist 94517284 rank [0, 0] torsion [1, [], []]
+complete support [2, 4861] with 9 twists and 6 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 292 discriminant -575532
+twist 73 rank [0, 0] torsion [1, [], []]
+certified x^3 - 73 discriminant -15987
+twist 146 rank [0, 0] torsion [1, [], []]
+certified x^3 - 146 discriminant -575532
+twist 292 rank [0, 0] torsion [1, [], []]
+twist 5329 rank [0, 0] torsion [1, [], []]
+twist 10658 rank [0, 0] torsion [1, [], []]
+twist 21316 rank [0, 0] torsion [1, [], []]
+certified x^3 - 19444 discriminant -2551966668
+twist 4861 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4861 discriminant -70887963
+twist 9722 rank [0, 0] torsion [1, [], []]
+certified x^3 - 9722 discriminant -2551966668
+twist 19444 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1419412 discriminant -13599430373772
+twist 354853 rank [0, 0] torsion [1, [], []]
+certified x^3 - 354853 discriminant -377761954827
+twist 709706 rank [0, 0] torsion [1, [], []]
+certified x^3 - 709706 discriminant -13599430373772
+twist 1419412 rank [0, 0] torsion [1, [], []]
+certified x^3 - 103617076 discriminant -13599430373772
+twist 25904269 rank [0, 0] torsion [1, [], []]
+certified x^3 - 25904269 discriminant -377761954827
+twist 51808538 rank [0, 0] torsion [1, [], []]
+certified x^3 - 51808538 discriminant -13599430373772
+twist 103617076 rank [0, 0] torsion [1, [], []]
+twist 23629321 rank [0, 0] torsion [1, [], []]
+twist 47258642 rank [0, 0] torsion [1, [], []]
+twist 94517284 rank [0, 0] torsion [1, [], []]
+twist 1724940433 rank [0, 0] torsion [1, [], []]
+twist 3449880866 rank [0, 0] torsion [1, [], []]
+twist 6899761732 rank [0, 0] torsion [1, [], []]
+twist 125920651609 rank [0, 0] torsion [1, [], []]
+twist 251841303218 rank [0, 0] torsion [1, [], []]
+twist 503682606436 rank [0, 0] torsion [1, [], []]
+complete support [2, 73, 4861] with 27 twists and 15 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 796 discriminant -4276908
+twist 199 rank [0, 0] torsion [1, [], []]
+certified x^3 - 199 discriminant -118803
+twist 398 rank [0, 0] torsion [1, [], []]
+certified x^3 - 398 discriminant -4276908
+twist 796 rank [0, 0] torsion [1, [], []]
+twist 39601 rank [0, 0] torsion [1, [], []]
+twist 79202 rank [0, 0] torsion [1, [], []]
+twist 158404 rank [0, 0] torsion [1, [], []]
+certified x^3 - 8716 discriminant -512788428
+twist 2179 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2179 discriminant -14244123
+twist 4358 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4358 discriminant -512788428
+twist 8716 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1734484 discriminant -20306934537228
+twist 433621 rank [0, 0] torsion [1, [], []]
+certified x^3 - 433621 discriminant -564081514923
+twist 867242 rank [0, 0] torsion [1, [], []]
+certified x^3 - 867242 discriminant -20306934537228
+twist 1734484 rank [0, 0] torsion [1, [], []]
+certified x^3 - 345162316 discriminant -20306934537228
+twist 86290579 rank [0, 0] torsion [1, [], []]
+certified x^3 - x^2 - 144540*x - 38142588 discriminant -564081514923
+twist 172581158 rank [0, 0] torsion [1, [], []]
+certified x^3 - 172581158 discriminant -20306934537228
+twist 345162316 rank [0, 0] torsion [1, [], []]
+twist 4748041 rank [0, 0] torsion [1, [], []]
+twist 9496082 rank [0, 0] torsion [1, [], []]
+twist 18992164 rank [0, 0] torsion [1, [], []]
+twist 944860159 rank [0, 0] torsion [1, [], []]
+twist 1889720318 rank [0, 0] torsion [1, [], []]
+twist 3779440636 rank [0, 0] torsion [1, [], []]
+twist 188027171641 rank [0, 0] torsion [1, [], []]
+twist 376054343282 rank [0, 0] torsion [1, [], []]
+twist 752108686564 rank [0, 0] torsion [1, [], []]
+complete support [2, 199, 2179] with 27 twists and 15 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 796 discriminant -4276908
+twist 199 rank [0, 0] torsion [1, [], []]
+certified x^3 - 199 discriminant -118803
+twist 398 rank [0, 0] torsion [1, [], []]
+certified x^3 - 398 discriminant -4276908
+twist 796 rank [0, 0] torsion [1, [], []]
+twist 39601 rank [0, 0] torsion [1, [], []]
+twist 79202 rank [0, 0] torsion [1, [], []]
+twist 158404 rank [0, 0] torsion [1, [], []]
+certified x^3 - 9868 discriminant -657297612
+twist 2467 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2467 discriminant -18258267
+twist 4934 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4934 discriminant -657297612
+twist 9868 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1963732 discriminant -26029642732812
+twist 490933 rank [0, 0] torsion [1, [], []]
+certified x^3 - 490933 discriminant -723045631467
+twist 981866 rank [0, 0] torsion [1, [], []]
+certified x^3 - 981866 discriminant -26029642732812
+twist 1963732 rank [0, 0] torsion [1, [], []]
+certified x^3 - 390782668 discriminant -26029642732812
+twist 97695667 rank [0, 0] torsion [1, [], []]
+certified x^3 - x^2 - 163644*x - 48420540 discriminant -723045631467
+twist 195391334 rank [0, 0] torsion [1, [], []]
+certified x^3 - 195391334 discriminant -26029642732812
+twist 390782668 rank [0, 0] torsion [1, [], []]
+twist 6086089 rank [0, 0] torsion [1, [], []]
+twist 12172178 rank [0, 0] torsion [1, [], []]
+twist 24344356 rank [0, 0] torsion [1, [], []]
+twist 1211131711 rank [0, 0] torsion [1, [], []]
+twist 2422263422 rank [0, 0] torsion [1, [], []]
+twist 4844526844 rank [0, 0] torsion [1, [], []]
+twist 241015210489 rank [0, 0] torsion [1, [], []]
+twist 482030420978 rank [0, 0] torsion [1, [], []]
+twist 964060841956 rank [0, 0] torsion [1, [], []]
+complete support [2, 199, 2467] with 27 twists and 15 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 796 discriminant -4276908
+twist 199 rank [0, 0] torsion [1, [], []]
+certified x^3 - 199 discriminant -118803
+twist 398 rank [0, 0] torsion [1, [], []]
+certified x^3 - 398 discriminant -4276908
+twist 796 rank [0, 0] torsion [1, [], []]
+twist 39601 rank [0, 0] torsion [1, [], []]
+twist 79202 rank [0, 0] torsion [1, [], []]
+twist 158404 rank [0, 0] torsion [1, [], []]
+certified x^3 - 11884 discriminant -953298828
+twist 2971 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2971 discriminant -26480523
+twist 5942 rank [0, 0] torsion [1, [], []]
+certified x^3 - 5942 discriminant -953298828
+twist 11884 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2364916 discriminant -37751586887628
+twist 591229 rank [0, 0] torsion [1, [], []]
+certified x^3 - 591229 discriminant -1048655191323
+twist 1182458 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1182458 discriminant -37751586887628
+twist 2364916 rank [0, 0] torsion [1, [], []]
+certified x^3 - 470618284 discriminant -37751586887628
+twist 117654571 rank [0, 0] torsion [1, [], []]
+certified x^3 - x^2 - 197076*x - 69348972 discriminant -1048655191323
+twist 235309142 rank [0, 0] torsion [1, [], []]
+certified x^3 - 235309142 discriminant -37751586887628
+twist 470618284 rank [0, 0] torsion [1, [], []]
+twist 8826841 rank [0, 0] torsion [1, [], []]
+twist 17653682 rank [0, 0] torsion [1, [], []]
+twist 35307364 rank [0, 0] torsion [1, [], []]
+twist 1756541359 rank [0, 0] torsion [1, [], []]
+twist 3513082718 rank [0, 0] torsion [1, [], []]
+twist 7026165436 rank [0, 0] torsion [1, [], []]
+twist 349551730441 rank [0, 0] torsion [1, [], []]
+twist 699103460882 rank [0, 0] torsion [1, [], []]
+twist 1398206921764 rank [0, 0] torsion [1, [], []]
+complete support [2, 199, 2971] with 27 twists and 15 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2452 discriminant -40583052
+twist 613 rank [0, 0] torsion [1, [], []]
+certified x^3 - 613 discriminant -1127307
+twist 1226 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1226 discriminant -40583052
+twist 2452 rank [0, 0] torsion [1, [], []]
+twist 375769 rank [0, 0] torsion [1, [], []]
+twist 751538 rank [0, 0] torsion [1, [], []]
+twist 1503076 rank [0, 0] torsion [1, [], []]
+certified x^3 - 8716 discriminant -512788428
+twist 2179 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2179 discriminant -14244123
+twist 4358 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4358 discriminant -512788428
+twist 8716 rank [0, 0] torsion [1, [], []]
+certified x^3 - 5342908 discriminant -192689994801132
+twist 1335727 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1335727 discriminant -5352499855587
+twist 2671454 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2671454 discriminant -192689994801132
+twist 5342908 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3275202604 discriminant -192689994801132
+twist 818800651 rank [0, 0] torsion [1, [], []]
+certified x^3 - x^2 - 445242*x - 137975652 discriminant -5352499855587
+twist 1637601302 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1637601302 discriminant -192689994801132
+twist 3275202604 rank [0, 0] torsion [1, [], []]
+twist 4748041 rank [0, 0] torsion [1, [], []]
+twist 9496082 rank [0, 0] torsion [1, [], []]
+twist 18992164 rank [0, 0] torsion [1, [], []]
+twist 2910549133 rank [0, 0] torsion [1, [], []]
+twist 5821098266 rank [0, 0] torsion [1, [], []]
+twist 11642196532 rank [0, 0] torsion [1, [], []]
+twist 1784166618529 rank [0, 0] torsion [1, [], []]
+twist 3568333237058 rank [0, 0] torsion [1, [], []]
+twist 7136666474116 rank [0, 0] torsion [1, [], []]
+complete support [2, 613, 2179] with 27 twists and 15 certified fields
+certified x^3 - 2 discriminant -108
+twist 1 rank [0, 0] torsion [3, [3], [[12, 36]]]
+certified x discriminant 1
+certified x^2 - x + 1 discriminant -3
+twist 2 rank [0, 0] torsion [2, [2], [[12, 0]]]
+twist 4 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2452 discriminant -40583052
+twist 613 rank [0, 0] torsion [1, [], []]
+certified x^3 - 613 discriminant -1127307
+twist 1226 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1226 discriminant -40583052
+twist 2452 rank [0, 0] torsion [1, [], []]
+twist 375769 rank [0, 0] torsion [1, [], []]
+twist 751538 rank [0, 0] torsion [1, [], []]
+twist 1503076 rank [0, 0] torsion [1, [], []]
+certified x^3 - 9868 discriminant -657297612
+twist 2467 rank [0, 0] torsion [1, [], []]
+certified x^3 - 2467 discriminant -18258267
+twist 4934 rank [0, 0] torsion [1, [], []]
+certified x^3 - 4934 discriminant -657297612
+twist 9868 rank [0, 0] torsion [1, [], []]
+certified x^3 - 6049084 discriminant -246992066363628
+twist 1512271 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1512271 discriminant -6860890732323
+twist 3024542 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3024542 discriminant -246992066363628
+twist 6049084 rank [0, 0] torsion [1, [], []]
+certified x^3 - 3708088492 discriminant -246992066363628
+twist 927022123 rank [0, 0] torsion [1, [], []]
+certified x^3 - x^2 - 504090*x - 172342884 discriminant -6860890732323
+twist 1854044246 rank [0, 0] torsion [1, [], []]
+certified x^3 - 1854044246 discriminant -246992066363628
+twist 3708088492 rank [0, 0] torsion [1, [], []]
+twist 6086089 rank [0, 0] torsion [1, [], []]
+twist 12172178 rank [0, 0] torsion [1, [], []]
+twist 24344356 rank [0, 0] torsion [1, [], []]
+twist 3730772557 rank [0, 0] torsion [1, [], []]
+twist 7461545114 rank [0, 0] torsion [1, [], []]
+twist 14923090228 rank [0, 0] torsion [1, [], []]
+twist 2286963577441 rank [0, 0] torsion [1, [], []]
+twist 4573927154882 rank [0, 0] torsion [1, [], []]
+twist 9147854309764 rank [0, 0] torsion [1, [], []]
+complete support [2, 613, 2467] with 27 twists and 15 certified fields

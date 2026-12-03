@@ -1,0 +1,4 @@
+coefficients 243 2 prime 13 left [3, 4, 7] right [0, 1, 12]
+coefficients 243 32 prime 7 left [2, 4, 6] right [0, 1]
+elliptic curve local data verified {5: 6, 7: 4}
+primitive positive parity-compatible controls 2440

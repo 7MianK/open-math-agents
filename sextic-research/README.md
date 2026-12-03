@@ -18,7 +18,7 @@ The axiom audit of `Sextic.two_values_impossible` returns `propext`, `Classical.
 
 ## Cyclotomic descent
 
-A later factorization and local descent excludes all 267,923 primitive sorted four-base shapes through 50 at every scale. It also gives an odd-prime necessary condition on every four-term sum in a witness. See the [derivation and independent checks](cyclotomic/README.md) and [rank-zero certificates](elliptic-search/quartic-certificate.md).
+A factorization and local descent first excluded all 267,923 primitive sorted four-base shapes through 50 at every scale. Its [extension through 100](quartet-height-100/README.md) excludes all 4,062,416 shapes up to that height. It also gives an odd-prime necessary condition on every four-term sum in a witness. See the [derivation and independent checks](cyclotomic/README.md) and [rank-zero certificates](elliptic-search/quartic-certificate.md).
 
 ## Four bases in fixed ratios
 
@@ -79,3 +79,12 @@ For the four-cube case, prescribing three of the four cubic summands yields 4,02
 ## Using a quintic identity as a seed
 
 Suppose the fifth powers of four inputs sum to the fifth power of the same right-hand base. After making those four inputs primitive, any fifth base completing the sixth-power equation must be divisible by 84 and the right-hand base must exceed 117,649. The local divisibility exponents at 2, 3 and 7 can all be attained over their respective local fields. The two catalogued positive primitive examples both fail. [Proof, source data and computations](quintic-seeds/README.md)
+
+
+## Odd primes in every four-term sum
+
+In every putative witness, each four-term sum must have at least two different prime factors outside {2, 73, 4861} with valuations nonzero modulo three. This excludes the ratio (34,39,53,54) at any scale. [Proof and exact certificates](cube-support/README.md) · [The two independent cube classes](sphere-cube/README.md)
+
+The four-linear branch, in which four bases sum to the right-hand base, excludes every arithmetic and geometric progression among the four linear contributors. [Proof and Lean components](four-linear/README.md)
+
+In the two-linear branch, 437 primitive pairs through five million admit completions over every local field. Exact tests exclude integral completions in the stated normalization, and an explicit infinite progression passes every local test. [Classification and reproducible searches](two-linear/README.md)
