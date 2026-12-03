@@ -62,3 +62,9 @@ A separate search covered $20000001\le f\le21000000$ when one summand is $(f-1)^
 The [four-term local criterion](reverse-local/README.md) gives necessary and sufficient conditions for a positive rational number to be a sum of four sixth powers over every completion of the rationals. For the ratio of one summand to the right-hand base, only the primes 2, 3, 7 and 31 can give a local obstruction. [Lean proofs and a ratio census](reverse-ratio/README.md) quantify the resulting exclusions at 31.
 
 For a primitive witness with three different exceptional summands at 2, 3 and 7, at least one of their reduced denominators relative to the right-hand base must exceed 250, 800 and 15,000, respectively. [The descent and certificates](distinct-ratios/README.md) exclude all 271,206 eligible triples in that box at arbitrary scale.
+
+## When two bases and the right-hand base form a right triangle
+
+If $A^2+B^2=F^2$ for two summand bases and the right-hand base, the other three bases, divided by their own gcd, cannot all be at most 30,000. Two independent enumerations gave 23 candidate triples. A coprime-factor descent and the theorem on arithmetic progressions of rational cubes exclude all 23 at every triangle size. The product of the primitive triangle legs must also be divisible by $42^3$. [Proof and reproducible computations](pythagorean-cubes/README.md)
+
+The right-hand square also cannot equal the sum of the squares of any three summand bases. A parity contradiction between 3-adic valuations proves this at every height. [Lean proof](pythagorean-cubes/ThreeSquares.lean)

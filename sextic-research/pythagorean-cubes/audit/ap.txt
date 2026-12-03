@@ -1,0 +1,2 @@
+rank bounds and generators: [0, 0, 0, []]
+torsion: [2, [2], [[12, 0]]]

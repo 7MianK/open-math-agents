@@ -1,0 +1,7 @@
+{
+  "primitive_k3_points": 23,
+  "independent_brute_bound": 101,
+  "primitive_pythagorean_triangles": 811155,
+  "euclid_bound": 2000,
+  "matches": []
+}

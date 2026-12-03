@@ -1,0 +1,3 @@
+Verified: 23 K3 points; 1768 allocations; 266 after ramified tests; 46 after other moduli.
+PARI-proved primes, including positive controls: 84
+Planted Euclidean parameter pairs with exact cube-class matches: 78

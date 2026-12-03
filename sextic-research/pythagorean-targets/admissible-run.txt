@@ -1,0 +1,2 @@
+point 45991 5 17 43
+targets 268 possible largest bases 2822845 exact pair searches 145604 points 0

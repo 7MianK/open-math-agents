@@ -1,0 +1,2 @@
+E rank bounds and rational torsion: [0, 0, 0, []]  [2, [2], [[3, 0]]]
+Dual rank bounds and rational torsion: [0, 0, 0, []]  [2, [2], [[0, 0]]]
