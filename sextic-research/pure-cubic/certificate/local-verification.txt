@@ -1,0 +1,2 @@
+(126, 252, 271) all bad places checked; 71 small good places
+(42, 168, 877) all bad places checked; 72 small good places

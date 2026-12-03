@@ -1,0 +1,16 @@
+{
+  "shells": {
+    "50m": {
+      "sha256": "8a6e5c5f814366960d9dbee33a5212bb8e963501d83101609e821bae8014eb4f",
+      "distinct_locally_soluble_coefficients": 58,
+      "target_sha256": "71dc1006ccb6af45bf0275b79fec70768aee15e7d70a61fe816910e6534cea0e"
+    },
+    "200m": {
+      "sha256": "d7181f5c06a42dd2b61ed16f6089ee05d500105eadd6f78197941385c7f66d6e",
+      "distinct_locally_soluble_coefficients": 657,
+      "target_sha256": "cdc73c203a1a5ba344f75ca9167444b1838cc35bb799b6c049f022c15d87c149"
+    }
+  },
+  "distinct_across_shells": 715,
+  "exceptional_classes": []
+}

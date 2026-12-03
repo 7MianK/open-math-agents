@@ -1,0 +1,18 @@
+{
+  "lattices": {
+    "root_checks": 97,
+    "lattice_boxes": 1975,
+    "known_signed_identity": [
+      725,
+      239,
+      3
+    ],
+    "end_to_end_primitive": 22,
+    "end_to_end_full": 27
+  },
+  "four_sums": {
+    "inputs": 4998,
+    "genuine_positives": 1000,
+    "genuine_negatives": 3998
+  }
+}

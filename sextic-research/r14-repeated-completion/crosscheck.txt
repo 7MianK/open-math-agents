@@ -1,0 +1,12 @@
+50m
+{'targets': 513, 'inert': 455, 'ram certificates': 628, 'chart certificates': 12082}
+Gaussian survivors passed to the rational-factor stage: 5
+shell targets, factor allocations, excluded, reaching last stage: 5 88 86 2
+targets, factor allocations, individually obstructed ring classes: [1, 2, 16]
+All required obstructions verified on all pairs (x,y) modulo each prime.
+200m
+{'targets': 6662, 'inert': 6005, 'chart certificates': 116864, 'ram certificates': 8130}
+Gaussian survivors passed to the rational-factor stage: 15
+shell targets, factor allocations, excluded, reaching last stage: 15 492 489 3
+targets, factor allocations, individually obstructed ring classes: [2, 3, 128]
+All required obstructions verified on all pairs (x,y) modulo each prime.

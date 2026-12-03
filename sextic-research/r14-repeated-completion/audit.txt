@@ -1,0 +1,2 @@
+50m floor-sum total 4284458 unique screened targets 513 factor support primes 2211
+200m floor-sum total 64295744 unique screened targets 6662 factor support primes 24076

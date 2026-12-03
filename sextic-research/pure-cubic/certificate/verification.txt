@@ -1,0 +1,34 @@
+D = 65 N = 136012174915681 initial classes 108
+ p = 19 survivors 36
+ p = 43 survivors 18
+ p = 79 survivors 9
+ p = 139 survivors 0
+ p = 211 survivors 0
+D = 4097 N = 454963015536878521 initial classes 1620
+ p = 19 survivors 684
+ p = 103 survivors 513
+ p = 109 survivors 387
+ p = 127 survivors 279
+ p = 151 survivors 162
+ p = 163 survivors 99
+ p = 199 survivors 63
+ p = 211 survivors 36
+ p = 37 survivors 0
+D = 65 N = 46721 initial classes 108
+ p = 19 survivors 18
+ p = 43 survivors 18
+ p = 79 survivors 9
+ p = 139 survivors 9
+ p = 211 survivors 9
+ planted point (6,1,1) survived in the trivial twist
+D = 4097 N = 50753 initial classes 108
+ p = 19 survivors 27
+ p = 103 survivors 27
+ p = 109 survivors 27
+ p = 127 survivors 9
+ p = 151 survivors 9
+ p = 163 survivors 9
+ p = 199 survivors 9
+ p = 211 survivors 9
+ p = 37 survivors 9
+ planted point (6,1,1) survived in the trivial twist

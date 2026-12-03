@@ -1,0 +1,1 @@
+1 50000000 eligible 4284458 primitive 4024673 passed 513

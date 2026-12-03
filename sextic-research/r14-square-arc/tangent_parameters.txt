@@ -1,0 +1,10 @@
+Residual discriminant degree in x 14
+Mixed factors, pairs (degree in k, multiplicity) [(3, 1), (15, 3), (18, 1)]
+Other factors [('4*m - 3', 3), ('m - 3', 7), ('m', 9), ('k', 50)]
+Discriminant of k-degree 3 rational m-roots 3/4 3
+Discriminant of k-degree 15 rational m-roots 0 3/4 3
+Discriminant of k-degree 18 rational m-roots 0 3/4 1 3
+Resultant of k-degrees 3 15 rational m-roots 3
+Resultant of k-degrees 3 18 rational m-roots 3/4 3/2 3
+Resultant of k-degrees 15 18 rational m-roots 0 3
+Complete exceptional rational m: 0 3/4 1 3/2 3

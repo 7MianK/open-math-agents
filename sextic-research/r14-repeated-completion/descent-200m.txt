@@ -1,0 +1,1 @@
+{'targets': 6662, 'everywhere_local': 657, 'gaussian_survivors': 15, 'joint_allocations': 3}

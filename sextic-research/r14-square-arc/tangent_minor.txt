@@ -1,0 +1,4 @@
+minor degrees in k,m and number of coefficients 119 71 1354
+stripped k exponent 0 rational roots of m-content
+stripped k exponent 50 rational roots of m-content 0 3/4 3
+resultant degree in m 452 rational roots 0 3/4 3

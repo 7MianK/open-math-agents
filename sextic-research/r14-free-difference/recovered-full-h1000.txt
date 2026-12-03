@@ -1,0 +1,1 @@
+rows 12299 shape_possible 209 shapes 278 inserted 37281 probed 203360 hits 0

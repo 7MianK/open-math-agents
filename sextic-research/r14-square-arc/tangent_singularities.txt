@@ -1,0 +1,3 @@
+Critical-factor identity, x=0 Mordell substitution, and xz=-1 factor checked.
+E1(F5) order 6 and 2-isogeny descent modulo 9 checked.
+Second critical locus maps to E16; isogeny to E(-432) checked; inverse cubics have no roots.
