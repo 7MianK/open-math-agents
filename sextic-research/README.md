@@ -16,6 +16,10 @@ lake env lean UnitCongruences.lean
 
 The axiom audit of `Sextic.two_values_impossible` returns `propext`, `Classical.choice`, and `Quot.sound`. The full source of this theorem is also in the problem's public desk notes 1104582 and 1104584. `LocalPowers.lean` constructs distinct positive bases that pass every prime-power test supported on a prescribed finite prime set but whose sum of sixth powers lies strictly between consecutive sixth powers. `UnitCongruences.lean` includes a written classification and machine-checked finite examples. Its character-sum argument is given in prose.
 
+## Cyclotomic descent
+
+A later factorization and local descent excludes all 267,923 primitive sorted four-base shapes through 50 at every scale. It also gives an odd-prime necessary condition on every four-term sum in a witness. See the [derivation and independent checks](cyclotomic/README.md) and [rank-zero certificates](elliptic-search/quartic-certificate.md).
+
 ## Four bases in fixed ratios
 
 Let four bases be $t a,t b,t c,t d$ and set $K=a^6+b^6+c^6+d^6$. If the remaining base is $e$ and the right-hand base is $f$, any solution gives positive rational coordinates on all three curves below.
