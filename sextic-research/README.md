@@ -144,3 +144,9 @@ All four coordinate-cubing K3 quotients taken together admit Brauer-orthogonal l
 ## A forced prime on the linear quartic
 
 When two summand bases A,B add to F, normalize A,B to coprime integers. Define Q by (A+B)⁶−A⁶−B⁶=ABQ. If Q/6 is a rational square, one of A,B is divisible by 223⁶ and all three remaining bases have positive 223-adic valuation. F has more than 10³⁵ decimal digits. The same conclusions hold whenever those other three bases have a normalized ratio with maximum entry at most 10. An explicit elliptic multiplier specifies a positive primitive pair meeting the square condition and every local test for ternary completion. [Constructed seed](r8-linear-mordell/local-family/README.md). [Proof, exact computations and Lean components](r8-linear-mordell/README.md)
+
+## Tangents at small arithmetic-progression seeds
+
+For all 3,043 primitive positive arithmetic progressions with midpoint at most 100, every tangent at the associated square-coordinate cubic point misses the required rational sign and square conditions. Two sign choices give everywhere locally soluble genus-17 curves. [Census and reciprocity proof](r16-ap-tangent-census/README.md) · [Explicit obstruction for (3,4,5)](r16-ap-tangent-descent-formal-audit/README.md)
+
+The unrestricted integer search covers all right-hand bases through 1,650,000. [Complete journals](r14-unrestricted/README.md) · [Accelerated search and validation](r18-fast-search/README.md)

@@ -1,0 +1,1 @@
+Self-tests passed: exact 2/3/4-term sums including word boundaries; ten planted positive targets covering all five partitions; direct CRT enumeration at three bounds; brute force for f=1..45.

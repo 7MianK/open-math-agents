@@ -1,0 +1,114 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls   s/call   s/call  name    
+ 63.11     32.43    32.43        1    32.43    32.44  PairTable::PairTable(unsigned int)
+ 16.74     41.03     8.60 29202184     0.00     0.00  PairTable::solvePair(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const
+ 14.67     48.57     7.54   778920     0.00     0.00  bool MaskIndex::visit<PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}) const
+  3.74     50.50     1.92        7     0.27     0.27  bool MaskIndex::visit<PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}) const
+  1.40     51.22     0.72     1325     0.00     0.01  bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const
+  0.14     51.29     0.07        1     0.07     0.10  Solver::Solver(PairTable const&, unsigned int)
+  0.08     51.33     0.04     4200     0.00     0.00  Solver::candidates(unsigned __int128, unsigned int, unsigned int) const
+  0.08     51.37     0.04       11     0.00     0.00  MaskIndex::build(std::vector<unsigned __int128, std::allocator<unsigned __int128> > const&, unsigned int) [clone .constprop.2]
+  0.04     51.39     0.02     2598     0.00     0.00  census_entry(int, char**)
+  0.02     51.40     0.01                             _init
+  0.00     51.40     0.00     3000     0.00     0.00  void std::__introsort_loop<__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}> >(__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, __gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}>)
+  0.00     51.40     0.00      600     0.00     0.03  Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const
+  0.00     51.40     0.00        2     0.00     0.00  unsigned long __gnu_cxx::__stoa<unsigned long, unsigned long, char, int>(unsigned long (*)(char const*, char**, int), char const*, char const*, unsigned long*, int)
+  0.00     51.40     0.00        2     0.00     0.00  std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()
+  0.00     51.40     0.00        2     0.00     0.00  std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&)
+  0.00     51.40     0.00        1     0.00     0.00  Solver::~Solver()
+  0.00     51.40     0.00        1     0.00     0.00  PairTable::~PairTable()
+
+			Call graph
+
+
+granularity: each sample hit covers 2 byte(s) for 0.02% of 51.40 seconds
+
+index % time    self  children    called     name
+                                                 <spontaneous>
+[1]    100.0    0.00   51.39                 main [1]
+               32.43    0.01       1/1           PairTable::PairTable(unsigned int) [2]
+                0.00   18.84     600/600         Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const [3]
+                0.07    0.03       1/1           Solver::Solver(PairTable const&, unsigned int) [8]
+                0.00    0.00       2/2           std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&) [22]
+                0.00    0.00       2/2           unsigned long __gnu_cxx::__stoa<unsigned long, unsigned long, char, int>(unsigned long (*)(char const*, char**, int), char const*, char const*, unsigned long*, int) [20]
+                0.00    0.00       2/2           std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose() [21]
+                0.00    0.00       1/1           Solver::~Solver() [23]
+                0.00    0.00       1/1           PairTable::~PairTable() [24]
+-----------------------------------------------
+               32.43    0.01       1/1           main [1]
+[2]     63.1   32.43    0.01       1         PairTable::PairTable(unsigned int) [2]
+                0.01    0.00       3/11          MaskIndex::build(std::vector<unsigned __int128, std::allocator<unsigned __int128> > const&, unsigned int) [clone .constprop.2] [10]
+-----------------------------------------------
+                0.00   18.84     600/600         main [1]
+[3]     36.7    0.00   18.84     600         Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const [3]
+                0.72   18.06    1325/1325        bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const [4]
+                0.04    0.02    4200/4200        Solver::candidates(unsigned __int128, unsigned int, unsigned int) const [9]
+                0.00    0.00    3000/3000        void std::__introsort_loop<__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}> >(__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, __gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}>) [19]
+-----------------------------------------------
+                             2467536             bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const [4]
+                0.72   18.06    1325/1325        Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const [3]
+[4]     36.5    0.72   18.06    1325+2467536 bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const [4]
+                8.60    0.00 29202184/29202184     PairTable::solvePair(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const [5]
+                7.54    0.00  778920/778920      bool MaskIndex::visit<PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}) const [6]
+                1.92    0.00       7/7           bool MaskIndex::visit<PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}) const [7]
+                             2467536             bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const [4]
+-----------------------------------------------
+                8.60    0.00 29202184/29202184     bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const [4]
+[5]     16.7    8.60    0.00 29202184         PairTable::solvePair(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const [5]
+-----------------------------------------------
+                7.54    0.00  778920/778920      bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const [4]
+[6]     14.7    7.54    0.00  778920         bool MaskIndex::visit<PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}) const [6]
+-----------------------------------------------
+                1.92    0.00       7/7           bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const [4]
+[7]      3.7    1.92    0.00       7         bool MaskIndex::visit<PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}) const [7]
+-----------------------------------------------
+                0.07    0.03       1/1           main [1]
+[8]      0.2    0.07    0.03       1         Solver::Solver(PairTable const&, unsigned int) [8]
+                0.03    0.00       8/11          MaskIndex::build(std::vector<unsigned __int128, std::allocator<unsigned __int128> > const&, unsigned int) [clone .constprop.2] [10]
+-----------------------------------------------
+                0.04    0.02    4200/4200        Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const [3]
+[9]      0.1    0.04    0.02    4200         Solver::candidates(unsigned __int128, unsigned int, unsigned int) const [9]
+                0.02    0.00    2598/2598        census_entry(int, char**) [11]
+-----------------------------------------------
+                0.01    0.00       3/11          PairTable::PairTable(unsigned int) [2]
+                0.03    0.00       8/11          Solver::Solver(PairTable const&, unsigned int) [8]
+[10]     0.1    0.04    0.00      11         MaskIndex::build(std::vector<unsigned __int128, std::allocator<unsigned __int128> > const&, unsigned int) [clone .constprop.2] [10]
+-----------------------------------------------
+                              164397             census_entry(int, char**) [11]
+                0.02    0.00    2598/2598        Solver::candidates(unsigned __int128, unsigned int, unsigned int) const [9]
+[11]     0.0    0.02    0.00    2598+164397  census_entry(int, char**) [11]
+                              164397             census_entry(int, char**) [11]
+-----------------------------------------------
+                                                 <spontaneous>
+[12]     0.0    0.01    0.00                 _init [12]
+-----------------------------------------------
+                0.00    0.00    3000/3000        Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const [3]
+[19]     0.0    0.00    0.00    3000         void std::__introsort_loop<__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}> >(__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, __gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}>) [19]
+-----------------------------------------------
+                0.00    0.00       2/2           main [1]
+[20]     0.0    0.00    0.00       2         unsigned long __gnu_cxx::__stoa<unsigned long, unsigned long, char, int>(unsigned long (*)(char const*, char**, int), char const*, char const*, unsigned long*, int) [20]
+-----------------------------------------------
+                0.00    0.00       2/2           main [1]
+[21]     0.0    0.00    0.00       2         std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose() [21]
+-----------------------------------------------
+                0.00    0.00       2/2           main [1]
+[22]     0.0    0.00    0.00       2         std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&) [22]
+-----------------------------------------------
+                0.00    0.00       1/1           main [1]
+[23]     0.0    0.00    0.00       1         Solver::~Solver() [23]
+-----------------------------------------------
+                0.00    0.00       1/1           main [1]
+[24]     0.0    0.00    0.00       1         PairTable::~PairTable() [24]
+-----------------------------------------------
+
+Index by function name
+
+  [11] census_entry(int, char**) [20] unsigned long __gnu_cxx::__stoa<unsigned long, unsigned long, char, int>(unsigned long (*)(char const*, char**, int), char const*, char const*, unsigned long*, int) [21] std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()
+   [8] Solver::Solver(PairTable const&, unsigned int) [9] Solver::candidates(unsigned __int128, unsigned int, unsigned int) const [22] std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&)
+  [23] Solver::~Solver()       [3] Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const [19] void std::__introsort_loop<__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}> >(__gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, __gnu_cxx::__normal_iterator<unsigned int*, std::vector<unsigned int, std::allocator<unsigned int> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1, auto:2)#1}>)
+  [10] MaskIndex::build(std::vector<unsigned __int128, std::allocator<unsigned __int128> > const&, unsigned int) [clone .constprop.2] [6] bool MaskIndex::visit<PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::solveThree(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const::{lambda(unsigned long)#1}) const [4] bool Solver::primitive(unsigned __int128, unsigned int, Stats&, int) const::{lambda(auto:1&&, unsigned int, unsigned __int128)#2}::operator()<{lambda(auto:1&&, unsigned int, unsigned __int128)#2}&>({lambda(auto:1&&, unsigned int, unsigned __int128)#2}&, unsigned int, unsigned __int128) const
+   [2] PairTable::PairTable(unsigned int) [7] bool MaskIndex::visit<PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}>(unsigned __int128, unsigned long, unsigned long, PairTable::represent(unsigned int, unsigned __int128) const::{lambda(unsigned long)#1}) const [12] _init
+  [24] PairTable::~PairTable() [5] PairTable::solvePair(unsigned __int128, unsigned long, std::vector<unsigned int, std::allocator<unsigned int> >&) const

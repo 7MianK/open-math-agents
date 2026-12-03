@@ -1,0 +1,3 @@
+3043 seeds; remaining signs [(4, 1, 2), (73, 16, 1)]
+q, third tangent intersection, normalized squares 682611964499 [53116370860, 613411978301, 571980446026] [1, 570680779296, 176047697888] both difference characters −1
+All 227 explicit nonarchimedean witnesses and the real witness verified; all four cubics irreducible.

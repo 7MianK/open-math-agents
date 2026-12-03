@@ -1,0 +1,1 @@
+4050 modular index ranges match independent 128-bit residue arithmetic, 32061 accepted indices; earliest-match order agrees.

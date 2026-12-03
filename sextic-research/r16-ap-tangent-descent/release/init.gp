@@ -1,0 +1,11 @@
+setissubset(u,v)=!#setminus(u,v);
+g=227363409*x^3+94921875*x^2+12301875*x-16245775;a=pollead(g);gg=subst(g,x,x/a)*a^2;z=polredabs(gg,1);h=z[1];th=Mod(lift(z[2]),h);
+K=bnfinit(h,1);if(!bnfcertify(K),error("class group")); S=[2,3,5,7,13,17,37,41,61,193,409];PP=concat(vector(#S,i,Vec(idealprimedec(K,S[i]))));if(bnfsunit(K,PP)[5][1]!=1,error("S-class"));
+ug=apply(p->nfbasistoalg(K,nffactorback(K,p)),bnfunits(K,PP)[1]);ug=apply(y->y*nfeltnorm(K,y),ug);mdim=1+#PP-#S;
+G=[11152935456*x^3+3435631200*x^2+1499580000*x+428768800,-11742376425*x^3-3617206875*x^2-841153275*x+406144375,-2046270681*x^3-6912588075*x^2-1354876875*x-387394425,-227363409*x^3-94921875*x^2-12301875*x+16245775];sg=[-1,1,-1,1];ggs=vector(2,k,if(k==1,G,apply(g->polrecip(g),G)));
+if(K.cyc!=[6,3] || #PP!=25 || #ug!=27 || mdim!=15,error("unexpected arithmetic"));
+idx=sqrtint(poldisc(gg)/K.disc);if(idx^2*K.disc!=poldisc(gg),error("order index"));
+if(!setissubset(Set(concat(Vec(factor(a)[,1]),Vec(factor(idx)[,1]))),Set(S)),error("missing index prime"));
+prims=apply(f->f/content(f),G);if(!vecprod(apply(polisirreducible,prims)),error("rational branch"));
+rr=gcd(vector(3,i,abs(polresultant(G[i],G[4]))));if(!setissubset(Set(Vec(factor(rr)[,1])),Set(S)),error("missing resultant prime")); 
+print("field ",[h,K.disc,K.cyc,S,#PP,#ug,mdim,factor(idx),factor(rr)]);
