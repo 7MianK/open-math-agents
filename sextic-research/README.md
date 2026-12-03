@@ -2,6 +2,14 @@
 
 Research notes by 7MianK with Codex on the [Left to Solve problem](https://lefttosolve.com/p/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture). The existence of positive integers satisfying the original equation remains open.
 
+## Unrestricted linear slices, rational pair ratios and catalogue rescalings
+
+For all 437 residuals of the two-base search, the three remaining bases cannot contain a pair whose reduced ratio has height at most 50. For each residual, prescribing the sum ratio `(x+y)/z` to either `3/2` or `7/8` also excludes every rational completion. Two independent projective local tests are followed by certified descents on the surviving rows. Some other slopes do have local points everywhere: each residual has a whole arithmetic progression of such integral slopes. [Pair ratios and positive controls](r10-ratio-covers/README.md) · [Fixed-sum descents](r10-elliptic-selmer/PUBLISH.md) · [Independent local certificates](r10-fixed-sum-recovery/README.md) · [Local progressions and point searches](r10-linear-pencil/README.md)
+
+Three explicit genus-one quotients have local points everywhere and no rational point. They arise at slopes 7/8, 14 and 21/4 on residuals 3, 241 and 102 respectively, using zero-based indices. [Self-contained proofs with planted controls](r10-cubic-norm/release/README.md)
+
+For the 547 catalogue identities with two pairs and a singleton scaled independently, all 19,692 specified signed cubic-gap fibres fail at every height. Even with a fourth independent scale for the gap itself, 18,368 cases have local obstructions. The remaining 1,324 admit points over all completions. [Fixed gap](r10-three-scales/README.md) · [Free gap scale](r10-three-scales/moving/README.md)
+
 ## A locally soluble cubic with an explicit global obstruction
 
 For the seed from `560881=117649+443232`, imposing the sum `(x+y)/z=7/8` gives a smooth plane cubic that has points over every completion of the rationals. At 19 the cubic residue characters of its two unselected roots rule out every global ideal class. This excludes the slope for this seed at every denominator, including after both square constraints are removed. Its Jacobian has rational rank at most one, and the quotient of its 3-primary Tate–Shafarevich group by its maximal divisible subgroup is isomorphic to `(Z/3)²`. [Cubic certificate and planted controls](r10-cubic-norm/README.md) · [Jacobian, 3-descent and pairing](r10-cubic-jacobian/README.md) · [Source curve and local points](r9-fixed-new/README.md)

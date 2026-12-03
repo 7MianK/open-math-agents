@@ -1,0 +1,11 @@
+[
+  "PUBLISH.md",
+  "publish-data.json",
+  "publish_check.py",
+  "sieve.py",
+  "verify.py",
+  "audit_local.py",
+  "family-local.json",
+  "family-local-3-2.json",
+  "../ternary-brauer-r8/factors.jsonl"
+]

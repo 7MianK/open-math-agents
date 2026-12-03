@@ -1,0 +1,9 @@
+quartic discriminant factors {2: 2, 3: 2, 11: 2, 31: 1}
+Chebotarev weights and group elements {0: 8, 2: 25, 4: 10, 6: 5}
+p, roots of f, roots of Q, v_p(P)=1 classes 5 0 0 160
+p, roots of f, roots of Q, v_p(P)=1 classes 7 0 0 504
+p, roots of f, roots of Q, v_p(P)=1 classes 13 0 0 3744
+p, roots of f, roots of Q, v_p(P)=1 classes 17 0 2 17408
+p, roots of f, roots of Q, v_p(P)=1 classes 19 6 0 12312
+p, roots of f, roots of Q, v_p(P)=1 classes 23 0 0 22264
+p, roots of f, roots of Q, v_p(P)=1 classes 29 0 2 90944

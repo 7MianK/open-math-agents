@@ -1,0 +1,4 @@
+proved distinct prime divisors: 1152
+437 factorizations, CRT residues and prime coverage verified
+{'wild': 874, 'unit': 1251, 'ram': 2153, 'universal': 30996}; 290 distinct local unit twists
+max modulus digits 43

@@ -1,0 +1,1 @@
+{"ramified_exclusion":{"p":997,"allowed":[]},"ramified_controls":[{"p":37,"allowed":[[3,1]]},{"p":2503,"allowed":[[3,1]]}],"cassels":[{"a":21,"b":4,"i":102,"rank":[1,1,2,[]],"matrix":[[0,0,0],[0,0,1],[0,1,0]],"radical":[0,1],"after_good_primes":[[5,1]]},{"a":19,"b":15,"i":374,"rank":[1,1,2,[]],"matrix":[[0,0,0],[0,0,1],[0,1,0]],"radical":[0,1],"after_good_primes":[[4,1]]}]}

@@ -1,0 +1,1 @@
+Exact positive planted identities survive both element representatives and joint global 2-cover labels: {0: [(3, 6)], 7: [(3, 6)]}

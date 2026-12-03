@@ -1,0 +1,2 @@
+'FixedSumPencil.discriminant_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedSumPencil.no_rational_root' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+uniform modulus (2359451, 1, 5, 1) 3 8
+uniform modulus (2359451, 1, 5, 26) 3 8
+uniform modulus (2359451, 1, 5, 41) 3 8
+uniform modulus (2359451, 1, 5, 86) 3 8
+uniform modulus (2359451, 1, 5, 101) 3 8
+uniform modulus (2359451, 1, 5, 126) 3 8
+uniform modulus (2469023, 1, 3, 4) 19 4
+uniform modulus (2469023, 1, 3, 8) 19 4
+uniform modulus (4352099, 2, 9, 2) 13 4
+uniform modulus (4352099, 2, 9, 5) 13 4
+uniform modulus (4352099, 2, 9, 12) 13 5
+uniform modulus (4352099, 2, 9, 19) 13 5
+uniform modulus (615313, 17, 32, 1) 3 8
+uniform modulus (615313, 17, 32, 4) 3 8
+uniform modulus (615313, 4, 5, 0) 3 8
+uniform modulus (615313, 4, 5, 1) 3 8
+uniform modulus (615313, 4, 5, 4) 3 8
+uniform modulus (615313, 4, 5, 5) 3 8
+uniform modulus (874145, 9, 20, 12) 19 4
+uniform modulus (874145, 9, 20, 19) 19 4
+full joint local counts 20 86

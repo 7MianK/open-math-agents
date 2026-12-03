@@ -1,0 +1,3 @@
+T=-8192667132 b=-621479580886602828 rank bounds [1, 1] rational torsion order 1
+T=500756828292 b=-19735210565220492 rank bounds [2, 2] rational torsion order 1
+T=1380615462918 b=-17649065337484105861803 rank bounds [1, 1] rational torsion order 1

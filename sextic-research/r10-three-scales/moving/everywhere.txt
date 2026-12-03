@@ -1,0 +1,2 @@
+everywhere locally soluble on all nonzero coordinates 1324
+[("('tame', 'cancel')", 3696), ("('tame', 'minus')", 7466), ("('tame', 'plus')", 15318), ("(2, 'minus')", 690), ("(2, 'plus')", 634), ("(3, 'minus')", 500), ("(3, 'plus')", 824), ("(7, 'minus')", 1048), ("(7, 'plus')", 276)]

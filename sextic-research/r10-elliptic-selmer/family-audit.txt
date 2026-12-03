@@ -1,0 +1,2 @@
+433 of 437 have exact local exclusions; remaining [3, 39, 48, 113]
+51 proven prime moduli; projective residue charts and gcd(f,x^p-x) checked

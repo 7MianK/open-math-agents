@@ -1,0 +1,6 @@
+437 rows, 7084 classes, 132773 primitive vectors, 0 affine cubic points
+min/max height: 1864053633580 11687542921717535
+first hits: []
+3 rows, 9 classes, 162 primitive vectors, 5 affine cubic points
+min/max height: 450 9110
+first hits: [(-1, [[64, 1, 2, False], [-652, 167, 10, False], [16, 9, 2, True]]), (-2, [[1, 1, 1, True]]), (-3, [[1, 9, 1, True]])]

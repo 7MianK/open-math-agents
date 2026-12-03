@@ -1,0 +1,2 @@
+exact finite-place certificates {'good': 17764, 'gap': 1893, 'valuation': 32} remaining elliptic cases [196, 304, 510]
+genuine nonintegral positive controls 5

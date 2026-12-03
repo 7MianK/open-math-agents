@@ -1,0 +1,4 @@
+verified everywhere-soluble witnesses: 437
+minimum, median, maximum of the supplied witnesses: 2 480 226422
+{'large_ram': 1188, 'wild': 874, 'unit': 32247, 'small_ram': 965}
+positive control: row 5 also has everywhere-soluble slope 18

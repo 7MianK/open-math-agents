@@ -1,0 +1,19 @@
+2469023 1 3 real 27 1
+2469023 1 3 imag 27 1
+4352099 2 9 real 9 1
+4352099 2 9 imag 9 1
+2359451 1 5 real 729 1
+2359451 1 5 imag 349 1
+615313 4 5 real 9 1
+615313 4 5 imag 9 1
+4782769 1 6 real 81 3
+4782769 1 6 imag 81 3
+  ***   at top-level: print(bnfcertify(K));U=idealhnf(K,1)
+  ***                       ^------------------------------
+  *** bnfcertify: precision too low in makeunits [cannot get units, use bnfinit(,1)].
+  ***   at top-level: ...[0,0];ii=U;for(i=1,#P,ii=idealmul(K,ii,idealpo
+  ***                                             ^---------------------
+  *** idealmul: inconsistent variables in nf_to_scalar_or_basis, U != x.
+  ***   at top-level: ...[0,1];ii=U;for(i=1,#P,ii=idealmul(K,ii,idealpo
+  ***                                             ^---------------------
+  *** idealmul: inconsistent var

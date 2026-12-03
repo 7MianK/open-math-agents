@@ -1,0 +1,19 @@
+# Three primes exclude the fixed-field curve over seed 3
+
+For the [everywhere locally soluble candidate](../r9-fixed-new/README.md) with $d=541977$, $a=7$, $b=8$ and $N=4290108527655447713747049$, the quartic Mordell–Weil group alone gives an independent contradiction. The three required primes are **5, 67, and $p_*=75265061888692065153457$**. All are of good reduction for the quartic quotient.
+
+Use $A=9da^2$, $B=6da^4$, $C=Ad(a^6+32b^6)$ and $E:y^2=x(x^2+Bx+C)$. An original point gives $Q=(Ac^2,AcR)$ with $32NZ^6=f(c^2)$, where $f(u)=(a^2+u)(a^4+14a^2u+u^2)+32b^6$. The full two-descent on $E$ gives three Selmer basis covers with explicit maps. Number their sums with binary masks $0,\ldots,7$ in the PARI output order. An affine point on the second cover is $(39505/42,30131997713/252)$, and its map is precisely the known rational $P=(2151106713,-1554467150655468)$. [Cover maps](maps.jsonl) · [Exact point](hunt-150k.txt)
+
+At each prime, choose on each covering quartic a nonsingular finite point having nonzero $y$. It lifts to $\mathbf Q_p$, and the image is a representative of the corresponding local Kummer class in $E(\mathbf F_p)/2E(\mathbf F_p)$. This class is independent of the chosen lift because the 2-cover map differs from doubling by a translation. Global rational points inject modulo doubling into the 2-Selmer group, so the local image of every rational point belongs to the eight indicated classes.
+
+* At 5, the sextic permits only one of the six points on $E(\mathbf F_5)$. Exactly masks $1,2,4,7$ meet the permitted locus. In the small-prime tests infinity is included if $1/(32N)$ is a sixth-power residue, the necessary condition at an argument $c$ having a pole.
+* At $p_*$, the valuation $v_{p_*}(N)=1$ forces $c$ to be integral: otherwise $v(f(c^2))=6v(c)$ cannot equal $1+6v(Z)$. Thus $f(c^2)=0$ in $\mathbf F_{p_*}$. There are exactly two possible $c$ modulo this prime. The cubic defining $E$ splits completely. For each of its three roots $e$ use the square class of $x(Q)-e$, using the derivative at $e$ if $x(Q)=e$ and the trivial class at the identity. These are the usual split 2-Kummer characters. The sextic roots and square condition for $R$ allow precisely masks $0,2$. Intersecting with the conditions at 5 leaves mask $2$. Thus any global $Q$ necessarily has $Q=P+2S$ for some $S\in E(\mathbf Q)$.
+* At 67, $E(\mathbf F_{67})$ has 80 points. The necessary sextic test on $P+2S$ admits exactly eight values of $S$. But the union of the local images of the eight global Selmer masks for $S$ itself contains only 40 points, disjoint from those eight. This proves the contradiction. The same argument excludes the rational affine locus without positivity. The points at infinity on the full normalization would require $32N$ to be a rational sixth power, contradicted by its valuation at $p_*$.
+
+The standalone GP audit regenerates the Selmer maps by calling `ell2cover`, verifies the rational representative of mask 2, checks the complete groups at 5 and 67 and verifies primality and the number of linear factors of $f(c^2)$ at $p_*$. As a positive control on the same quartic, $P$ gives the exact normalized pair $(1/4,5/8)$, lifting to the physical triple $(2,5,8)$ for $N=277833$. The GP audit verifies this original sextic identity directly. The independent Python calculations retain the reductions and root lists. Searches on the three covering quartics of $E$ and of its 2-isogenous curve through PARI naive parameter height 150,000 recovered $P$ and $2P$, without a second independent point. This proof uses no generators of unknown height and is independent of the separate fixed-sum cubic obstruction. [GP verification](audit.gp) · [Verified output](audit.txt) · [Large-prime reductions](ramified.json) · [Last local test](four.json)
+
+~~~sh
+gp -fq -s 64M audit.gp
+~~~
+
+The descent fields for the Selmer basis were certified in the [earlier PARI computation](../r9-fixed-new/case9.gp).

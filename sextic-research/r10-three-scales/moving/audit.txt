@@ -1,0 +1,2 @@
+unrestricted rational cubic-gap scale Counter({'ramified gap': 6882, 7: 6534, 3: 4106, 2: 846}) total excluded 18368 uncertified in larger family 1324
+positive free-scale and elliptic controls 4

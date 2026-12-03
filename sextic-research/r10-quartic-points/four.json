@@ -1,0 +1,28 @@
+{
+  "survive": [],
+  "rows": [
+    {
+      "p": 67,
+      "order": 80,
+      "fourth": 10,
+      "compatible": 5,
+      "preimages": 8,
+      "classes": [],
+      "joint": [],
+      "reps": [
+        [
+          0,
+          0
+        ],
+        [
+          47,
+          66
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

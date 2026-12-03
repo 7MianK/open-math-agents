@@ -1,0 +1,5 @@
+196 139 permitted []
+510 7 permitted [0, 1]
+510 37 permitted [2]
+304 31 cover points [(2, 17), (19, 17)] allowed classes [(0, 0)]
+304 877 cover points [(101, 9), (20, 46)] allowed classes [(0, 1), (1, 0)]
