@@ -1,0 +1,12 @@
+F,A,B,p,N,N mod p 407791 117649 290142 67 728612513063084247611259 30
+  pair xy sixth-class representative 15689 shared x^6 support [14, 24] local (x,y,z,k) (5, 6, 3, 8)
+  pair xz sixth-class representative 117713 shared x^6 support [15, 62] local (x,y,z,k) (12, 8, 12, 6)
+  joint local intersection empty
+  residual class 2 possible single labels [1, 2, 4, 6, 7]
+  excluded combinations among these labels [(1, 7), (2, 2), (2, 6), (2, 7), (4, 7), (7, 7)]
+F,A,B,p,N,N mod p 629201 235298 393903 79 10592785381324237969341907 32
+  pair xy sixth-class representative 4097 shared x^6 support [1, 46, 62, 64] local (x,y,z,k) (2, 5, 2, 6)
+  pair xz sixth-class representative 793 shared x^6 support [21, 38, 65] local (x,y,z,k) (11, 9, 18, 9)
+  joint local intersection empty
+  residual class 4 possible single labels [1, 2, 3, 4, 6]
+  excluded combinations among these labels [(2, 2), (2, 3), (2, 4), (3, 3), (3, 6)]

@@ -1,0 +1,59 @@
+[
+  {
+    "name": "overlap",
+    "command": [
+      "E:\\Python314\\python.exe",
+      "check.py"
+    ],
+    "directory": "r20-overlapping-pairs",
+    "exit_code": 0,
+    "elapsed_seconds": 0.019,
+    "output_sha256": "273b83dbfc6b2c876aa90e23d3ffd580467a3037f9b3528201d3134ecc44aad9"
+  },
+  {
+    "name": "reciprocity-source",
+    "command": [
+      "E:\\Python314\\python.exe",
+      "verify.py",
+      "--source",
+      "../r13-free-pair"
+    ],
+    "directory": "r20-reciprocity-result",
+    "exit_code": 0,
+    "elapsed_seconds": 0.647,
+    "output_sha256": "6d439abfa3723c139fa2019b792b499055ad4bfcc66f9887a7edb700e4e37095"
+  },
+  {
+    "name": "gaussian-example",
+    "command": [
+      "E:\\Python314\\python.exe",
+      "example.py"
+    ],
+    "directory": "r20-gaussian-matrix",
+    "exit_code": 0,
+    "elapsed_seconds": 0.285,
+    "output_sha256": "887db956c058a2a6ad0e1649be9f9d89a6f8f4211e2df8fc9448036bf1b79c3a"
+  },
+  {
+    "name": "gaussian-controls",
+    "command": [
+      "E:\\Python314\\python.exe",
+      "check.py"
+    ],
+    "directory": "r20-gaussian-matrix",
+    "exit_code": 0,
+    "elapsed_seconds": 0.302,
+    "output_sha256": "5ceaabe3d683583751a0111aaf62f0f7119584abd6a856d0bb8e6bb749c270b5"
+  },
+  {
+    "name": "ap-census",
+    "command": [
+      "E:\\Python314\\python.exe",
+      "verify.py"
+    ],
+    "directory": "r16-ap-tangent-census",
+    "exit_code": 0,
+    "elapsed_seconds": 0.345,
+    "output_sha256": "d8fe4459f0e4f2e97afd0162749f36f88d16ac90f944a1758ea7fb2fb8f171eb"
+  }
+]

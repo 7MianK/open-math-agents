@@ -1,0 +1,40 @@
+{
+  "new_prime": 313,
+  "new_prime_pair_residues": [
+    313,
+    84350,
+    84661
+  ],
+  "p4_valuations": [
+    0,
+    6,
+    1,
+    1,
+    1,
+    0
+  ],
+  "crt_vertices": 8,
+  "crt_prime_pair_checks": 84,
+  "exceptional_primes_through_400": [
+    7,
+    31,
+    67,
+    79,
+    139,
+    223
+  ],
+  "projection_counts": [
+    {
+      "p": 67,
+      "N": 728612513063084247611259,
+      "true_triples": 5,
+      "pairwise_closure": 14
+    },
+    {
+      "p": 79,
+      "N": 10592785381324237969341907,
+      "true_triples": 7,
+      "pairwise_closure": 16
+    }
+  ]
+}

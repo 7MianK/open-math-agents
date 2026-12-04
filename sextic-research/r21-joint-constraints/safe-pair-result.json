@@ -1,0 +1,80 @@
+{
+  "raw_input_bug": 3348824333465,
+  "raw_matrix": [
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ],
+  "normalized_regression": {
+    "coefficient": "3348824333465",
+    "canonical_factors": {
+      "5": 1,
+      "13": 1
+    },
+    "possible": true,
+    "reason": "necessary tests only",
+    "matrix": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sign_solutions": 2
+  },
+  "positive_scaled_pair_controls": 312,
+  "new_palette_checks": [
+    {
+      "coefficient": "117650",
+      "canonical_factors": {
+        "2": 1,
+        "5": 2,
+        "13": 1,
+        "181": 1
+      },
+      "possible": true,
+      "reason": "necessary tests only",
+      "matrix": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "sign_solutions": 2
+    },
+    {
+      "coefficient": "48817442",
+      "canonical_factors": {
+        "2": 1,
+        "241": 1,
+        "101281": 1
+      },
+      "possible": true,
+      "reason": "necessary tests only",
+      "matrix": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sign_solutions": 2
+    }
+  ],
+  "warning": "Passing necessary conditions does not imply solubility."
+}
